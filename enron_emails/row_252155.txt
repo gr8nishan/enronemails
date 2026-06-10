@@ -1,0 +1,19 @@
+This is an automatically generated Delivery Status Notification.
+
+THIS IS A WARNING MESSAGE ONLY.
+
+YOU DO NOT NEED TO RESEND YOUR MESSAGE.
+
+Delivery to the following recipients has been delayed.
+
+       /O=ENRON/OU=NA/CN=RECIPIENTS/CN=BTLUCEK
+
+
+
+
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=SSHACKL>
+To: Spencer, Becky </O=ENRON/OU=NA/CN=RECIPIENTS/CN=BSPENCER>
+Date: Friday, October 19, 2001 3:48:32 GMT
+Subject: 

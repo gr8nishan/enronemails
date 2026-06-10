@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Jennifer Muse Arthur Anderson EB23C1
+
+Date:		11/13/2000
+Time:		9:00 AM - 10:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

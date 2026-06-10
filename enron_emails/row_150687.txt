@@ -1,0 +1,19 @@
+A new version of CQG has been deployed to all current CQG users.  When you log out and log back in you may not initially see your saved layouts.
+If this occurs, please follow the below instructions to retrieve your layouts.
+
+If you need assistance please contact the resolution center at x31411 and your floor support technician will be able to assist.
+
+Thank You.
+
+
+
+Restoring user layouts after upgrades to 275.
+
+once you are logged into CQG 
+
+goto SYSTEM 
+goto Auto Backup user setups
+goto Restore from Archive tab
+select most recent date prior to current day...... "its format is yyyymmddnn.zip 
+hit RESTORE NOW button
+hit OK

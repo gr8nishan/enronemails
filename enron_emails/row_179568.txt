@@ -1,0 +1,9 @@
+opca go- bbg output estimates for opec 10 and compliance
+opcf go - opec basket price
+opcrtotl index gp go - opec production (total) historical graph
+
+
+If you want i can have one of the guys wip up a cheat cheet of quick stats--- i also have a spreadheet that is linked to KOBRA-reuters thta updates stats and opec stuff if you want it
+
+
+jf

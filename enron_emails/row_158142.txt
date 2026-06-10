@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Doctor's appointment - 3:00 Leave by 2:00
+
+Date:		4/5/2001
+Time:		2:00 PM - 4:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

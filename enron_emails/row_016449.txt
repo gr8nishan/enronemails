@@ -1,0 +1,22 @@
+
+Jeff,
+
+Good job !   We thank you for your help.
+
+Zimin
+
+ -----Original Message-----
+From: 	Ford, Jeff  
+Sent:	Tuesday, June 05, 2001 1:35 PM
+To:	Lee, Bob; Lu, Zimin
+Subject:	FEA has been upgraded
+
+Zimin, Bob - 
+
+FEA has been upgraded to 2.1.
+Also, I have added an icon, "FEA 2.1 - Storage Demo", that specifically loads Excel with the storage demo.
+
+Please check and make sure that everything is running as it ought.
+
+Jeff Ford
+x36782

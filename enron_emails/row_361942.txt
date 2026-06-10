@@ -1,0 +1,18 @@
+Thanks 
+
+ -----Original Message-----
+From: 	Dahlke, Andrea  
+Sent:	Tuesday, January 15, 2002 10:44 AM
+To:	Hayden, Frank
+Cc:	White, Stacey W.
+Subject:	RE: 
+
+We do not have a curve for PJM ICAP.  Technically, a capacity curve exists for all curves, but since we have no capacity positions in PJM there is not a curve that is marked.
+
+ -----Original Message-----
+From: 	Hayden, Frank  
+Sent:	Tuesday, January 15, 2002 10:01 AM
+To:	White, Stacey W.; Dahlke, Andrea
+Subject:	
+
+What is the curve name for PJM ICAP?

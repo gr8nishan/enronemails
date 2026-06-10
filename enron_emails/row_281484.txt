@@ -1,0 +1,19 @@
+17:13:00 Synchronizing Mailbox 'Hodge, Jeffrey T.'
+17:13:00 Synchronizing Hierarchy
+17:13:01 Synchronizing Favorites
+17:13:01 Synchronizing Folder 'Inbox'
+17:13:09 	   14 item(s) added to offline folder
+17:13:09 Synchronizing Folder 'Outbox'
+17:13:09 Synchronizing Folder 'Sent Items'
+17:13:10 	   3 item(s) added to offline folder
+17:13:10 	   1 item(s) deleted in offline folder
+17:13:11 Synchronizing Folder 'Calendar'
+17:13:11 	   1 item(s) updated in offline folder
+17:13:11 Synchronizing Folder 'Contacts'
+17:13:11 Synchronizing Folder 'Drafts'
+17:13:11 Synchronizing Folder 'Journal'
+17:13:11 Synchronizing Folder 'Notes'
+17:13:11 Synchronizing Folder 'Tasks'
+17:13:12 Synchronizing Views
+17:13:12 Synchronizing Forms
+17:13:12 Done

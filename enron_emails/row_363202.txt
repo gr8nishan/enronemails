@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	REMINDER
+
+Description:
+	Print Physical Options
+
+Date:		9/27/2000
+Time:		8:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

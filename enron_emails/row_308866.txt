@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Elizabeth C. Linnell
+Status last changed by:  Automated Administrator
+Expense Report Name: EL 101801
+Report Total: $1,815.37
+Amount Due Employee: $1,815.37
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

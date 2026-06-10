@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Beth W. Apollo
+Status last changed by:  Automated Administrator
+Expense Report Name: General Expenses - Sept & Oct
+Report Total: $1,403.20
+Amount Due Employee: $1,403.20
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

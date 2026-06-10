@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Conference call w/ IR & West  EB3084
+
+Date:		8/31/2000
+Time:		3:00 PM - 3:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

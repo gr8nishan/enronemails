@@ -1,0 +1,13 @@
+A quick update. . .based on some good feedback and further beta testing, we implemented a few enhancements and bug fixes last night.  When you log-in to NomLogic, look out for these NEW and IMPROVED features and fixes-
+
+1.  Total volumes per counterparty-fixed total on tool tip.
+2.  Duplicate deal issues-re-released desk 2 desk deals, adding meters mid-deal date range.
+3.  Uneditable meter changed to editable-fixed.
+4.  Subtotaling on shared data-created on tool tips
+5.  Desk 2 Desk-adjusted counterparty names
+6.  Negative volume bug-fixed
+
+You may not have been aware of many of these bugs, but we wanted to keep you informed.
+
+Thanks, and keep the good feedback coming!
+Carrie

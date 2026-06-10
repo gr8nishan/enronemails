@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Julia H. Murray
+Status last changed by:  Automated Administrator
+Expense Report Name: JHMurray10-01ExpRpt
+Report Total: $2,461.62
+Amount Due Employee: $2,461.62
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

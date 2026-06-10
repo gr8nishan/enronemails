@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	UCU/Loren/Rick (Call Loren)
+
+Date:		7/31/2000
+Time:		1:00 PM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

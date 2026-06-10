@@ -1,0 +1,23 @@
+		Northwest Power Pool Energy Loads, Mwa	 							
+	
+Last Year's Monthly Reports	 	
+	Oct-00	 	Nov-00	 	Dec-00	 	
+BPA	 5280	 	6132	 	6454	 	
+Grant	 336	 	337	 	376	 	
+Chelan	 431	 	485	 	479	 	
+Douglas	 152	 	228	 	297	 	
+EWEB	 310	 	370	 	402	 	
+Total	 6509	 	7552	 	8008	 	
+		
+Temp Adjust	 0.0%	 	2.5%	 	1.0%	 	
+Climate	 Neutral	 	Cold	 	Cold	 	
+		
+This Year's Weekly Reports	 	
+	3-Oct	 10-Oct	 17-Oct	 24-Oct	 31-Oct	 7-Nov	 14-Nov	 21-Nov	 28-Nov	 5-Dec	 12-Dec	 19-Dec	 26-Dec	 
+BPA	 3120	 3032	 3112	 	
+Grant	 314	 336	 323	 	
+Chelan	 91	 100	 95	 	
+Douglas	 107	 124	 119	 	
+EWEB	 275	 285	 289	 	
+Total	 3907	 3877	 3938	 	
+														

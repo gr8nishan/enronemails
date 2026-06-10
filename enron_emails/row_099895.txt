@@ -1,0 +1,21 @@
+FYI?MO
+
+I'm not sure if you have seen this before.  It may just be new to me.
+
+
+ -----Original Message-----
+From: 	Symms, Neal  
+Sent:	Tuesday, August 21, 2001 5:23 PM
+To:	O'Neil, Murray P.
+Subject:	CSC architecture current state
+
+Murray,
+
+Here's a slide showing the current architecture of billing systems setup at CSC. Items marked with a bullet-hole represent those which they hoped to replace with their version of project Genesys.
+
+Neal
+
+
+
+
+ 

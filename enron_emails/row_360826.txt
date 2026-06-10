@@ -1,0 +1,34 @@
+Thank you!
+
+ -----Original Message-----
+From: 	Ramesh, Ganapathy  
+Sent:	Thursday, October 18, 2001 4:08 PM
+To:	White, Stacey W.
+Subject:	RE: Power Month End Procedures
+
+Stacey,
+Here are the post-ids officialised for the 9/28/2001.
+
+Post	Portfolio	Inserted	Modified
+id	Cd		By		By
+13134	ALLOWANCE	JVANDENB	JVANDENB
+13169	COAL		JVANDENB	JVANDENB
+13175	EES-CANADA	KLEE		KLEE
+13177	EES		KLEE		KLEE
+
+
+Regards,
+Ganapathy Ramesh
+
+
+ -----Original Message-----
+From: 	White, Stacey W.  
+Sent:	Thursday, October 18, 2001 3:52 PM
+To:	Ramesh, Ganapathy
+Subject:	Power Month End Procedures
+
+Ramesh,
+
+Do you still have a list of users who calculated their books at the end of September as 9/28 instead of 9/30?
+
+Stacey

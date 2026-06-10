@@ -1,0 +1,9 @@
+
+Changes:
+Changed the way that daily forwards, swaps are calculated.
+Now passes buyerID, sellerID on in position messages.
+Added some exception handling.
+
+Mike Swaim
+Michael.Swaim@enron.com
+Disclaimer: Yeah, like I speak for Enron. 

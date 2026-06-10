@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Alma S. Green
+Status last changed by: Alma S. Green
+Expense Report Name: RD1702
+Report Total: $780.10
+Amount Due Employee: $780.10
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

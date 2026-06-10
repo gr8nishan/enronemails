@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Dr. Ehini (2:00 ) 713-790-1211 (Lisa) 
+
+Date:		8/8/2000
+Time:		1:30 PM - 4:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,14 @@
+Tana, Peter asked me to e-mail this to you:
+
+
+AECO &C8 MONTHLY INDEX (Canadian)
+
+CONTRACT PRICE:	The Contract Price, for each delivery Month, shall be a price in 
+Canadian dollars per GJ equal to the AECO &C8 Monthly Index, minus/plus Cdn. 
+$____ per GJ, where:  &AECO &C8 Monthly Index8 means the price in Canadian 
+dollars per GJ in the &Avg8 column published in the table &Canadian Natural 
+Gas Supply Prices8, in the Canadian Gas Price Reporter, in the row for 
+&Alberta-AECO &C8 & NIT One-Month Spot8, for the applicable delivery Month.
+	NOTE:  Please insert appropriate &Seller,s Payment8 if &minus8 is used in 
+Contract Price and if Customer is the Seller.  Do not insert &Seller,s 
+Payment8 if Enron Canada is Seller.

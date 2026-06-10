@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	All of Energy Operations PRC  place TBD DoubleTree-Dover Room
+
+Date:		12/8/2000
+Time:		8:00 AM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

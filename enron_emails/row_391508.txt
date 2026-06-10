@@ -1,0 +1,28 @@
+please check again for me, I have inactivated FT-VNG-IDX
+PL
+
+
+ -----Original Message-----
+From: 	Trevino, Susan  
+Sent:	Monday, December 10, 2001 2:53 PM
+To:	Love, Phillip M.
+Subject:	RE: Inactivation of VNG
+
+Phillip - I have checked all of VNG books and all of them are "Inactive" with the exception of FT-VNG-IDX and FT-VNG-PMT-PRC (this one should be active).
+
+ST
+
+ -----Original Message-----
+From: 	Love, Phillip M.  
+Sent:	Monday, December 10, 2001 2:40 PM
+To:	Trevino, Susan
+Subject:	Inactivation of VNG
+
+I have inactivated the following books on the website(all risk types) please verify they are inactive:
+FT-VNG
+FT-VNG-Storage
+FT-VNG-Trans
+Intra-VNG-Phy
+
+There should only be one active book under VNG is FT-VNG-PMT-PRC(we will inactivate after value liquidates this month).  Please let me know if you have any questions.  Thanks.
+PL

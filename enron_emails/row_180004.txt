@@ -1,0 +1,27 @@
+
+
+-----Original Message-----
+From: Moran, Tom 
+Sent: Thursday, October 25, 2001 1:56 PM
+To: Gagliardi, Larry
+Subject: FW: ICE Counterparty Filter Change Notice [J. Aron & Company]
+
+
+
+
+-----Original Message-----
+From: 	icehelpdesk@intcx.com [mailto:icehelpdesk@intcx.com] 
+Sent:	Thursday, October 25, 2001 9:19 AM
+To:	Moran, Tom
+Subject:	ICE Counterparty Filter Change Notice [J. Aron & Company]
+
+Your Firm: Enron North America Corp.
+Counterparty: J. Aron & Company
+Credit Manager: Li-Wan Chia
+Date/Time: October 25, 2001 18:18:35.573 GMT
+Phone: 212-357-2508
+E-Mail: li-wan.chia@gs.com
+
+The counterparty changed the following credit filter data affecting your firm for Physical Gas.
+Credit Filter Attribute       	Previously     	Now
+Open or closed                	Open           	Closed

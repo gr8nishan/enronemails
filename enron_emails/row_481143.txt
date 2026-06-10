@@ -1,0 +1,19 @@
+Transwestern's average deliveries to California were 983 MMBtu/d (90%), with San Juan lateral throughput at 865 MMBtu/d and Rio Puerco at 0 MMBtu/d.  Total East deliveries averaged 467 MMBtu/d.  
+
+El Paso's average deliveries to California were 2282 MMBtu/d (78%) :
+- PG&ETop, capacity of 1140 MMBtu/d, deliveries of 757 MMBtu/d (66%)
+- SoCalEhr, capacity 1249 MMBtu/d, deliveries of 1030 MMBtu/d (82%)
+- SoCalTop, capacity 540 MMBtu/d, deliveries of 495 MMBtu/d (92%)
+
+Friday's posted Gas Daily prices:
+	SoCal gas, large pkgs	 15.00
+	PG&E, large pkgs	 12.105
+	TW San Juan		   4.415
+	TW Permian		   4.71
+
+Friday's Enron Online bases:
+		Jun-Oct		Nov-Mar	Apr-Oct	
+Perm-CA	8.13		5.50		1.90
+SJ - CA	9.21		5.83	  	2.28
+SJ-Waha	  .50		  .24		  .30	
+Perm-Waha	  .08	 	  .09	              .08

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Gorganne Hodges in her office re: schedule C
+
+Date:		10/11/2000
+Time:		2:00 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

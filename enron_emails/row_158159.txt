@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Meet with Nancy Bagot Government Affairs
+
+Date:		11/7/2000
+Time:		4:00 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

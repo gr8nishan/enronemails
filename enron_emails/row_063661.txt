@@ -1,0 +1,10 @@
+Hello all!
+
+Just a little reminder:
+
+ALL PEP FEEDBACK IS DUE ON FRIDAY, MAY 25TH!
+
+By this time, your reviewers should have already been selected and approved.
+If you have any questions, please let me or Amy know.
+
+Thanks, and "Have fun with PEP!"

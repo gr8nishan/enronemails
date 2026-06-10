@@ -1,0 +1,15 @@
+
+
+Start Date: 2/4/02; HourAhead hour: 17;  No ancillary schedules awarded.  No variances detected. 
+
+    LOG MESSAGES:
+
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt is empty.
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020417.txt

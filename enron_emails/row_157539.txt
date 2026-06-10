@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Review  MSR with Coordinators Conference room 42C1
+
+Date:		11/28/2000
+Time:		9:00 AM - 1:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

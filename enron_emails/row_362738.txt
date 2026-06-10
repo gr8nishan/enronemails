@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	meeting w/ jill eb2133
+
+Date:		12/1/2000
+Time:		2:00 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,14 @@
+The Approval status has changed on the following report:
+
+Status last changed by: Steven J. Kean
+Expense Report Name: RS102601
+Report Total: $4,407.80
+Amount Due Employee: $4,407.80
+Amount Approved: $4,407.80
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

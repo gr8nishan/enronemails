@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	arun & shiva re: pos. mgr update
+
+Date:		11/7/2000
+Time:		10:00 AM - 11:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

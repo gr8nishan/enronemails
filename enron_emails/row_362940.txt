@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Sally's staff meeting  conference room on 30 by old office
+
+Date:		8/7/2000
+Time:		2:30 PM - 3:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

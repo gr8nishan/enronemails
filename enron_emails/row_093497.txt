@@ -1,0 +1,8 @@
+Dawn,
+
+Please take note of the change to the referenced file. Chuck Ames's FB-EAST6 book used the ERMS GCP ID 166846 in error. The file listed below uses the correct Sitara GCP ID of 167081. Thanks.
+
+Scott
+
+
+ 

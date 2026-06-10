@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Tangie would like to meet w/you in your office @ this time.  
+
+Date:		2/2/2001
+Time:		4:00 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

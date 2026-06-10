@@ -1,0 +1,23 @@
+John,
+
+Can you be my reviewer for the Performace Evaluation Process. I worked on adding Asian model (calendar days) into PortCalc. 
+
+I know you are very busy. But I'll have to have several reviewers from users we support... I'd appreciate it very much. Thanks a lot.
+
+Best regards,
+
+Shouan 
+
+ -----Original Message-----
+From: 	Griffith, John  
+Sent:	Monday, April 30, 2001 1:50 PM
+To:	Tang, Shouan
+Subject:	Re: Asian model - calendar days
+
+The post id is 1119231.  Please let me know what the value is currently and then what the value is with the change.  Will these values be based on last nights prices, volatilities, skew ...?  
+
+Thanks and let me know if you have any questions.
+
+John Griffith
+
+x. 36247

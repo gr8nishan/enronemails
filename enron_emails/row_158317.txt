@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Hourly Nom Mtg - 49C2 MaryKay
+
+Date:		10/26/2000
+Time:		4:00 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

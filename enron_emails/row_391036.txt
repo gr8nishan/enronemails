@@ -1,0 +1,1 @@
+fteast - 0/tds-tds curve/east/fteast121?.  open last days and save as today.  then save all to database.

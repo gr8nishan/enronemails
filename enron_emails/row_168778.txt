@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Stanley C. Horton
+Status last changed by: Stanley C. Horton
+Expense Report Name: December Business Expenses
+Report Total: $795.85
+Amount Due Employee: $795.85
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

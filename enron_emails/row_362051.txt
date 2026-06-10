@@ -1,0 +1,50 @@
+I don't know of any group that would use this.
+
+CB
+
+ -----Original Message-----
+From: 	White, Stacey W.  
+Sent:	Wednesday, January 16, 2002 10:53 AM
+To:	Imai, Rika; Will, Lloyd; Baughman Jr., Don; Bentley, Corry; Grace, Rebecca M.; Reeves, Leslie; Theriot, Kim S.
+Cc:	Lee, Norman
+Subject:	FW: Business Applications\Power Curves
+
+Can you all verify that you do or do not use the applications listed below as soon as possible.  We are in the process of moving or discarding applications to move to the NETCO environment and are unaware of who uses the following applications.
+
+Thanks,
+Stacey
+
+ -----Original Message-----
+From: 	Lee, Norman  
+Sent:	Wednesday, January 16, 2002 10:47 AM
+To:	White, Stacey W.; Evans, Casey; Vinson, Donald Wayne
+Subject:	FW: Business Applications\Power Curves
+
+Dear All,
+
+	Do you know any of the following applications? What they are used for and who uses them?
+
+	Thanks,
+
+
+Norman.
+
+ -----Original Message-----
+From: 	Nommensen, Dave  
+Sent:	Monday, January  14, 2002 10:31 AM
+To:	Larkin, Brian
+Cc:	Lee, Norman; Balasundaram, Arun
+Subject:	Business Applications\Power Curves
+
+Brian,
+
+Could you provide me the userids that have access to these apps.  We do not recognize them and need to find out if anybody is still running them.
+
+Thanks, d.n.
+
+Start\Programs\Business Applications\Power Curves		
+Curve Comparison		
+Curve Scalar		
+Power-Curve East		
+Power-Curve PJM		
+Power-Curve West		

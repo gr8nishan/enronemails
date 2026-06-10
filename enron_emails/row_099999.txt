@@ -1,0 +1,11 @@
+Hi All,
+
+Anna has made changes to these tools in the following manner:
+
+SettleSupplemental.xls - Removed all references to calculations of 407
+
+FTRFlash - Added new tab that shows the Total EPMI 407 Deviation position, as well as adding Intervals to the DetailData.
+
+When all have tested and approved the changes, Anna will save them over as our Production tools.
+
+Caroline

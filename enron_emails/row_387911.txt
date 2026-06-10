@@ -1,0 +1,33 @@
+Included  is the monthly volatility
+ 
+ -----Original Message-----
+From: 	Dimitry, Dirk  
+Sent:	Thursday, July 26, 2001 2:11 PM
+To:	Causholli, Monika
+Subject:	RE: Volatility??
+
+
+Thanks Monika
+
+What about monthly volatility, instead of annualized volatility.
+
+Dirk
+
+
+
+ -----Original Message-----
+From: 	Causholli, Monika  
+Sent:	Thursday, July 26, 2001 2:07 PM
+To:	Dimitry, Dirk
+Subject:	RE: Volatility??
+
+
+
+Hey Dirk,
+
+
+Here is the volatility using the RISI NBSK delivered to US
+
+ << File: volatility.xls >> 
+
+ 

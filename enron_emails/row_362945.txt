@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	REMINDER
+
+Description:
+	"Z" - 9am Eye Appt.
+
+Date:		2/26/2001
+Time:		8:15 AM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

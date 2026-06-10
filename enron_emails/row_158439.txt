@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	TW Round Table/Kevin Hyatt
+
+Date:		7/25/2000
+Time:		1:30 PM - 2:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

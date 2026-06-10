@@ -1,0 +1,35 @@
+At the request of Barbara Gray, we have created a directory to which you can 
+copy your Houston Pipeline Company material. Each of you has an individual 
+directory for your use that is located in &O:\Corporate\HPL Sale8. So, for 
+example Tom Shelton has a directory at &O:\Corporate\HPL Sale\tshelton8 in 
+which he can store his HPL files. This is to facilitate coping the files to 
+CD so they can be sent to our Washington lawyers. To save your e-mail 
+messages to the network, follow the appropriate directions below, depending 
+on whether you are using Lotus Notes or Microsoft Outlook to read you e-mail.
+
+Lotus Notes:
+Open the message you want to save.
+From the &File8 menu choose &Export(8.
+Make sure you have changed the &Save in8 directory to &O:\Corporate\HPL 
+Sale\<your user name>8, substituting your actual network user name for &<your 
+user name>8.
+Choose a name for the mail message.
+Click Save.
+
+Microsoft Exchange:
+Select or open the message that you want to save.
+From the &File8 menu choose &Save As(8.
+Make sure you have changed the &Save in8 directory to &O:\Corporate\HPL 
+Sale\<your user name>8, substituting your actual network user name for &<your 
+user name>8.
+Choose a name for the mail message.
+Click Save.
+
+If there are any questions please call Mark Thibodeaux (x39373) or Russell 
+Long (x53754).
+
+Thank you,
+
+Mark Thibodeaux
+Enron Corp.
+IT Compliance

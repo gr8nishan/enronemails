@@ -1,0 +1,8 @@
+
+barkerde@nmenergy.com writes to the NYISO_TECH_EXCHANGE Discussion List:
+
+
+
+Can anyone tell me the difference between solving for a line constraint (mw
+limit) and a voltage constraint? Could it be that the former uses SCD and sets
+LBMP and the other uses units out of merit and clobbers uplift?

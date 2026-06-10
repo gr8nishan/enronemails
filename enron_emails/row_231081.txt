@@ -1,0 +1,14 @@
+The Approval status has changed on the following report:
+
+Status last changed by: Mark A. Frevert
+Expense Report Name: MEH 11.07.01
+Report Total: $1,760.98
+Amount Due Employee: $1,760.98
+Amount Approved: $1,760.98
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

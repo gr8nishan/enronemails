@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	meet w/ nikolay kraltchev & kelley
+
+Date:		8/22/2000
+Time:		11:00 AM - 11:30 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

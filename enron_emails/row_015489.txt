@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Michael A. Roberts Jr
+Status last changed by:  Automated Administrator
+Expense Report Name: Mike Roberts
+Report Total: $173.62
+Amount Due Employee: $173.62
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

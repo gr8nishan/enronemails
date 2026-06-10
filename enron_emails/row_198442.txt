@@ -1,0 +1,10 @@
+this is code for RunM... Save, and I'll come by... O 
+
+ -----Original Message-----
+From: 	Winfree, O'Neal D.  
+Sent:	Wednesday, February  6, 2002 10:40 AM
+To:	Cheung, Cecilia
+Cc:	Winfree, O'Neal D.; Keiser, Kam
+Subject:	
+
+/usr/openwin/bin/xterm -ls -sb -display @d -n $host -T $host -r -sl 3000

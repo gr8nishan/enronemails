@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	phone interview w/ Meg Nguyen 303-296-3416
+
+Date:		8/7/2000
+Time:		1:00 PM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

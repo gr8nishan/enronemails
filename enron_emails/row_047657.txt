@@ -1,0 +1,19 @@
+With the changes to the EOL database,  the passsword for the account have been changed as well.
+
+username: gasplasma
+password: gs12405#
+
+Bob Hillier said the dsn is the same EOLPROD.
+If it doesn't work, we can use  EOLPRD.UBSWENERGY.COM
+
+We can try this tommorow.
+
+Thanks,
+
+Franky Sulistio
+Sr. IT Specialist
+Enron Networks
+Ph.(713) 345-3611
+Email: franky.sulistio@Enron.com
+
+?	"Success hinges on a passion for excellence."

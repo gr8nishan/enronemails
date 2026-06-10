@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Monthly Staff Meeting in Conference Room  5C2
+
+Date:		9/8/2000
+Time:		10:30 AM - 1:00 PM (Central Standard Time)
+
+Detailed Description:

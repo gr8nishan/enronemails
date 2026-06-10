@@ -1,0 +1,21 @@
+
+
+-----Original Message-----
+From: enron_update@concureworkplace.com
+[mailto:enron_update@concureworkplace.com]
+Sent: Monday, October 29, 2001 12:45 PM
+To: Shapiro, Richard
+Subject: <<Concur Expense Document>> - LL102301
+
+
+The following expense report is ready for approval:
+
+Employee Name: Lara J. Leibman
+Status last changed by:  Automated Administrator
+Expense Report Name: LL102301
+Report Total: $352.30
+Amount Due Employee: $352.30
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,40 @@
+
+Your review and approval of the following product types in the EOL Data manager is needed (for directions on approval, please see steps for approval at the bottom of this e-mail).  Please do not approve before 11 A.M.
+
+CAN Gas Fin Opt Call (2203)
+
+CAN Gas Fin Opt	CGPR AECO Daily EC2.5	Dec01		CAD/G		
+
+ 
+
+
+CAN Gas Fin Opt Put (2204)
+
+CAN Gas Fin Opt	CGPR AECO Daily EP2.494	Dec01		CAD/G		
+
+ 
+
+
+ 
+
+STEPS FOR APPROVAL:
+click the 	START button 
+select 	PROGRAMS
+select 	TEST APPLICATIONS
+select	ENRONONLINE CLUSTER(PROD)
+	PROCEED WITH USUAL LOGIN/PASSWORD 
+click the	Enron Online Production Cluster "START" button  
+select	EnronOnLine (this is the EOL Datamanager)
+	PROCEED WITH EOL LOGIN/PASSWORD
+click on the "+" for EnronOnLine
+click on the "+" for Product Types
+click on the "+" for "Awaiting Approval" (OR  "Partially Approved")
+select the product requiring review as stated in e-mail above
+Right "mouse" click on "properties" to view product set-up 
+     TO APPROVE:  Right mouse click on "Approved"
+
+Regards,
+
+Charlie Hoang
+EnronOnline
+Phone: 713-853-0564

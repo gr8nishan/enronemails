@@ -1,0 +1,1 @@
+Geoff, I updated the westcoast info to link properly into our database and it should work now.

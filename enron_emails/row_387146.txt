@@ -1,0 +1,7 @@
+
+
+Start Date: 1/28/02; DayAhead market;  DayAhead schedule download failed. Manual intervention required.
+
+    LOG MESSAGES:
+
+Error: Crawler lifetime exceeded.

@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: RS111501
+Report Total: $1,352.62
+Amount Due Employee: $1,352.62
+Amount Approved: $1,352.62
+Amount Paid: $1,352.62
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

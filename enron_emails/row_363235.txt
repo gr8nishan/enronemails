@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	phone interview w/ paul shuman 503-239-7639
+
+Date:		1/30/2001
+Time:		12:00 PM - 1:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

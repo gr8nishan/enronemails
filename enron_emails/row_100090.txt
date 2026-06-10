@@ -1,0 +1,8 @@
+I got the queries to extract...and through this "Mock-Up" of the data in Excel, for you two to review.
+
+They are in the Volume Management common directory, but here is an attachment of the file:
+ 
+
+I created views of each "Transaction Type"  E, A or M...As we anticipated, the "Revenue" balances with the "Expense" for each type.
+
+Jim

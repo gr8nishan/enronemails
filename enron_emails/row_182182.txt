@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: Albany NY
+Report Total: $890.41
+Amount Due Employee: $890.41
+Amount Approved: $890.41
+Amount Paid: $890.41
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

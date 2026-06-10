@@ -1,0 +1,29 @@
+----- Original Message -----
+From: "Austin Schutz" <tex@off.org>
+To: "Randal L. Schwartz" <merlyn@stonehenge.com>
+Cc: "Curtis Poe" <cp@onsitetech.com>; <pdx-pm-list@pm.org>
+Sent: Wednesday, February 06, 2002 3:33 PM
+Subject: Re: Next pdx.pm meeting
+
+> Well I'm not giving a talk on Expect, though I could if people
+> wanted. :)
+>
+> I would think it would be worthwhile to meet at produce row and
+> then move, btw. Produce row is a pretty good spot socially, but I can't
+> imagine trying to give a talk there.
+>
+> Austin
+
+Oh, there appears to be a slight misunderstanding.  Produce Row is the
+social meeting and the technical meeting will be at ONSITE! offices, half a
+block away.  Same details as the last meeting (which are on
+http://portland.pm.org/, which I keep putting off updating)
+
+Cheers,
+--
+Curtis "Ovid" Poe, Senior Programmer, ONSITE! Technology
+Someone asked me how to count to 10 in Perl:
+push @A, $_ for reverse q.e...q.n.;for(@A){$_=unpack(q|c|,$_);@a=split//;
+shift @a;shift @a if $a[$[]eq$[;$_=join q||,@a};print $_,$/for reverse @A
+
+TIMTOWTDI

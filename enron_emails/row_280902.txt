@@ -1,0 +1,5 @@
+Cooper:
+
+If you still have permissions on the P: drive, just grab the folder P:\Fundamentals\freeciv-1.12.0 -- everything's there.
+
+Tim

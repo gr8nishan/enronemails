@@ -1,0 +1,40 @@
+The curves have been updated/inserted.
+
+Cecilia
+x53362
+
+ -----Original Message-----
+From: 	Wong, Jeremy  
+Sent:	Thursday, December 27, 2001 10:20 AM
+To:	Cheung, Cecilia
+Cc:	Lim, Francis S.
+Subject:	FW: Settle Prices for curves
+
+
+
+ -----Original Message-----
+From: 	Winfree, O'Neal D.  
+Sent:	Thursday, December 27, 2001 10:19 AM
+To:	Wong, Jeremy
+Cc:	Love, Phillip M.; Keiser, Kam
+Subject:	Settle Prices for curves
+
+Jeremy,
+
+The following curves will need modification:
+
+GDP-NNG/TOK/PAN:
+21st 			2.21
+22nd thru 26th		2.21
+27th			2.63
+
+NNG/TOK/13:
+21st thru 27th		2.325
+
+GDP-IROQUOIS:
+21st			2.81
+22nd thru 26th		2.81
+27th			3.21
+
+
+			

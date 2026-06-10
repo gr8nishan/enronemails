@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Eric D. Gadd
+Status last changed by:  Automated Administrator
+Expense Report Name: 12/28/01
+Report Total: $2,390.26
+Amount Due Employee: $2,390.26
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

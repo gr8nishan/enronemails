@@ -1,0 +1,25 @@
+
+
+Start Date: 10/7/01; HourAhead hour: 1;  HourAhead schedule download failed. Manual intervention required.
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001100701.txt
+!!!General SQL error.
+Couldn't update; currently locked by user 'Admin' on machine 'NAHOU-TRDTS4'.
+Table
+!!!General SQL error.
+Object invalid or no longer set.
+Table
+!!!General SQL error.
+Object invalid or no longer set.
+Table
+!!!General SQL error.
+Object invalid or no longer set.
+Table
+!!!General SQL error.
+Object invalid or no longer set.
+Table
+!!!General SQL error.
+Object invalid or no longer set.
+Table

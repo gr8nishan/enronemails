@@ -1,0 +1,17 @@
+
+
+ -----Original Message-----
+From: 	Yeung, Charles  
+Sent:	Monday, October 29, 2001 4:00 PM
+To:	'mbennett@epsa.org'
+Cc:	Bestard, Jose; Steffes, James D.
+Subject:	ENRON Support for SSO
+
+Mark
+
+Please replace the prior version I forwarded to you.  I cleaned up some redlines and added the following argument to the Standards Approval and Development section:
+
+In addition, segments should not be defined and populated in such a way as to provide a single interest with repetitive votes nor allow an entity with widespread interests to dominate the votes.  
+
+Thanks
+ 

@@ -1,0 +1,33 @@
+All,
+
+As you are aware that the ERMT database will be migrated to Oracle 8i on Saturday,
+September 15. In order to start the process, TAGG/ERMS will be unavailable from 
+8 p.m. (CST) Friday, September 14 to 10 p.m. (CST) Saturday, September 15.
+
+We request all users of TAGG/ERMS to log-off by 8 p.m. (CST) on Friday, September 14.
+If for some reason, you're unable to log-off by 8 p.m. on Friday, September 14, please contact
+Francis Lim immediately at pager # (713) 285-7190.
+
+We also request all of our users, both domestic and international, to please test
+your regular TAGG/ERMS processes between 10 p.m. (CST) Saturday, September 15 to 2 a.m.
+and (CST) Sunday, September 16.  If you encounter any problems with TAGG/ERMS during
+that timeframe, please contact Francis Lim immediately at pager # (713) 285-7190.
+
+If due to some unforeseen circumstances our users encounter major problems during the testing window of
+10 p.m. (CST) September 15 to 2 a.m. (CST) September 16, we will  roll-back the ERMT database to the
+existing Oracle 7.3.4 version.  It is very imperative that our users fully utilize the testing window of 10 p.m.
+(CST) September 15 to 2 a.m. (CST) September 16.
+
+Members of the TAGG/ERMS team will also be present on EB2512 to ensure that the database migration
+happens smoothly.  Please note that if you encounter any problems with your testing on Saturday night,
+please contact Francis Lim at pager # (713) 285-7190.
+
+We will immediately communicate to everyone the results of this weekend's database migration.
+
+Thanks so much for your support and cooperation!
+
+With best regards,
+
+Karima Husain
+Project Manager, Gas Tactical 
+(713) 345-7252

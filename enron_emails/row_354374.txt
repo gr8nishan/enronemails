@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: Midwest Power Team  Dinner
+Report Total: $135.75
+Amount Due Employee: $135.75
+Amount Approved: $135.75
+Amount Paid: $135.75
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

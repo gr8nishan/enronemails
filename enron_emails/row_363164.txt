@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Flight from Paris to Houston (10:40 Duration)
+
+Date:		5/18/2001
+Time:		10:20 AM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

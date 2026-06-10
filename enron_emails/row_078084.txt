@@ -1,0 +1,1 @@
+The nightly RPS calc ran fine last night, however the system is experiencing difficulty exporting the data due to memory issues.  Reports will be sent as soon as the data is available.

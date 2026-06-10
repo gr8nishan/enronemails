@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	J. Buchanan/Callog Task Force Mtg. Conference room EB4102 attendees: G. Medeles, J. Buchanan, T. Minter, R. Bryan, K. Sturr, J. Adams, R. Perry, M. Collins, T. Kowalke
+
+Date:		4/17/2001
+Time:		1:00 PM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

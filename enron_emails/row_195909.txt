@@ -1,0 +1,28 @@
+
+
+Start Date: 2/5/02; HourAhead hour: 15;  HourAhead schedule download failed. Manual intervention required.
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020515.txt
+!!!General SQL error.
+Couldn't update; currently locked by user 'Admin' on machine 'NAHOU-TRDTS5'.
+Table
+!!!General SQL error.
+The field is too small to accept the amount of data you attempted to add.  Try inserting or pasting less data.
+Field
+!!!General SQL error.
+The field is too small to accept the amount of data you attempted to add.  Try inserting or pasting less data.
+Field
+!!!General SQL error.
+The field is too small to accept the amount of data you attempted to add.  Try inserting or pasting less data.
+Field
+!!!General SQL error.
+The field is too small to accept the amount of data you attempted to add.  Try inserting or pasting less data.
+Field
+!!!General SQL error.
+The field is too small to accept the amount of data you attempted to add.  Try inserting or pasting less data.
+Field
+!!!General SQL error.
+Couldn't update; currently locked by user 'Admin' on machine 'NAHOU-TRDTS5'.
+Table

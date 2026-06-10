@@ -1,0 +1,4 @@
+size and location of SLC connection
+
+
+Updated by: CN=Mark McConnell/O=Enron Communications

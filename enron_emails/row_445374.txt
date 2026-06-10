@@ -1,0 +1,25 @@
+HOEGH GALLEON, DATE:	04-06-01	12:00	15:00	(UTC)
+A) Position at noon:	N	25 03	W	061 32
+B) Dist. From last noon:	449	nm
+C) Dist. To go to next port:	1914	nm
+D) ETA next port:	LAKE CHARLES	9th 04hrs	LT
+E) 1: Average sea/wind	Sea:	SE 3	Wind:	2
+    2: Average speed	17.96	kn	RPM:	89.83
+    3: BOG 	198.2	m3
+    5: F.O Consumed	42	m3
+    6: G.O. Consumed	0	m3
+    7: Average vapor press		Average liq. Temp:
+Tk1:	0.124	bar	-158.26	?C
+Tk2:	0.122	bar	-158.27	?C
+Tk3:	0.122	bar	-158.3	?C
+Tk4:	0.121	bar	-158.32	?C
+Tk5:	0.125	bar	-158.32	?C
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no. 330853910
+Fax   : Inmarsat fax no. 330853913
+Telex : Inmarsat B telex no. 330853915
+Telex : Inmarsat C telex no. 430853910 (24hrs.watch)

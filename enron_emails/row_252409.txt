@@ -1,0 +1,3 @@
+This is the template we use for EOL Exelon trades with an east delivery point.  It is the standard EOL GTC template.
+
+ 

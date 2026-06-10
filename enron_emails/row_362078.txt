@@ -1,0 +1,10 @@
+The following is a tentative schedule for the rollout of the new curve manager to the remainder of the East Desk:
+
+Tuesday, October 30:  Midwest Region - 7 price curves (2 primary and 5 dependent) and 2 basis curves
+Monday, November 5:  Southeast Region - 8 price curves (2 primary and 6 dependent) and 0 basis curves
+Monday, November 12:  Ercot Region - 6 price curves (1 primary and 5 dependent), 5 ancillary curves and 0 basis 
+
+Let me know if anyone has any questions or concerns.
+
+Thanks!
+Casey

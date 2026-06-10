@@ -1,0 +1,17 @@
+James:
+Can we scale this down a bit?  As I mentioned to Kevin Hyatt yesterday, we just need a slimmed down version for them to get started with.  If this is not possible, we can send them this.  They are needing to review a model and run sensitivities for the returns.  Things like the MLP should be deleted.
+Kevin
+
+ -----Original Message-----
+From: 	Centilli, James  
+Sent:	Friday, February 01, 2002 10:11 AM
+To:	Howard, Kevin A.
+Cc:	Watson, Kimberly
+Subject:	TransPecos Model
+
+Please find attached the model for the TransPecos Project.
+
+James
+
+
+ << File: Transpecos20.XLS >> 

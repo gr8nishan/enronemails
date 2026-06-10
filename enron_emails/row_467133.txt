@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Kevin M. Presto
+Status last changed by: Kevin M. Presto
+Expense Report Name: Stamford Trip
+Report Total: $303.10
+Amount Due Employee: $303.10
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

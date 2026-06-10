@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Harpreet S. Arora
+Status last changed by: Harpreet S. Arora
+Expense Report Name: Monthly Cellular Bill
+Report Total: $472.43
+Amount Due Employee: $472.43
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

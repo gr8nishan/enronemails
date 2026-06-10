@@ -1,0 +1,22 @@
+FYI
+
+ -----Original Message-----
+From: 	enron_update@concureworkplace.com@ENRON  
+Sent:	Friday, September 28, 2001 6:23 AM
+To:	James Derrick Jr.
+Subject:	<<Concur Expense Document>> - Dallas SWLF
+
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: Dallas SWLF
+Report Total: $302.50
+Amount Due Employee: $302.50
+Amount Approved: $302.50
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: Processed
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

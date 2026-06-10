@@ -1,0 +1,13 @@
+EB3270
+Mime-Version: 1.0
+Content-Type: text/plain; charset=us-ascii
+Content-Transfer-Encoding: 7bit
+X-From: Lopez, Rumaldo </O=ENRON/OU=NA/CN=RECIPIENTS/CN=RLOPEZ3>
+X-To: 
+X-cc: 
+X-bcc: 
+X-Folder: \Schwieger, Jim\Schwieger, Jim\Calendar
+X-Origin: SCHWIEGER-J
+X-FileName: Schwieger, Jim.pst
+
+Meeting to verbally go over the performance of the Texas Risk group

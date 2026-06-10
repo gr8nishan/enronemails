@@ -1,0 +1,22 @@
+FYI
+
+ -----Original Message-----
+From: 	eserver@enron.com@ENRON [mailto:IMCEANOTES-eserver+40enron+2Ecom+40ENRON@ENRON.com] 
+Sent:	Thursday, May 24, 2001 4:17 PM
+To:	jderric@enron.com
+Subject:	<<Concur Expense Document>> - TNPC Board Meeting
+
+The Approval status has changed on the following report:
+
+Status last changed by: Sherri Sera
+Expense Report Name: TNPC Board Meeting
+Report Total: $10,341.69
+Amount Due Employee: $10,341.69
+Amount Approved: $10,341.69
+Amount Paid: $0.00
+Approval Status: Accounting Review
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

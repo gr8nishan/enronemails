@@ -1,0 +1,17 @@
+
+CGoering@nyiso.com writes to the NYISO_TECH_EXCHANGE Discussion List:
+
+The NYISO is reserving hours beginning 0:00, 7:00-9:00 and 18:00-22:00 in
+the September 9, 2001 Real-Time Market as well as the following hours per
+ECA 20010608B to verify prices:
+
+HQ:  1:00, 3:00-6:00, 9:00, 10:00, 14:00, 17:00, 19:00-21:00, 23:00
+NE:  1:00, 3:00, 6:00, 9:00, 10:00, 14:00, 17:00, 19:00-21:00, 23:00
+OH:  1:00, 3:00, 6:00, 9:00, 10:00, 14:00, 17:00, 19:00-21:00, 23:00
+PJM: 1:00, 3:00, 6:00, 9:00, 10:00, 14:00, 16:00, 17:00, 19:00-21:00, 23:00
+
+Prices in the September 10, 2001 Day-Ahead Market are correct.
+
+This e-mail information is a copy of the official posting which can be
+found at the following address of our website:
+http://mis.nyiso.com/public/htm/OperMessages/CurrentOperMessages.htm#mm

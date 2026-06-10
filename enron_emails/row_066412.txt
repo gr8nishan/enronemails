@@ -1,0 +1,15 @@
+After Lori Saffer was able to access the application, so we retested and are able to get in at this time.
+
+
+ -----Original Message-----
+From: 	Smith, Chris A.  
+Sent:	Thursday, February 28, 2002 6:32 AM
+To:	Hottap HelpDesk; Kuehl, Toby; Holmes, Bradley; Buchanan, John; Kowalke, Terry; Schoolcraft, Darrell; Blair, Lynn; Nacey, Sheila
+Cc:	Abshire, Scott; Hotte, Steve; Sawyer, Lisa; McFarland, Jean; Kedwaii, Hasan; Wagner, Glenda; Daze, Don
+Subject:	All tests were NOT successfully executed
+
+
+
+All testing was completed, but we encountered problems with accessing the Flow Gas testing.  We have notified the Business Objects On-call, and we will provide an update as it's available.  We have confirmed with the ENW Resolution Center that the Exchange servers are up. 
+
+

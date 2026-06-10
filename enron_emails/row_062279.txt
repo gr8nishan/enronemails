@@ -1,0 +1,3 @@
+Attached is a spreadsheet which indicates my proposed changes to the ICAP curves.  Let me know what you think prior to implementation.
+
+ 

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Jan/Chris/Grundy Center - Lynn's Office
+
+Date:		9/6/2000
+Time:		2:30 PM - 3:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

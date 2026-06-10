@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Winters Ops Meeting - KC (possible early travel)
+
+Date:		10/4/2000
+Time:		9:00 AM - 4:00 PM (Central Standard Time)
+
+Detailed Description:

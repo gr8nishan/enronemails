@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	lunch w/ Kate, Michelle, Mike P., Trisha @TBA
+
+Date:		10/13/2000
+Time:		12:00 PM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

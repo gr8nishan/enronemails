@@ -1,0 +1,4 @@
+The monthly tolerance band is +/- 5%.  You can always find rules like this
+on PG&E's website.  The relevant schedule for this particular question is
+G-BAL.  I'm still trying to verify the actual usage question.  Will get back
+to you soon.

@@ -1,0 +1,35 @@
+
+
+-----Original Message-----
+From: Aegean Capital Transaction Processing
+[mailto:aegean.customer.serv@lycos.com]
+Sent: Monday, January 07, 2002 8:09 PM
+To: sneal4@houston.rr.com
+Subject: Aegean Capital Transaction Confirmation, XID: 2775515
+
+
+scott,
+
+The following transaction was completed successfully.
+This email will serve as your receipt.  For questions,
+please contact us directly.
+
+
+
+    TRANSACTION DETAIL
+    -----------------------------------------------
+    Merchant Name:      Aegean Capital
+    URL or User ID:     http://www.aegeancapital.com
+    Transaction ID:     2775515
+    IP Address:         24.167.12.90
+
+    Description                                Amount  Quantity  Subtotal
+    -----------------------------------------  ------  --------  --------
+    Yearly Subscription                        120.00         1    120.00
+
+    Transaction Total:  $120.00US
+
+
+Sincerely,
+
+Aegean Capital

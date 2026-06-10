@@ -1,0 +1,19 @@
+Sorry, these have been fixed.
+
+Thanks
+
+KK
+
+
+ -----Original Message-----
+From: 	Baxter, Bryce  
+Sent:	Monday, January 14, 2002 3:44 PM
+To:	Keiser, Kam
+Subject:	Deals zeroed out for prior months - not just Dec-01
+
+Kam - these deals were zeroed out for all months, not just Dec-01.  I need the demand charge put back in for the missing months:
+
+CP		Deal		Amount		Month(s)		Fee Type
+NUI Utilities	715090		$9,958,461		11/01			Demand Charge
+VNG		602020		$161,901.45		5/01 - 11/01		Demand Charge
+City of Union	452091		Trigger 838/day @$6.39 	2/01 - 11/01		Trigger

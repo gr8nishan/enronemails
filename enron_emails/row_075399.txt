@@ -1,0 +1,42 @@
+
+
+Start Date: 10/11/01; HourAhead hour: 16;  No ancillary schedules awarded.  No variances detected. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001101116.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- Energy Import/Export Schedule ----
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/11/01
+  TIE_POINT: PVERDE_5_DEVERS
+  INTERCHG_ID: SRP_EPMI_CISO
+  ENGY_TYPE: FIRM
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/11/01
+  TIE_POINT: MALIN_5_RNDMTN
+  INTERCHG_ID: EPMI_CISO_PUGET
+  ENGY_TYPE: NFRM
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/11/01
+  TIE_POINT: PVERDE_5_DEVERS
+  INTERCHG_ID: EPMI_CISO_EPE
+  ENGY_TYPE: NFRM
+
+

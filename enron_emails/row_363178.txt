@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Chelsea in town - El Tiempo
+
+Date:		12/20/2000
+Time:		7:30 PM - 8:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,25 @@
+FYI.
+
+-----Original Message-----
+From: market_relations@nyiso.com [mailto:market_relations@nyiso.com]
+Sent: Thursday, November 29, 2001 4:52 PM
+To: market_relations@nyiso.com
+Subject: NYISO- Multi-Hour Block Transaction Delay
+
+
+
+market_relations@nyiso.com writes to the NYISO_TECH_EXCHANGE Discussion List:
+
+Dear Market Participants,
+
+Because of issues identified in testing, deployment of the multi-hour block
+transaction capability has been delayed until Monday, December 10.  The
+software will be available to run on December 11 for the December 12
+market.
+
+If you have questions, please call your Customer Account Representative or
+Customer Relations at 518-356-6060.
+
+Regards,
+
+Customer Relations

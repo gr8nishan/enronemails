@@ -1,0 +1,6 @@
+REMINDER:
+It is NNG's policy not to provide shipper contract information to any contact that is not the confirming operator at a point. 
+
+An example is: Shipper information at an NGPL point is only available to NGPL and no other party. 
+
+Thanks: John Buchanan

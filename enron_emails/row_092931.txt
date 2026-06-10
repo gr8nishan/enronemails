@@ -1,0 +1,17 @@
+Kam,
+These 4 postids has been restored.
+1043376
+1090407
+1080895
+1136002
+
+We have problem with the backup tape for postid 1117209 which was calculated on April 26, 2001
+The DBA of TAGG/ERMS group will try to restore database for that day, that process
+will take a while ( 3 to 10 days )- sorry for the inconvinient.
+
+If you have any questions please contact me.
+
+Regards,
+
+Truong Vu
+  x 5-3416

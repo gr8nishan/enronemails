@@ -1,0 +1,8 @@
+The current status of the weather server can now be checked at:
+
+http://nahou-apgen01d:9585
+
+
+Once the server is moved to production a new address will be provided.
+
+-Marc

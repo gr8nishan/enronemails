@@ -1,0 +1,14 @@
+	Terry, would you please check with all the teams to day to ensure they
+	have talked with their customers about the scheduled quantities reports.
+	Thanks. Lynn
+
+ -----Original Message-----
+From: 	Herrmann, Jill  
+Sent:	Monday, October 29, 2001 12:11 AM
+To:	DL-ETS TMS Modification Group; Hottap HelpDesk
+Cc:	DL-ETS TMS Production Support
+Subject:	Production Migration 10/28/01
+
+The migration for reinstalling the scheduled quantities reports went well.....I tested all three pipes with K#'s and ID#'s and they came up fine.....I did this for both internal and external.
+
+Jill

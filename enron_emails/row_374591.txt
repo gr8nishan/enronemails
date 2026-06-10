@@ -1,0 +1,34 @@
+Equistar
+
+D	1373	Channel			17
+
+D	8024	Bayport Polymers	3
+
+D	1165	Victoria Polymers	0
+
+D	1399	Matagorda Polymars	4
+
+D	1552	QE1 @ Laporte		10
+
+D	1553	Laporte Polymers	0
+
+D	1334	Syngas Fuels		0
+
+D	1062	Port Arthur		1
+
+D	1384	Chocolate Bayou	10
+__________________________________________
+Subtotal				45
+
+Third Party
+1373
+Phllips					3
+Sempra					15
+N.E.T.					10
+
+1552					
+Morgan and Stanley			5
+___________________________________________
+Sub total				33
+___________________________________________
+Grand total				78

@@ -1,0 +1,5 @@
+
+Not sure which request form everyone is using to set up new gas books.  I was using the one our RISKMGMT/Admin/Requests Templates directory.  Apparently that one is a big dated.  Jennifer Velasco e-mailed me a new request form.  I placed a copy in that directory, file name is: newBLANKBOOKREQUEST.xls
+
+Michael Mattox
+x34317

@@ -1,0 +1,9 @@
+In our original proposal to OPS, the following MAOP's were used:
+
+							Current MAOP					Proposed MAOP
+Bloomfield to Bisti (approx 37 mi.)			1,200 psi					1,250 psi (75% SMYS)	
+Bisti to Gallup (approx 60 mi.)				1,200 psi					1,330 psi (80% SMYS)
+
+Let me know if any additional information is needed.
+
+Max Brown

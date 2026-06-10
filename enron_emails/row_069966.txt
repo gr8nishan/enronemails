@@ -1,0 +1,29 @@
+ <<transmittal letter.doc>>  <<01.doc>>  <<02.doc>>  <<03.doc>>  <<04.doc>>
+ <<04.xls>>  <<05.doc>>  <<06.doc>>  <<07.doc>>  <<08.doc>>  <<09.doc>>
+<<10.doc>>  <<11.doc>>  <<12.doc>>  <<13.doc>>  <<14.doc>>
+
+
+******************************************************************
+This email and any files transmitted with it from the ElPaso
+Corporation are confidential and intended solely for the
+use of the individual or entity to whom they are addressed.
+If you have received this email in error please notify the
+sender.
+******************************************************************
+
+ - transmittal letter.doc 
+ - 01.doc 
+ - 02.doc 
+ - 03.doc 
+ - 04.doc 
+ - 04.xls 
+ - 05.doc 
+ - 06.doc 
+ - 07.doc 
+ - 08.doc 
+ - 09.doc 
+ - 10.doc 
+ - 11.doc 
+ - 12.doc 
+ - 13.doc 
+ - 14.doc 

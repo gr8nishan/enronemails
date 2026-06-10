@@ -1,0 +1,24 @@
+Over the weekend CPR and TAGG were moved to a different set of databases. Because of this move, you will now have different menu options. There are two ways to access these new menu options:
+ 
+1) Log off and log back in 
+2) You can go to Start|Programs|System Utility Applications|Update Start Menu
+ 
+The new menu options contain 'BL'. (i.e. CPR BL Apps and TAGG - BL)
+ 
+If you experience any problems, please call the appropriate pager number and we will try to resolve the issue as soon as possible.
+ 
+Contact Information:
+ 
+Deal Clearing on-call pager: 713-285-8715
+TAGG/ERMS on-call pager: 713-318-5679
+Sitara on-call pager: 713-284-2824
+CPR on-call pager: 713-288-3368
+TDS on-call pager: 713-284-0538
+ 
+Or you can contact me at (W) 713-853-4754 or (C) 713-907-5217.
+ 
+Thank You,
+ 
+Terry 
+ 
+ 

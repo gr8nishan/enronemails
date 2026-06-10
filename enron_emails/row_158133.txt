@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	MRI TEST Dr. Ehini 713-790-1211
+
+Date:		8/24/2000
+Time:		10:00 AM - 4:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

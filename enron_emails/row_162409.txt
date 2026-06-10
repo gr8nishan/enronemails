@@ -1,0 +1,135 @@
+Check out this tool.  The TLR notification via email is especially helpful.  
+The instructions to add this feautre are as follows:  
+
+1) logon to  http://www.friedwire.com/
+
+2)  logon with one of the following usernames
+enron02
+enron03
+enron04
+enron05
+enron06
+
+3)  enter the following password
+enron (in all lowercase letters)
+
+4)  go to the "Market Notices" tab
+
+5)  Click on the link which says " New Email Noitfication"
+
+6)  Click on the subscribe link for the various sources in which you are 
+interested.  The sources are listed under the "Available Market Notice 
+Sources".  Once added, the sources will move to the "My Market Notice E-mail 
+Notification" column.  To remove a source from your subscription list, click 
+the unsubscribe link.
+
+The intertie information on the tab labeled front page can be customized to 
+include specific ties of interest.  Apply the following process
+
+1)  logon to  http://www.friedwire.com/
+
+2)  logon with one of the following usernames
+enron02
+enron03
+enron04
+enron05
+enron06
+
+3)  Go to the front page tab
+
+4)  In the section labeled "My Intertie Flows" go to the "Edit Watchlist" link
+
+5)  Either A) search alphabetically for specific ties using the alphabeltical 
+links or B) search for a specific tie by typing the tie name in the search 
+field
+
+
+Let me know if you have any questions.  Try these direct contacts also.
+
+Additional Fried Wire contacts:
+Bill Townsend extension bill@friedwire.com
+Al Pearson extension 30 al@friedwire.com
+Sturat Wright extension 31 stuart@friedwire.com
+
+Hours of operation 7:30am to 5:30pm (Mtn time)
+
+
+
+
+
+     FriedWire Inc.
+
+
+Traffic Report Product Update
+December 8, 2000 
+
+
+ 
+Look for the  button and follow it to see the expanded functionality in the 
+Traffic Report.  
+
+Click here to logon 
+
+
+Market Notices In Your Email 
+E-mail Notification
+Get operational updates in your mailbox when regional market notices occur 
+for: 
+
+? Transmission Line Relief (TLR) Notices 
+? Emergency redispatch reports 
+? Curtailment Activities 
+? California ISO - Stage 1, 2 and 3 Alerts 
+? Daily Morning Reports from ISOs
+
+
+Power Flows Display Improved 
+Direction & Load Indicator. 
+
+
+New indicator shows intertie loading and change from last tick. 
+
+ 
+Column Sorting
+? Sort by Column:
+Sort any column by clicking on the column heading
+ 
+? &Basic8 and &Detailed8 Views: 
+You control how many columns are displayed 
+
+? Pagination of Long Tables:
+Click on page numbers at the bottom of any page to see the next page of data
+
+
+Map Navigation Improved 
+Now you can simply click on the maps to see the larger version. 
+
+
+
+
+
+
+"Stuart Wright" <stuart@friedwire.com> on 12/08/2000 01:47:50 PM
+To: "christopher.watts@enron.com" <christopher.watts@enron.com>
+cc:  
+
+Subject: FriedWire Traffic Report Product Update
+
+
+Dear Chris,
+
+FriedWire Inc. has released a new version of our Traffic Report.  This
+update is delivered to you to insure that you are aware of the new content
+and capability in the system.
+
+If you have questions, please contact us at the following:
+
+(303)447-0288 - Voice
+(303)447-3274 - Fax
+support@friedwire.com
+www.friedwire.com
+
+
+
+ - Product Update 12_08_00.doc
+

@@ -1,0 +1,22 @@
+FYI
+
+ -----Original Message-----
+From: 	eserver@enron.com@ENRON [mailto:IMCEANOTES-eserver+40enron+2Ecom+40ENRON@ENRON.com] 
+Sent:	Wednesday, April 11, 2001 3:47 PM
+To:	jderric@enron.com
+Subject:	<<Concur Expense Document>> - London
+
+The Approval status has changed on the following report:
+
+Status last changed by:  Automated Administrator
+Expense Report Name: London
+Report Total: $9,779.95
+Amount Due Employee: $9,779.95
+Amount Approved: $9,779.92
+Amount Paid: $0.00
+Approval Status: Pending
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

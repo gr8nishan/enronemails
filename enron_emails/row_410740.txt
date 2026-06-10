@@ -1,0 +1,5 @@
+Hi Kim,
+
+	We should get your Business Objects configured before the Business Objects version upgrade happens Thursday night.  Do you have 10 minutes?
+
+-Ed

@@ -1,0 +1,5 @@
+ 
+
+The workstation team in Houston is pushing a software update to all workstations.  This update will be activated during the logon process on Thursday, January 10.  Please make sure your workstation is logged off the network tonight so the update will be activated when you logon on Thursday.
+ 
+Thanks  

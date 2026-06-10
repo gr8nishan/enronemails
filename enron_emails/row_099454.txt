@@ -1,0 +1,27 @@
+MUODS is the PG&E book of business MDMA.
+---------------------- Forwarded by Vivian Hart/HOU/EES on 07/27/2001 06:22 AM ---------------------------
+
+
+rnayak3@csc.com on 07/25/2001 03:43:31 PM
+To:	vivian.hart@enron.com
+cc:	jlove6@csc.com 
+Subject:	Your request : MBCR 2165 - Part 1
+
+
+Here are the connection details for MUODS. Please setup the TNS & try
+logging in. In case if you have any troubles, please contact me. I am
+working on getting you access to MV90 and will send you asap.
+
+MUODS
+Connection Details
+
+MUODS.WORLD =
+  (DESCRIPTION =
+    (ADDRESS = (PROTOCOL = TCP)(HOST = dubsn-prd7)(PORT = 1521))
+    (CONNECT_DATA =
+      (SID = mup7)
+    )
+  )
+
+Login/ Password = mupread/mupread
+

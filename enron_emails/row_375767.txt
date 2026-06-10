@@ -1,0 +1,13 @@
+
+
+ -----Original Message-----
+From: 	Lim, Francis S.  
+Sent:	Tuesday, November 13, 2001 11:55 AM
+To:	McLaughlin Jr., Errol; Taylor, Joey; Rostant, Justin
+Subject:	Futures Expiration Dates
+
+Both Heating Oil and Gasoline futures
+uses the last business day, prior month
+for expiration dates.
+See the attached excel.
+ 

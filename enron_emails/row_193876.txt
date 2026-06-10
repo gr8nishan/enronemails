@@ -1,0 +1,17 @@
+The following schedules were cut during preschedule and will be reinstated on Real Time:
+
+Upstream:  Puget, Deal Number #708582
+
+Downstream:  Pwx, Deal Number #677686
+
+Old Tag#PWX TAG#10FW  New tag#10GK  Hours and mw cut: 25 for HE23-24
+
+Upstream: Puget, Deal Number #694679
+
+Downstream:  Pwx, Deal Number #680236
+
+Old Tag#PWX TAG#10FW  New Tag #PWX TAG#GL  Hours and mw cut 10 for HE 24
+
+Lisa
+
+

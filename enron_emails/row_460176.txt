@@ -1,0 +1,20 @@
+The following name change was made in GCP today:
+
+CP ID		FROM				TO 
+77241		Maranatha Resources, Inc.	Cavell Energy (Sask) Corporation
+
+The following name correction was made in GCP today:
+
+CP ID		FROM				TO
+52728		Taunton Municipal Light Plant	Taunton Municipal Lighting Plant
+
+Shortname changes have been made in GCP today and reported to ERMS IT for changes as applicable.
+
+Click on link below, then FETCH to view details.  
+
+http://nahou-dmagn01p/ena/livelink.exe?func=ll.login&username=GCPGuest&password=&nextURL=%2fena%2flivelink.exe?func=ll%26objId=11965334objAction=browse&sort=name
+
+Cheryl Johnson
+Enron Net Works
+Global Data Management
+713.853.3103

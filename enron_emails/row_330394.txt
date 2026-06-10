@@ -1,0 +1,13 @@
+Thank you all for your continued support of CommodityLogic.  A few miscellaneous items. . .
+
+SITARA Interface
+From SITARA's production environment, SITARA is currently sending deal data to NomLogic.  The interface from NomLogic to SITARA will be moved into SITARA's production shortly.  Over the next few days, meter updates and changes in NomLogic will not be automatically interfaced back into SITARA.  We will let you know as soon as the SITARA code is moved into production.
+
+UNIFY Interface
+Be sure to select the "Publish to NomLogic" box in UNIFY each time that you open UNIFY Path Manager.  
+
+Confidentiality Agreement
+Please keep in mind that the names of our Beta clients are protected by a confidentiality agreement.  The names should be shared only with those Enron employees who have a clear "need to know."
+
+Thanks again,
+Carrie 

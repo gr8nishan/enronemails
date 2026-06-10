@@ -1,0 +1,27 @@
+8:47:59 Synchronizing Mailbox 'Sanders, Richard B.'
+8:47:59 Synchronizing Hierarchy
+8:48:00 Synchronizing Favorites
+8:48:00 Synchronizing Folder 'Inbox'
+8:48:37 	   54 item(s) added to offline folder
+8:48:37 	   1 item(s) updated in offline folder
+8:48:37 	   1 item(s) changed read-state in offline folder
+8:48:37 	   9 item(s) deleted in offline folder
+8:48:37 Synchronizing Folder 'Outbox'
+8:48:37 Synchronizing Folder 'Sent Items'
+8:48:40 	   9 item(s) added to offline folder
+8:48:40 Synchronizing Folder 'Calendar'
+8:48:43 	   14 item(s) added to offline folder
+8:48:43 	   2 item(s) updated in offline folder
+8:48:43 	   3 item(s) deleted in offline folder
+8:48:43 Synchronizing Folder 'Contacts'
+8:48:44 	   1 item(s) added to offline folder
+8:48:44 	   2 item(s) updated in offline folder
+8:48:44 	   1 view(s)/form(s) updated in offline folder
+8:48:44 Synchronizing Folder 'Drafts'
+8:48:44 Synchronizing Folder 'Journal'
+8:48:44 Synchronizing Folder 'Notes'
+8:48:44 Synchronizing Folder 'Tasks'
+8:48:45 	   3 item(s) deleted in offline folder
+8:48:45 Synchronizing Views
+8:48:46 Synchronizing Forms
+8:48:47 Done

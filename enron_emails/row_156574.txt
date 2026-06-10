@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Jean  . Adams
+Status last changed by:  Automated Administrator
+Expense Report Name: Great River Energy
+Report Total: $515.09
+Amount Due Employee: $515.09
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

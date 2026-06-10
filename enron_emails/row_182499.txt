@@ -1,0 +1,7 @@
+
+JSavitt@nyiso.com writes to the NYISO_TECH_EXCHANGE Discussion List:
+
+Prices in the 13 October 2001 real-time market and the 14 October 2001 DAM
+are correct.
+Pursuant to ECA-B the NYISO is reserving HB 15 at all four external proxy
+buses.

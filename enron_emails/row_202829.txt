@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Gene E. Humphrey
+Status last changed by:  Automated Administrator
+Expense Report Name: Gene E. Humphrey
+Report Total: $870.54
+Amount Due Employee: $870.54
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

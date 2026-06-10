@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Imbalance Invoice Miscalculations Meeting w/Rick, Larry and Rob - your office
+
+Date:		10/17/2000
+Time:		11:00 AM - 12:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

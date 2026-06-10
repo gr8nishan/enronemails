@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Richard S. Shapiro
+Status last changed by:  Automated Administrator
+Expense Report Name: RS102601
+Report Total: $4,407.80
+Amount Due Employee: $4,407.80
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

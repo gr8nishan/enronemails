@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Michelle A. Blaine
+Status last changed by:  Automated Administrator
+Expense Report Name: Blaine November Expenses
+Report Total: $2,936.52
+Amount Due Employee: $2,936.52
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

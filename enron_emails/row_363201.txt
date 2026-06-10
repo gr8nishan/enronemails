@@ -1,0 +1,14 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	EB37C1 - Data for Analysis Mtg./Investor Relations
+
+Date:		3/29/2001
+Time:		1:30 PM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:
+
+Attendees: 	Brian Heinrich
+		Karen Snow

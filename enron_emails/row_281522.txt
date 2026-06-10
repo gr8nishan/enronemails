@@ -1,0 +1,9 @@
+Company: 000236     Arng: 37147-01890     Eff Date: 2001-05-31
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     1,499                 1,499
+Working                       1,499                 1,499
+Capacity Allocation           1,499                 1,499
+Confirmed                         0  NGU                0

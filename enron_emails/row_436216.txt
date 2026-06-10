@@ -1,0 +1,121 @@
+Klaus,
+I spoke with Hollis.
+He sounds fine.
+He is not sure when he will be back to work.
+They still do not know exactly what happened.
+
+
+I spoke with Mark Fisher.
+
+He is in Hollis' group.
+
+He can support your request, but he needs more information.
+
+Please contact him after our Thursday SCADA conference call.
+
+Mark Fisher
+661-823-6545
+
+Mark,
+Please see Klaus' request below.
+
+I've included Klaus' contact information.
+
+Klaus Holtel
+011-49-5971-980-1122 office
+011-49-171 635 7034 mobile
+
+Thank you.
+
+Ron
+
+
+
+
+Klaus Holtel@TWTDE
+05/22/2002 09:58 AM
+To: Ronald Brzezinski/EWC/Enron@ENRON, Kevin.Cousineau@ENRON@TWTDE
+cc: Martin Essing/DEVELOP/TWT/DE@TWTDE 
+
+Subject: Spannungswerte USA
+
+Ron,
+
+I have heard that Hillis is a hospital. Is it true?
+Can you support us?
+
+Kind Regards, 
+Klaus
+---------------------- Weitergeleitet von Klaus Holtel/DEVELOP/TWT/DE am 
+22.05.2002 18:55 ---------------------------
+
+
+Klaus Holtel
+22.05.2002 15:33
+An: Hollis Kimbrough/EWC/Enron@ENRON
+Kopie: Martin Essing/DEVELOP/TWT/DE@TWTDE 
+Thema: Spannungswerte USA
+
+Hi Hollis,
+
+how are you? I hope everything is fine!
+
+Hollis, at the meeting in Spain you told me, that it is no problem for you to 
+support us in Germany with data from US sites. 
+Now, Martin Essing from the group "BUG" need the following data over the 
+lifetime of the turbine.
+
+Site:   Turbine  Data
+Indian Mesa  #34, #56    10sec. averrage: Voltage Phase A, Voltage Phase B, 
+Voltage Phase C, Power, cos phi
+Indian Mesa  #34, #56    10min. averrage: Voltage Phase A, Voltage Phase B, 
+Voltage Phase C, Power, cos phi
+Indian Mesa  #34, #56    24h averrage: Voltage Phase A, Voltage Phase B, 
+Voltage Phase C, Power, cos phi
+
+Trent Mesa  #1, #5, #10, #15  10sec. averrage: Voltage Phase A, Voltage Phase 
+B, Voltage Phase C, Power, cos phi
+Trent Mesa  #1, #5, #10, #15  10min. averrage: Voltage Phase A, Voltage Phase 
+B, Voltage Phase C, Power, cos phi
+Trent Mesa  #1, #5, #10, #15  124h averrage: Voltage Phase A, Voltage Phase 
+B, Voltage Phase C, Power, cos phi
+
+
+Thank you Hollis for your support.
+
+Kind Regards,
+Klaus Holtel 
+GE Wind Energy GmbH
+SCADA Development
+Holsterfeld 16
+48499 Salzbergen, Germany
+
+
+
+---------------------- Weitergeleitet von Klaus Holtel/DEVELOP/TWT/DE am 
+22.05.2002 15:21 ---------------------------
+Von: Martin Essing am 22.05.2002 15:00
+An: Klaus Holtel/DEVELOP/TWT/DE@TWTDE
+Kopie:  
+Thema: Spannungswerte USA 
+
+Tach, wie besprochen:
+
+von den Anlagen  Indian Mesa  #34 und #56 sowie von einigen beliebigen 
+Anlagen in Trend Mesa h,tte ich gerne die Netzspannungswerte / Leistung /cos 
+phi
+
+als Minutenmittelwerte Tagesmittelwerte Sekundenwerte   (minana%s dayana%s 
+secana%s blitze)
+ 
+
+Martin
+
+
+
+
+
+
+
+
+

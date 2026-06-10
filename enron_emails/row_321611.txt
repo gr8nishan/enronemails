@@ -1,0 +1,42 @@
+Any luck with the changes we have requested?
+JMF
+
+ -----Original Message-----
+From: 	Crooks, William  
+Sent:	Thursday, September 27, 2001 4:45 PM
+To:	Forney, John M.
+Subject:	FW: Enpower changes
+
+John:
+
+	We are looking at this for you.  I will contact you tomorrow for any further required information.
+
+Regards,
+Bill x53492
+
+ -----Original Message-----
+From: 	Luu, Duong  
+Sent:	Thursday, September 27, 2001 4:42 PM
+To:	Crooks, William
+Subject:	FW: Enpower changes
+
+
+
+ -----Original Message-----
+From: 	Forney, John M.  
+Sent:	Thursday, September 27, 2001 11:02 AM
+To:	Luu, Duong
+Cc:	Day, Smith L.; Dahlke, Andrea
+Subject:	Enpower changes
+
+
+
+Duong,
+
+Can I get a change in Enpower?   We have done this type thing on the West desk:
+
+For every counterparty "Ercot Imbalance" ,   I would like the Risk Mark to market flag set to "off"  automatically.     When this manual process does not get done,  we have settlement problems.
+
+What do you think?
+
+JForney

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Paul T. Lucci
+Status last changed by:  Automated Administrator
+Expense Report Name: PL112101
+Report Total: $663.73
+Amount Due Employee: $663.73
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

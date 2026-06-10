@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	All Day PRC Mtg. EB4102
+
+Date:		12/6/2000
+Time:		10:30 AM - 5:00 PM (Central Standard Time)
+
+Detailed Description:

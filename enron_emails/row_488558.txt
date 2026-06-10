@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Alberto  . Levy
+Status last changed by:  Automated Administrator
+Expense Report Name: AL102301
+Report Total: $1,759.24
+Amount Due Employee: $1,759.24
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Z - Please do not schdule any meetings during this time before talking to me.  thanks, stacey
+
+Date:		1/12/2001
+Time:		8:00 AM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

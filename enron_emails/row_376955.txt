@@ -1,0 +1,3 @@
+FUTURES = $403,266,140
+
+Exchange Options have liquidated out of the book.

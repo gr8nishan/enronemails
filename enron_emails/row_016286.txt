@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Gwyn E. Koepke
+Status last changed by:  Automated Administrator
+Expense Report Name: The Economist
+Report Total: $49.90
+Amount Due Employee: $49.90
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,32 @@
+SC Settlement Contacts:
+
+
+IMPORTANT NOTICE
+FINAL Draft ISO Charge Matrix & Statement File Specification (V13.2) 
+
+Attached for your reference are the final draft of the ISO Settlement Files
+Specification and ISO Charge Matrix (version 13.2) .  This release supports
+the implementation of  the following settlement functions pursuant to the
+FERC Order dated 6/19/01:
+*	Credit Risk Adder; and
+*	Emissions & Start-Up Cost Recovery.
+
+The first draft of the Files Specification and Charge Matrix (version 13.2)
+was distributed for comments on 7/26/01.  Minor clarifications have been
+added subsequently.  Two new charge types (593 and 594) which would only be
+used internally by ISO were also added. 
+
+The Credit Risk Adder and the new Emission & Start-Up Cost Recovery scheme
+went into effect on trade date 6/21/2001.  The statements for 6/21 will be
+issued on 8/15/2001.
+
+Please direct your questions and comments related to the attached documents
+to Mr. C. P. Ng via email (cng@caiso.com).
+
+ <<Charge Matrix (Automated Chrg Types) - Version 13.2 - 080101 -
+Draft.xls>>  <<File Spec - Version 13.2 - 080101 - Draft.doc>> 
+----------------------------------------------------------------------------
+-
+
+Client Relations Communication
+CRCommunications@caiso.com

@@ -1,0 +1,24 @@
+11:22:53 Synchronizing Mailbox 'Mann, Kay'
+11:22:53 Synchronizing Hierarchy
+11:22:53 Synchronizing Favorites
+11:22:53 Synchronizing Folder 'Inbox'
+11:23:12 	   34 item(s) added to offline folder
+11:23:12 	   2 item(s) updated in offline folder
+11:23:12 	   41 item(s) deleted in offline folder
+11:23:12 	   1 view(s)/form(s) updated in offline folder
+11:23:12 Synchronizing Folder 'Outbox'
+11:23:12 Synchronizing Folder 'Sent Items'
+11:23:14 	   9 item(s) added to offline folder
+11:23:14 	   35 item(s) deleted in offline folder
+11:23:14 	   1 view(s)/form(s) updated in offline folder
+11:23:14 Synchronizing Folder 'Calendar'
+11:23:17 	   4 item(s) added to offline folder
+11:23:17 	   7 item(s) updated in offline folder
+11:23:17 Synchronizing Folder 'Contacts'
+11:23:17 Synchronizing Folder 'Drafts'
+11:23:17 Synchronizing Folder 'Journal'
+11:23:17 Synchronizing Folder 'Tasks'
+11:23:17 Synchronizing Folder 'Notes'
+11:23:17 Synchronizing Views
+11:23:17 Synchronizing Forms
+11:23:18 Done

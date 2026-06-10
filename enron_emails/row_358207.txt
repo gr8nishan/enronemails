@@ -1,0 +1,10 @@
+http://192.168.107.17/mos/start.jsp
+The following are the user ids (password is same as user id) for MOS Portal login. Please let me know if you have any questions.
+-Rao
+
+  User			User id
+Ryan Williams 		rwillia8
+Seung taek oh 	 	soh2
+Jeff King 		jking6
+Paul Schiavone  	pschiavo
+Doug Smith  		dsmith3

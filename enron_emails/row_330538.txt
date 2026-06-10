@@ -1,0 +1,35 @@
+Congratulations! This eBay item has successfully ended.
+
+Item name:              1980 TOPPS RICKEY HENDERSON ROOKIE PSA 8 NQ
+Item number:            1013506357
+Final price:            $62.85
+End date:               Oct-05-01 19:27:55 PDT
+Number of bids:         17
+Seller User ID:         bestdad
+Seller email:           msipe@conninc.com
+High-bidder User ID:    jason.wolfe@enron.com
+High-bidder email:      jason.wolfe@enron.com
+
+
+
+To view this item for up to 90 days, click here:
+http://cgi.ebay.com/aw-cgi/eBayISAPI.dll?ViewItem&item=1013506357&ed=1002335275
+
+Here's what to do next:
+
+
+
+- The bidder and seller should contact each other within three business days to complete the sale.  Winning bidders should send payment directly to the seller.
+If you need help, click here: http://cgi3.ebay.com/aw-cgi/eBayISAPI.dll?MemberSearchShow
+
+
+
+- Once you complete the transaction, please leave feedback at: http://cgi2.ebay.com/aw-cgi/eBayISAPI.dll?LeaveFeedbackShow&item=1013506357
+
+
+
+
+
+
+Copyright 1995-2001 eBay Inc. All Rights Reserved. Designated
+trademarks and brands are the property of their respective owners.

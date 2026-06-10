@@ -1,0 +1,14 @@
+The following employee will transfer to ETS effective 1/1/02:
+
+		Employee name:			Stephen Allen
+		Effective date:				1/1/02
+		Transfer In/Out:				IN
+		Old company name:			Enron Corp.
+		Old company position:			Dir. Health & Safety
+		New company name:			Northern Natural Gas
+		New company position:			Dir. Facility Audits
+
+Thank you,
+Miranda Southard
+ETS HR
+x3-6252

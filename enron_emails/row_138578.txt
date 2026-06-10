@@ -1,0 +1,29 @@
+The following servers will be coming down, please see below for more details and scheduled times
+
+
+
+-------------------------------------------------------------
+
+          SYSTEM OUTAGE NOTIFICATION      
+
+-------------------------------------------------------------
+
+FOR:  PR1 - Apollo Production
+
+
+Outage Start: (CST) 10/11/2001 at 10:30:00 PM
+
+Outage End: (CST) 10/11/2001 at 11:59:00 PM
+
+Outage Abstract:  System performance analysis
+
+Outage Description: Performance analysis will be performed.
+
+Outage Implication: no access during outage
+
+Contact Name:basis on-call   #:  713-345-7282
+
+
+
+
+

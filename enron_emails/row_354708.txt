@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Russell W. Ballato
+Status last changed by:  Automated Administrator
+Expense Report Name: Group Mtg.
+Report Total: $70.00
+Amount Due Employee: $70.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

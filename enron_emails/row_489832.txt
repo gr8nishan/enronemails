@@ -1,0 +1,15 @@
+The following name correction was completed in GCP today:
+
+CP ID		FROM						TO
+160982		Malik Auto Center				George Bell Trucking Ltd., dba Malik Auto Center
+
+Shortname changes will be coordinated with ERMS IT on Friday, November 30.
+
+Thanks, 
+
+
+Ruby Kyser
+Global Data Management
+       713-345-8136
+Fax 713-646-5797
+ruby.kyser@enron.com

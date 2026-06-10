@@ -1,0 +1,18 @@
+Jon
+I would like 1 year pricing out of Oct 01 for the following volume:
+
+Oct 	3441
+Nov	4871
+Dec	5347
+Jan	5911
+Feb	4230
+Mar	3979
+Apr	2580
+May	1996
+June	907
+July	989
+Aug	1094
+Sept	2054
+
+Many thanks 
+Kate

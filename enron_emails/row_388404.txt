@@ -1,0 +1,29 @@
+This is an automatically generated Delivery Status Notification.
+
+THIS IS A WARNING MESSAGE ONLY.
+
+YOU DO NOT NEED TO RESEND YOUR MESSAGE.
+
+Delivery to the following recipients has been delayed.
+
+       tom.bruce-jones@enron.com
+       jeff.kabel@enron.com
+       joern.schmidt@enron.com
+       jonathan.schube@enron.com
+
+
+
+
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=MCAUSHOL>
+To: Causholli, Monika </O=ENRON/OU=NA/CN=RECIPIENTS/CN=MCAUSHOL>, Aguilera-Peon, Maria Teresa </O=ENRON/OU=NA/CN=RECIPIENTS/CN=MAGUILE2>, Allan, David </O=ENRON/OU=NA/CN=RECIPIENTS/CN=DALLAN>, Biggerstaff, Finley </O=ENRON/OU=NA/CN=RECIPIENTS/CN=FBIGGER>, Bosek, Laura </O=ENRON/OU=NA/CN=RECIPIENTS/CN=LBOSEK>, Boudreaux, Jay </O=ENRON/OU=NA/CN=RECIPIENTS/CN=JBOUDRE>, Braune, Carlos </O=ENRON/OU=NA/CN=RECIPIENTS/CN=CBRAUNE>, Bruce-Jones, Tom </O=ENRON/OU=NA/CN=RECIPIENTS/CN=EU/CN=RECIPIENTS/CN=TBRUCEJO>, Bruch, Greg </O=ENRON/OU=NA/CN=RECIPIENTS/CN=GBRUCH>, Bryja, James </O=ENRON/OU=NA/CN=RECIPIENTS/CN=JBRYJA>, Carter, Karen E. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=KCARTER4>, Carter, Ray </O=ENRON/OU=NA/CN=RECIPIENTS/CN=RCARTER2>, Conner, Andrew R. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=ACONNE1>, Connor, Eric </O=ENRON/OU=NA/CN=RECIPIENTS/CN=ECONNOR>, Crane, Bob </O=ENRON/OU=NA/CN=RECIPIENTS/CN=BCRANE>, Daetz, Milagros </O=ENRON/OU=NA/CN=RECIPIENTS/CN=MDAETZ>, Dimitry, Dirk </O=ENRON/OU=NA/CN=RECIPIENTS/CN=DDIMITRY>, Dutton, Cassandra S. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=CDUTTON>, Ferrell, Daniel </O=ENRON/OU=NA/CN=RECIPIENTS/CN=DFERRELL>, Forster, Avril </O=ENRON/OU=NA/CN=RECIPIENTS/CN=AFORSTER>, Golden, Sally </O=ENRON/OU=NA/CN=RECIPIENTS/CN=SGOLDEN>, Haque, Fariha </O=ENRON/OU=NA/CN=RECIPIENTS/CN=FHAQUE2>, Helfrich, Christopher A. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=CHELFRI>, Hernandez, Morela </O=ENRON/OU=NA/CN=RECIPIENTS/CN=MHERNAN3>, Juvane, Danilo </O=ENRON/OU=NA/CN=RECIPIENTS/CN=DJUVANE>, Kabel, Jeff </O=ENRON/OU=NA/CN=RECIPIENTS/CN=EU/CN=RECIPIENTS/CN=JKABEL>, Kanji, Ayesha </O=ENRON/OU=NA/CN=RECIPIENTS/CN=AKANJI>, Kelemen, Andy </O=ENRON/OU=NA/CN=RECIPIENTS/CN=AKELEME>, Malcolm, Rodney </O=ENRON/OU=NA/CN=RECIPIENTS/CN=RMALCOL>, Mccormick, George </O=ENRON/OU=NA/CN=RECIPIENTS/CN=GMCCORM>, Monroe, James </O=ENRON/OU=NA/CN=RECIPIENTS/CN=JMONROE3>, Pizzolato, Paul </O=ENRON/OU=NA/CN=RECIPIENTS/CN=PPIZZOL>, Reed, Andrea V. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=AREED>, Rickard, Craig </O=ENRON/OU=NA/CN=RECIPIENTS/CN=CRICKARD>, Robinson, Richard T. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=RROBINS>, Saltiel, Robert </O=ENRON/OU=NA/CN=RECIPIENTS/CN=RSALTIEL>, Schmidt, Joern </O=ENRON/OU=NA/CN=RECIPIENTS/CN=EU/CN=RECIPIENTS/CN=JSCHMIDT>, Schube, Jonathan </O=ENRON/OU=NA/CN=RECIPIENTS/CN=EU/CN=RECIPIENTS/CN=JSCHUBE>, Stapley, Cecil </O=ENRON/OU=NA/CN=RECIPIENTS/CN=CSTAPLEY>, Wales, Stacey </O=ENRON/OU=NA/CN=RECIPIENTS/CN=SWALES>
+Date: Saturday, October 20, 2001 1:18:51 GMT
+Subject: 
+
+Hello everyone,
+ 
+Attached is the market wrap for the week of Oct 19. If you have any questions you can contact me.
+ 
+thanks,
+Monika Causholli

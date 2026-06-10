@@ -1,0 +1,19 @@
+this means that there will be a full and complete model office refresh this weeken
+
+ -----Original Message-----
+From: 	Brady, Andy  
+Sent:	Thursday, October 18, 2001 1:31 PM
+To:	Dunnaway, Tina; Hill, Larry; Waters, Margaret
+Cc:	Kedwaii, Hasan
+Subject:	Model Office
+
+It sounds as if, despite the concerns we had earlier in the week, it is alright to go ahead and do a full refresh of the model office environment, including TSS.  Larry's testing database is totally separate and is not set to get automatically updated.
+
+Thanks!
+
+ab.
+
+Andy Brady
+Enron Transportation Service, IT
+Work Phone - 713-853-7110
+Work Fax - 713-853-6756

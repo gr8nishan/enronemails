@@ -1,0 +1,9 @@
+Dave,
+
+The price file is located in :
+
+O:/Industrial Markets/Fundamentals/Paper/Pulp/RISI Prices
+
+Open this file as read only. The prices are in the first tab
+
+Monika

@@ -1,0 +1,34 @@
+
+
+Start Date: 10/27/01; HourAhead hour: 15;  No ancillary schedules awarded.  Variances detected.
+Variances detected in SC Trades schedule. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001102715.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- SC Trades Schedule ----
+$$$ Variance found in table tblInt_Interchange.
+     Details: (Hour: 15 / Preferred: -914.00 / Final: -964.00)
+  TRANS_TYPE: FINAL
+  SC_ID: EPMI
+  MKT_TYPE: 2
+  TRANS_DATE: 10/27/01
+  TRADING_SC: APX1
+  PNT_OF_INTRC: NP15
+  SCHED_TYPE: ENGY
+  PURCH_SALE: 1
+  DEAL_NO: 1
+$$$ Variance found in table tblInt_Interchange.
+     Details: (Hour: 15 / Preferred: -798.00 / Final: -748.00)
+  TRANS_TYPE: FINAL
+  SC_ID: EPMI
+  MKT_TYPE: 2
+  TRANS_DATE: 10/27/01
+  TRADING_SC: APX1
+  PNT_OF_INTRC: SP15
+  SCHED_TYPE: ENGY
+  PURCH_SALE: 1
+  DEAL_NO: 1
+

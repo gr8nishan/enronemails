@@ -1,0 +1,19 @@
+please approve this.
+
+ -----Original Message-----
+From: 	enron_update@concureworkplace.com@ENRON  
+Sent:	Friday, November 09, 2001 9:17 AM
+To:	Neal, Scott
+Subject:	<<Concur Expense Document>> - Dinner
+
+The following expense report is ready for approval:
+
+Employee Name: Peter F. Keavey
+Status last changed by:  Automated Administrator
+Expense Report Name: Dinner
+Report Total: $359.88
+Amount Due Employee: $359.88
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

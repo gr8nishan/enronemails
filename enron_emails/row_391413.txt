@@ -1,0 +1,20 @@
+thanks.
+PL
+
+
+ -----Original Message-----
+From: 	Husain, Karima  
+Sent:	Monday, November 05, 2001 4:01 PM
+To:	Abel, Chris; Anderson, Diane; Araujo, Thomas; Baumbach, David; Brackett, Debbie R.; Brown, Matt A.; Bruce, Michelle; Clay, Monica; Couch, Greg; Gillis, Brian; Giron, Darron C.; Glover, Sheila; Gossett, Jeffrey C.; Hall, D. Todd; Hanson, Kristen J.; Harrell, Willie; Hernandez, Nancy; Ihrig, Chad; Jacobsen, John; Keiser, Kam; Lafave, Jill; Lim, Francis S.; Lombardi, Kelly; Love, Phillip M.; Mao, Shari; McLaughlin Jr., Errol; Prejean, Frank; Reeves, Kathy; Sorenson, Jefferson D.; Sweeney, Kevin; Swinney, John; Vasan, Sue; Victorio, Tom; Wei, Zhiyong
+Subject:	ERMT
+Importance:	High
+
+All,
+
+We're experiencing some database-related issues at the moment with the ERMT database.  The DBAs are looking into the problem right now & it will be resolved soon.  We'll keep you posted of the status.
+
+Thanks & regards,
+
+Karima Husain
+Project Manager, Gas Tactical
+(713) 345-7252

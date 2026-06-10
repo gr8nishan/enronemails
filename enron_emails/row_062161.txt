@@ -1,0 +1,10 @@
+There will be a previously approved outage of the Market Database today
+from 15:30 to approximately 15:45.
+The market interfaces affected will be the Portal and API. These should
+return to operation on or about 15:45.
+If you have technical issues after 15:45, please contact the ERCOT Help
+Desk at 512-248-3800.
+
+ERCOT Client Relations
+ClientRelations@ercot.com
+512-248-3900

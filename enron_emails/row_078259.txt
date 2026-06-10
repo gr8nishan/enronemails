@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Tamara J. Black
+Status last changed by:  Automated Administrator
+Expense Report Name: Cellular Bill
+Report Total: $151.09
+Amount Due Employee: $151.09
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

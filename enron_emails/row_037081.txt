@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Sheila M. Nacey
+Status last changed by:  Automated Administrator
+Expense Report Name: Nacey/October
+Report Total: $676.01
+Amount Due Employee: $676.01
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

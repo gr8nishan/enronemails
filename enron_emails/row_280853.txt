@@ -1,0 +1,35 @@
+I personally prefer Microsoft Word.
+
+Err.. I mean...
+
+*runs from the pitchfork wielding mob*
+
+-----Original Message-----
+From: mikeraz@patch.com [mailto:mikeraz@patch.com]
+Sent: Wednesday, February 06, 2002 4:50 PM
+To: Randal L. Schwartz
+Cc: Curtis Poe; Austin Schutz; pdx-pm-list@pm.org
+Subject: Re: Next pdx.pm meeting
+
+
+On Wed, Feb 06, 2002 at 03:40:52PM -0800, Randal L. Schwartz typed:
+> When you enter "emacs index.html", you can type "backspace" "h" to
+> get help on how to use it.  Or try pico... it's even easier.
+
+What is this blather?
+
+emacs? pico? What happened to using real tools like sed and awk?
+
+--
+    Michael Rasmussen  aka  mikeraz
+   Be appropriate && Follow your curiosity
+   "They that give up essential liberty to obtain
+   temporary safety, deserve neither liberty nor safety."
+				-- Benjamin Franklin
+     But keep in mind:
+Any member introducing a dog into the Society's premises shall be
+liable to a fine of one pound.  Any animal leading a blind person shall
+be deemed to be a cat.
+		-- Rule 46, Oxford Union Society, London
+TIMTOWTDI
+TIMTOWTDI

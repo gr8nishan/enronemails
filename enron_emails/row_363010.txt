@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Personal Appointment
+
+Date:		1/31/2001
+Time:		6:00 PM - 7:20 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

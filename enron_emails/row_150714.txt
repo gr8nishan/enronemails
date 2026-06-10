@@ -1,0 +1,70 @@
+---------------------- Forwarded by Angie Zeman/Corp/Enron on 08/02/2000 
+09:34 AM ---------------------------
+To: Beverly Beaty/HOU/ECT@ECT, Robert Allwein/HOU/ECT@ECT, Joann 
+Collins/Corp/Enron@ENRON, Angie Zeman/Corp/Enron@ENRON
+cc:  
+Subject: Appalachian Update & Scheduled 8/15/00 Meeting
+
+FYI.......
+---------------------- Forwarded by Victor Lamadrid/HOU/ECT on 08/02/2000 
+09:28 AM ---------------------------
+
+
+MARY THERESA FRANKLIN
+08/02/2000 09:24 AM
+To: Nelson Ferries/Corp/Enron@ENRON, Victor Lamadrid/HOU/ECT@ECT, Bryce 
+Baxter/HOU/ECT@ECT, Katherine L Kelly/HOU/ECT@ECT, Gloria G 
+Barkowsky/HOU/ECT@ECT, Wade R Price/HOU/ECT@ECT, LaShanda 
+Poledore/Corp/Enron@ENRON
+cc: John M Singer/Corp/Enron@ENRON, James T Javins/DUB/EES@EES, Jeanne 
+Wukasch/Corp/Enron@ENRON, Brent A Price/HOU/ECT@ECT, Fred 
+Lagrasta/HOU/ECT@ECT, William Kelly/HOU/ECT@ECT 
+Subject: Appalachian Update & Scheduled 8/15/00 Meeting
+
+After reviewing the Action Items from 07/17/2000 and more thoroughly 
+analyzing the &validation task8 assigned to John Singer and myself, we have 
+changed our approach.  Instead, I recruited Jeanne Wukasch to help pull 
+together a more effective strategy and assist with the cleanup process.  We 
+are calling on Jim Javin and John Singer to rule only on exceptions or 
+conflicts in data. Also, we are meeting with Logistics and IT to establish a 
+workable solution to clear-up paths with more than one deal.  Our review of 
+the Appalachian data is based primarily on wellhead activity from the 
+following sources:
+
+Path Manager Supply ) This gives us the ability to sort data easily, provide 
+views of deals and path relationships.  This screen allows us to identify 
+duplicate deals under the same meter and incorrect trading desk assignments.  
+We can also trace purchase information to the transport detail.
+Unify Transaction List ) This is an extract of Apr-00 production data out of 
+Unify Purchase and Transport files.  This list permits us to compare purchase 
+price deducts vs. transport payments by meter.  (Manual payments and the 
+inconsistencies in the Unify set-up of pipe structures will require 
+additional effort in this area.)  The end result of our efforts will provide:
+
+a deal reference for meters listed more than once
+consolidation of wellhead deals by pipe
+correct Market East regional designation
+purchase deducts not corresponding to pipeline payments
+meters without purchase payments
+incorrect price adjustments for transport cost
+
+ A status update has been scheduled for August 15 at 1 PM in room EB 3014.  
+Our goal is to have completed Gatherco and CNR wellheads.  To date our 
+progress has revealed:
+
+Meters with multiple deals     73
+Meters not on Market East deals    167
+Different counter-parties with the same meter   13
+Deducts missing from the purchase price   47
+Purchase prices with incorrect deducts   85
+Meters missing purchase expense    16
+		
+		
+		
+		
+		
+		
+		
+
+
+

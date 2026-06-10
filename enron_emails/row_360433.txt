@@ -1,0 +1,11 @@
+ Topics to be addressed include:
+
+1.	Overview of existing stress/scenario testing processes
+Errol McLaughlin - Gas
+Stacey White - Power
+
+2.	Recap of the Stress VaR capabilities within RiskTrac (let me know if you need a copy of RAC's demonstration materials from our last meeting)
+
+3.	Development of the overall methodology
+
+Please mark you calendars for Wednesday's 2-3 as the standing weekly meeting for this task force.

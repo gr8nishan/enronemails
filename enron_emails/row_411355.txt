@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Mark R. McConnell
+Status last changed by:  Automated Administrator
+Expense Report Name: Expense Report
+Report Total: $115.84
+Amount Due Employee: $115.84
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

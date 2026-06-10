@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Matthew M. Lorenz
+Status last changed by:  Automated Administrator
+Expense Report Name: Minnesota Power Outing
+Report Total: $107.88
+Amount Due Employee: $107.88
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

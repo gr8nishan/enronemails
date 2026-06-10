@@ -1,0 +1,5 @@
+
+
+All testing was completed, but we encountered problems with accessing the Flow Gas testing.  We have notified the Business Objects On-call, and we will provide an update as it's available.  We have confirmed with the ENW Resolution Center that the Exchange servers are up. 
+
+

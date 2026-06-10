@@ -1,0 +1,15 @@
+We have been notified by the Business Objects on-call that the Flow Gas system is functioning properly again.
+
+
+ -----Original Message-----
+From: 	Smith, Chris A.  
+Sent:	Thursday, February 07, 2002 6:29 AM
+To:	Hottap HelpDesk; Kuehl, Toby; Holmes, Bradley; Buchanan, John; Kowalke, Terry; Schoolcraft, Darrell; Blair, Lynn; Nacey, Sheila
+Cc:	Abshire, Scott; Hotte, Steve; Sawyer, Lisa; McFarland, Jean; Kedwaii, Hasan; Wagner, Glenda; Daze, Don
+Subject:	All tests were NOT successfully executed
+
+
+
+All testing was completed, but we encountered problems during the Flow Gas testing.  The Business Objects on-call was notified, and they are looking into the problem.  They will update us as they have more information.   We have confirmed with the ENW Resolution Center that the Exchange servers are up. 
+
+

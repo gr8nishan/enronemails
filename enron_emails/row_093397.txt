@@ -1,0 +1,1 @@
+/usr/openwin/bin/xterm -ls -sb -display @d -n $host -T $host -r -sl 3000

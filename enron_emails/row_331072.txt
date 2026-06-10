@@ -1,0 +1,7 @@
+We have created a userid for you in Sitara Parallel
+
+	userid: jwolfe
+	password: jwolfe
+
+Thanks
+Meena

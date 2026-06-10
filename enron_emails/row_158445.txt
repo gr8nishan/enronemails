@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Jan & Ava-Vacation Day
+
+Date:		10/13/2000
+Time:		8:00 AM - 9:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,7 @@
+Serena & Lisa,
+
+I have not been getting the EPE pre-schedules.  I think there is more than one address group out there for real time.  The correct group is as follows;
+
+DL-UBSWEnergyRealPortlandRealTime
+
+Thanks A-Lot!

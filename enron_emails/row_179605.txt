@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Matthew  . Commons
+Status last changed by:  Automated Administrator
+Expense Report Name: MC111501
+Report Total: $104.62
+Amount Due Employee: $104.62
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

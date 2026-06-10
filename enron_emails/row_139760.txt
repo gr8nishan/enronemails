@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Esther Buckley
+Status last changed by:  Automated Administrator
+Expense Report Name: JMcKay's Expense Report
+Report Total: $145.94
+Amount Due Employee: $145.94
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

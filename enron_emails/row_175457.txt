@@ -1,0 +1,14 @@
+
+ -----Original Message-----
+From: 	Platter, Phillip  
+Sent:	Tuesday, March 12, 2002 7:19 PM
+To:	Bishop, Serena; Gang, Lisa
+Subject:	Portland Real time address list
+
+Serena & Lisa,
+
+I have not been getting the EPE pre-schedules.  I think there is more than one address group out there for real time.  The correct group is as follows;
+
+DL-UBSWEnergyRealPortlandRealTime
+
+Thanks A-Lot!

@@ -1,0 +1,6 @@
+K# .3924 Cut 3119 Going to Emporia
+K# .6507 Cut 234   Going to Zone 6
+K# 4.0160 Cut 44   Going to Zone 3 Pool
+K# 3.8924 Cut 2475 Going to Z6
+
+All These volumes are delivered.

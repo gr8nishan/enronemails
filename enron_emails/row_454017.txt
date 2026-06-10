@@ -1,0 +1,20 @@
+
+
+ Robin: Here is the database we created which contains a description and
+summary of all subpoenas issued to date against Enron entities. It also
+lists each individual document request made by the California AG, PUC and
+the Senate sorted by subject matter of the request. You may find this
+helpful as you address document production issues for Enron in Houston.
+
+>  <<Data Requests.rtf>>
+
+=======================================================
+This email message is for the sole use of the intended recipient(s) and may contain confidential and privileged information. Any unauthorized review, use, disclosure or distribution is prohibited. If you are not the intended recipient, please contact the sender by reply email and destroy all copies of the original message.
+
+To reply to our email administrator directly, send an email to postmaster@brobeck.com
+BROBECK PHLEGER & HARRISON LLP
+http://www.brobeck.com
+
+
+
+ - Data Requests.rtf 

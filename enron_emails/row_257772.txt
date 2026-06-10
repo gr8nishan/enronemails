@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: November Expenses
+Report Total: $980.39
+Amount Due Employee: $980.39
+Amount Approved: $980.39
+Amount Paid: $980.39
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

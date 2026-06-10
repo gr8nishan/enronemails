@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	lunch w/ Jill @ Fox Diner
+
+Date:		8/7/2000
+Time:		11:00 AM - 12:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

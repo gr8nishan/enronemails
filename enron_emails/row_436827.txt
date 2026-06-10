@@ -1,0 +1,14 @@
+Hello, 
+
+The vacation calendar can now be viewed online on the tax website. Please take a couple of minutes to view the November and December calendar. What I have input are vacation days I currently have on file. Please let me know if there are any changes or updates that will need to be made. The calendar will be updated every time a change is requested. The calendar can be found at the following site  http://tax.enron.com/default.asp ,click on EB17 Meeting Rooms and can be viewed under JS MARC. The following will be used to code the days off:
+D=Discretionary
+R=Recruiting
+Vac=Vacation
+O=Out
+S=Seminar/Training
+M=Maternity
+CPA=CPA Exam
+
+Thanks, 
+selma 
+x31765

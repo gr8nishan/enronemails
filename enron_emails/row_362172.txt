@@ -1,0 +1,5 @@
+We should be calc'ing the bankruptcy calc each day on the following executable:
+
+/prod/egs-home/ermt/bin/pwrcalc_slr.new
+
+Thanks!

@@ -1,0 +1,3 @@
+Here is Staff's first set of data requests for the State Water  Contractors and the Metropolitan Water District in WordPerfect and Rich Text  Formats.
+ - datarequest 1 to SWC.wpd 
+ - datarequest 1 to SWC (rich).rtf 

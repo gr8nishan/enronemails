@@ -1,0 +1,31 @@
+UPDATE
+
+Cancellation of System Outage Notification
+
+ Outage Description:      
+
+We had previously communicated that all SAP systems (including Financial Production, HR Production, Interfaces) would be shutdown over the weekend in order to perform a production build.  We are postponing these activities and will send you additional communications to inform you of the new date(s).  
+
+ 
+
+Date & Time of Outage: 
+
+The scheduled System Outage has been postponed
+
+ 
+
+Contact:                            
+
+
+
+Contact:
+
+Contact Information:
+
+ISC Customer Care	 713-345-4727	
+ 
+	
+
+
+
+ 

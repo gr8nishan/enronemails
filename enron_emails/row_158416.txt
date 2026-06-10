@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Travel to Minneapolis/Minnegasco Mtg. Ava-35842 - Flight leaves at 2:20 p.m.
+
+Date:		10/24/2000
+Time:		1:00 PM - 5:00 PM (Central Standard Time)
+
+Detailed Description:

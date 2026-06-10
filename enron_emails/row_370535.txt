@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Michael T. Olsen
+Status last changed by:  Automated Administrator
+Expense Report Name: MOlsen - Oct Exp
+Report Total: $64.58
+Amount Due Employee: $64.58
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

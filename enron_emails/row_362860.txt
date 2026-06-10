@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Kathy's b-day dinner @ Buca di Bepo (59 & Buffalo Speedway)
+
+Date:		12/4/2000
+Time:		7:00 PM - 10:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Celebration Luncheon for Sally at "Brennan's"
+
+Date:		1/24/2001
+Time:		11:30 AM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: dgiron071201
+Report Total: $155.00
+Amount Due Employee: $155.00
+Amount Approved: $155.00
+Amount Paid: $155.00
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

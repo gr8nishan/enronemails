@@ -1,0 +1,25 @@
+Hello all,
+   Jason has done the new york real time load web page. He will be having total also on the we page. Any more suggestions please direct it to Jason.
+-Rao
+
+ -----Original Message-----
+From: 	Li, Jiewen  
+Sent:	Thursday, June 07, 2001 4:46 PM
+To:	Symms, Mark; Ballinger, Ted
+Cc:	Kumar, Madhup; Allen, Diana; Tamma, Ramanarao; Symms, Mark; Smith, Eric; Stewart, Kirk; Zipperer, Mike; Pan, Suixiong
+Subject:	New Real Time Load Application
+
+Hi Mark and Ted
+
+	I have recently set up a NYISO 5 Min real time load processing application in Cooper 
+and developed a front-end application to view these load as hourly average.
+
+	Please help me to check the format and make necessary changes to fit our server's layout as well as suggestions for further improvement. 
+
+	Rika informed me to place the following link "NYISO Load" in the Daily Information Module.
+
+	http://eastpower.dev.corp.enron.com/cooper/ny_rt_load.asp
+
+	Thanks !
+
+	Jason 

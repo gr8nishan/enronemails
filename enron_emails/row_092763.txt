@@ -1,0 +1,17 @@
+Only inactivate those books that don't have a trader name next to it on the book request.  There are only a about 6 that should be inactivated.
+
+KK
+
+
+-----Original Message-----
+From: Ramesh, Ganapathy 
+Sent: Monday, January 28, 2002 4:52 PM
+To: Keiser, Kam
+Subject: RE: Book2.xls
+
+
+Will do. Please send me your location in ecn.
+
+Thanks,
+Ramesh
+From:gramesh@skytel.com

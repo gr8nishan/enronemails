@@ -1,0 +1,5 @@
+Will,
+
+Is there any way to extract scheduled data in spreadsheet format for a specific deal and date range?
+
+Diana Scholtes

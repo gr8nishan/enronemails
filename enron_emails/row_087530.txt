@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Anne C. Koehler
+Status last changed by:  Automated Administrator
+Expense Report Name: Anne Koehler
+Report Total: $2,219.98
+Amount Due Employee: $2,219.98
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

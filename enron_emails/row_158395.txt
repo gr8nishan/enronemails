@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Dr Appointment - 3:00 - Leave at 2:00 for test
+
+Date:		5/7/2001
+Time:		2:00 PM - 4:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

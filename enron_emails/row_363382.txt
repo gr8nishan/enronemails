@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Staff Mtg. Conf. Rm. 3127 w/Crumley's lunch
+
+Date:		12/7/2000
+Time:		11:30 AM - 1:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

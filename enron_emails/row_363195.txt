@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	LaCrecia to discuss VAR reporting
+
+Date:		11/1/2000
+Time:		8:00 AM - 9:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

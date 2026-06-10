@@ -1,0 +1,7 @@
+8:30-9:30, Commercial
+9:30-10:00, Gas Logistics
+10:00-10:30, IT
+10:30-11:30, Operations
+1:30-12:30, NBPL
+12:30-1:00, Legal, HR, Reg Affairs
+1:00-1:30, F&A

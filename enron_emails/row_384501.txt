@@ -1,0 +1,4 @@
+disregard the flow data,,,,still a work in progress.  just thought you might like to know where the points are. and just select end when the macro errors out.
+
+
+ 

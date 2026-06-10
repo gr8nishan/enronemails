@@ -1,0 +1,13 @@
+
+Joann -
+ 
+To open the TIFF file, try "open with" then "Imaging."
+ 
+Mike
+ 
+>>> joann.scott@FERC.FED.US 12/01/01 01:22PM  >>>
+Attachment B  doesn't open with my view file.  Next option??
+>>>  MRP@DWGP.COM 11/30/01 07:02PM >>>
+Attached are State Water Contractors' responses to FERC Staff discovery  requests 1-18.  Use "open with" option to access documents.  The TIFF  file opens with the viewer option.
+ 
+ 

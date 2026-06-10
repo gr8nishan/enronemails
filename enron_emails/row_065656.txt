@@ -1,0 +1,2 @@
+
+Units 1 & 5 at the Hugoton Plant are not sending a shut down status to the Auto Dialer to automatically call the Team pager. If either of these units shut down during the night, you will have to call OCC. (Until they fix the problem.)

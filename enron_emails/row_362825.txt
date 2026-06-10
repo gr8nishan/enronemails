@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Enron-wide Operations Controller Forum
+
+Date:		10/24/2000
+Time:		8:00 AM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

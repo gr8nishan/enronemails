@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Discuss Training of Business Objects attendees (Rick D., Sheila, N., Steve G.)  Conference room 4194
+
+Date:		9/27/2000
+Time:		9:00 AM - 10:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

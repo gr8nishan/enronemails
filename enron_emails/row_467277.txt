@@ -1,0 +1,24 @@
+ <<RE: Presentation>> Your message
+
+  To:      Feeney, Shawn K [FI]
+  Cc:      Steffes, James D.
+  Subject: RE: Presentation
+  Sent:    Wed, 2 Jan 2002 14:15:40 -0500
+
+was delivered to the following recipient(s):
+
+Feeney, Shawn K [FI] on Wed, 2 Jan 2002 14:17:26 -0500
+    MSEXCH:MSExchangeMTA:NAM:EXCHNY13
+
+
+Message-ID: <32B0D9A2EB95F745BF57B5FFB7A231CBA3412C@NAHOU-MSMBX03V.corp.enron.com>
+From: "Kitchen, Louise" <Louise.Kitchen@enron.com>
+To: "Feeney, Shawn K [FI]" <sf04104@imcnam.ssmb.com>
+Cc: "Steffes, James D." <James.D.Steffes@enron.com>
+Subject: RE: Presentation
+Date: Wed, 2 Jan 2002 14:15:40 -0500
+Return-Receipt-To: "Kitchen, Louise" <Louise.Kitchen@enron.com>
+MIME-Version: 1.0
+X-Mailer: Internet Mail Service (5.5.2652.78)
+X-MS-Embedded-Report:
+Content-Type: text/plain;	charset="ISO-8859-1"

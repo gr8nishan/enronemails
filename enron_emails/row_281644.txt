@@ -1,0 +1,9 @@
+
+
+The following contracts are now available on Livelink.
+
+Contract #			Counterparty				Contract Type
+96079908			Lexco Data Systems, Inc.		Administrative or Other (Geographic Site License Agmt)
+
+96068933			Martin Twist Energy Co. L.L.C.		Master Purchase Firm & Spot
+ 

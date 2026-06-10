@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Enron Christmas Party - Enron Field
+
+Date:		12/9/2000
+Time:		7:00 PM - 11:55 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

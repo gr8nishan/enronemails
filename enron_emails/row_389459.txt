@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Kelli Stevens
+Status last changed by:  Automated Administrator
+Expense Report Name: Business Trip
+Report Total: $1,184.46
+Amount Due Employee: $1,184.46
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Albert L. Meyers
+Status last changed by: Jill C. Chatterton
+Expense Report Name: Meyers, Bert  1/25/02
+Report Total: $76.63
+Amount Due Employee: $76.63
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,28 @@
+Per request from Marketing I have established the following new Park and Ride points for Transwestern Pipeline. These points have been added to the PNR template in CBS, and therefore will be available with all other Park and Ride points on PNR contracts.  
+
+
+POI Name		PNR SWGas Mohave
+POI #			78149
+DRN#			295115
+Station			n/a
+Location		SEC 17, T18N, R21W, Mohave AZ
+Effective		4/18/01
+Related to physical 	POI 78003   TW/SGTC Mohave Delivery
+________
+
+POI Name		PNR Citizens Griffith
+POI #			78150
+DRN#			295116
+Station			n/a
+Location		SEC 19, T20N, R17W, Mohave AZ
+Effective		4/18/01
+Related to physical 	POI 78069   Citizens Griffith Energy Delivery
+_____________
+
+POI Name		PNR Calpine Southpoint
+POI #			78151
+DRN#			295117
+Station			n/a
+Location		SEC 9, T17N, R21W, Mohave AZ
+Effective		4/18/01
+Related to physical 	POI 78003 Calpine So Point Power Delivery

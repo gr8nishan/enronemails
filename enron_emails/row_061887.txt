@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Theresa R. Staab
+Status last changed by:  Automated Administrator
+Expense Report Name: TS112901
+Report Total: $495.98
+Amount Due Employee: $495.98
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,100 @@
+FYI - 
+
+Also, Mike and I are working with Tim to integrate the MG DPR into ours.
+
+Regards
+---------------------- Forwarded by Shona Wilson/NA/Enron on 07/07/2000 07:47 
+AM ---------------------------
+
+
+Tim Poullain-Patterson@ECT
+07/07/2000 02:50 AM
+To: ECT European Middle Office
+cc: Richard Sage/LON/ECT@ECT, Phil Redman/LON/ECT@ECT, Beth 
+Apollo/LON/ECT@ECT, Stephen Wood/LON/ECT@ECT, Michael Heap/LON/ECT@ECT, Alex 
+Holland/LON/ECT@ECT, Andrew Cornfield/LON/ECT@ECT, Naomi Connell/LON/ECT@ECT, 
+Fernley Dyson/LON/ECT@ECT, Eric Gadd/LON/ECT@ECT, Scott Earnest/HOU/ECT@ECT, 
+Bruce Garner/Corp/Enron@ENRON, Amita Gosalia/LON/ECT@ECT, Lara 
+Fields/HOU/ECT@ECT, Fiona Grant/LON/ECT@ECT, Tani Nath/LON/ECT@ECT, Janine 
+Juggins/LON/ECT@ECT, Andrea M Kerch/LON/ECT@ECT, Lloyd Fleming/LON/ECT@ECT, 
+Barry Sangster/LON/ECT@ECT, Shona Wilson/NA/Enron@Enron, Brent A 
+Price/HOU/ECT@ECT 
+
+Subject: MG Middle Office Integration : Weekly Newsletter
+
+Hi,
+
+Welcome to the first of a series of weekly MG bulletins informing you of 
+progress with the integration.
+
+So, what,s happening?
+
+1) Status of Acquisition :
+
+two days ago Enron reached a key threshold of 90% acceptances for our 
+previously announced "conditional" cash offer.
+
+under take-over rules, this means that we can now nominate the date from 
+which our offer goes "unconditional" and from which we will have "effective 
+control" - for legal, tax and treasury reasons that date will probably be 
+sometime during the week 17th-21st July.
+
+the "effective control" date should not be confused with the date from which 
+MG plc results will be "consolidated" with those of Enron Europe - for 
+practical reasons we actually have some discretion which date we chose to 
+consolidate from, within the range 1st July to 1st August.
+
+various groups of Enron personnel are engaged in the integration effort and 
+Richard Sage is co-ordinating on behalf of Fernley Dyson - the reason I am 
+sending out this bulletin is that Mike has asked me to co-ordinate the 
+integration of the Middle Office!
+
+
+2) This Week
+
+EnronOnline initiative - coincidently, at around the same time that Enron 
+launched EOL, MG launched their own internet trading platform for base metal 
+products. There has been a lot of discussion about how we move MG's internet 
+based business over to EnronOnline in order to be able to offer our 
+burgeoning EOL client base a fuller range of products. However, as a first 
+step this week we launched three new base metals products, not previously 
+traded by MG, on EnronOnline and so on Monday we did our first base metals 
+trades! 
+
+using the "Doorstep" format, Brent Price is leading a controls review to help 
+us assess operational risks, and generally focus on the areas that we need to 
+think about as we get nearer to consolidating MG's business with our own.
+
+a detailed valuation review was kicked-off yesterday to ensure that MG's 
+valuation and reserving methodology is consistent with our own.
+
+today a project team is being assembled to figure out how to migrate MG to 
+SAP. Given our experience of 1st October and 1st July go-lives this should be 
+a piece of cake!!
+
+
+3)  Next Week
+
+on Monday we will be presenting the Enron Model to MG to help them understand 
+where we are coming from! This will involve stepping them through our 
+definition of Roles & Responsibilities for each of the functional groups that 
+make up the front, middle and back office, and introduce them to the various 
+Enron people who will be responsible for helping MG to transition to this 
+model over the coming months.
+
+
+4) Out there somewhere...
+
+The plan is still to move the entire London based MG business into Enron 
+House in mid-September though we may find some MG staff joining us before 
+then. MG run a fairly lean operation and the integration effort will require 
+Enron people on the ground to ensure that the ongoing business is not 
+adversely hampered as certain business processes are adapted to our model. 
+This will inevitably lead to new opportunities for people to move across to 
+the base metals business and visa versa...
+
+The above is a fairly concise summary so if you'd like more information 
+please feel free to call me directly on x 34264.
+
+Regards,
+Tim

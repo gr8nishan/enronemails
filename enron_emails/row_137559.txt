@@ -1,0 +1,45 @@
+Time:		July 15, 2001 - time not yet specified (see below)
+Outage: 	AT&T maintenance of Frame Relay equipment
+Purpose: 	Upgrade
+Impact: 	Possibility of service disruption during this time
+Contact:	Gail Kettenbrink, Network Engineer, 713-853-4524
+
+
+ -----Original Message-----
+From: 	Imam, Hasan  
+Sent:	Monday, June 04, 2001 5:10 PM
+To:	ENS Backbone
+Subject:	FW: Message from AT&T High Speed Packet Services PM
+
+FYI
+
+ -----Original Message-----
+From: 	multimediaadvantage@multimediaadvantage.com@ENRON [mailto:IMCEANOTES-multimediaadvantage+40multimediaadvantage+2Ecom+40ENRON@ENRON.com] 
+Sent:	Monday, June 04, 2001 4:52 PM
+To:	Imam, Hasan
+Subject:	Message from AT&T High Speed Packet Services PM
+
+June 04, 2001
+
+ENRON CORPORATION
+Dear Hasan Imam
+
+This is a reminder that  AT&T has reserved the July 15, 2001 maintenance window
+for a Frame Relay upgrade as stated at the beginning of the year.   A final
+notification will be sent next month to confirm and provide details on the type
+of upgrade and the expected impact.
+
+AT&T would like to thank you for your patience and support with these periodic
+improvement activities.  If you have any questions concerning the upgrade,
+please contact your account team.  You may also contact one of the AT&T Frame
+Relay  Product Management representatives, Patti Law on 908-234-4803 or Nancy
+Auerbacher on 908-234-6245.
+
+If you need to make changes to your contact information for these notifications,
+please contact Helen Fastow on 908-234-4922.
+
+Sincerely,
+
+Nancy Auerbacher
+AT&T High Speed Packet
+Services

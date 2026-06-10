@@ -1,0 +1,7 @@
+The attached worksheet reflects payments made via Company 0530 Citibank New York 40781075 {SAP account 0530-10220019} since July 2000 totaling $19,646,717.02 for which I cannot locate the offsetting expense in SAP.
+
+Please review the attached listing and provide the appropriate SAP Account Coding for the expense.
+
+Thanks.
+
+Stacey Lee Burnett

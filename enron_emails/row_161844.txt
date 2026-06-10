@@ -1,0 +1,10 @@
+Hi Jay,
+
+I just ran regression on HDD and CDD and it shows me 92% correlation. I just wanted to check with you first before I do any more sophisticated stuff.
+Let me know what you think about the regression.
+
+Thanks
+
+Dipak
+
+ 

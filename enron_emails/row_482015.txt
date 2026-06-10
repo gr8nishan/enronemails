@@ -1,0 +1,16 @@
+This point has been added to TW OBA 21817 Oneok Westex Transmission 
+
+The effective date of the point is 8/01/01 (Date changed to avoid future accounting conflicts)
+
+POI Name	TW/Oneok Westex Ward ITE
+POI #		78161
+DRN#		304050
+Point is bi-directional	
+
+Operator	Transwestern Pipeline
+
+Dennis P. Lee
+ETS
+Gas Logistics
+(713) 853-1715
+dennis.lee@enron.com

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	ETS Gas Control Mtg. conference room EB4102
+
+Date:		1/29/2001
+Time:		8:00 AM - 9:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

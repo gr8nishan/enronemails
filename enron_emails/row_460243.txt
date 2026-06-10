@@ -1,0 +1,9 @@
+9:23:16 Synchronizing Mailbox 'Perlingiere, Debra'
+9:23:16 Synchronizing Hierarchy
+9:23:17 Synchronizing Favorites
+9:23:17 Synchronizing Folder 'Inbox'
+9:23:18 	   1 item(s) added to offline folder
+9:23:18 	   1 item(s) deleted in offline folder
+9:23:18 Synchronizing Folder 'Outbox'
+9:23:18 Synchronizing Folder 'Sent Items'
+9:23:20 Canceled

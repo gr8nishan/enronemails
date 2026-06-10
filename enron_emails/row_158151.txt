@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Sheila mtg./Call Center Mtg.  To Meet in Sheila's
+
+Date:		5/11/2001
+Time:		1:00 PM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

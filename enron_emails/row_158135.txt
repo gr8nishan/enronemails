@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	IT Budget Mtg. - Richard/Lynn 42C2
+
+Date:		7/19/2000
+Time:		1:30 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Sheila, Meeting w/direct reports conference 4053A
+
+Date:		9/29/2000
+Time:		10:00 AM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

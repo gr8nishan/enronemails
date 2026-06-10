@@ -1,0 +1,4 @@
+Attached matrix will most likely be the correlation matrix to be used by UBS in VAR calculations during the kickoff phase. This was generated during factor loading process on Nov. 29.  Please distribute.
+Frank
+
+ 

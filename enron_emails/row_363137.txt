@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	EVENT
+
+Description:
+	Vacation - Jennie, Jake & Luke in town
+
+Date:		6/6/2001
+Duration (days):	3
+
+Chairperson:	Stacey W White
+
+Detailed Description:

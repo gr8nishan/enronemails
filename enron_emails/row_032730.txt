@@ -1,0 +1,11 @@
+Attached is a graphical display of all the price, basis and vol curves for the west desk. I understand the curves were adjusted couple of months ago, but I have the following three observations:
+
+1) Rockies Peak Price after 2020 appears to high
+2) COB Off-Peak Price appear to high
+3) NP-15 Peak vol in comparison to Rockies is lower, NP-15 Off Peak vol is higher than Rockies
+
+I realize the observations relate to backend of the curve where we do not trade, but we need to present accurate data. 
+
+Thank you,
+
+Minal 

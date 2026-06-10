@@ -1,0 +1,23 @@
+		
+					
+					Total
+Ctrc #	Shipper		MDQ		Term Date	ROFR	Rate
+					
+26758	Duke Energy Trading	40,000	4/30/2005	yes	0.1112
+26813	North Star Steel		3,500		2/28/2008	no	0.1925
+26819	Reliant Energy Services	10,000	4/30/2005	yes	0.1200
+26816	Sempra Energy Trading	21,500	4/30/2005	no	0.1700
+26719	Southern Energy 		25,000	4/30/2005	no	0.2050
+
+
+-----Original Message-----
+From: Hayslett, Rod 
+Sent: Wednesday, November 21, 2001 11:00 AM
+To: Lokay, Michelle
+Cc: Harris, Steven; Geaccone, Tracy; Corman, Shelley
+Subject: RE: Additional TW information request
+
+
+Can you do the gallup contracts as well
+--------------------------
+Sent from my BlackBerry Wireless Handheld (www.BlackBerry.net)

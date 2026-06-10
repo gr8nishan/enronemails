@@ -1,0 +1,28 @@
+Dear All,
+
+	Do you know any of the following applications? What they are used for and who uses them?
+
+	Thanks,
+
+
+Norman.
+
+ -----Original Message-----
+From: 	Nommensen, Dave  
+Sent:	Monday, January  14, 2002 10:31 AM
+To:	Larkin, Brian
+Cc:	Lee, Norman; Balasundaram, Arun
+Subject:	Business Applications\Power Curves
+
+Brian,
+
+Could you provide me the userids that have access to these apps.  We do not recognize them and need to find out if anybody is still running them.
+
+Thanks, d.n.
+
+Start\Programs\Business Applications\Power Curves		
+Curve Comparison		
+Curve Scalar		
+Power-Curve East		
+Power-Curve PJM		
+Power-Curve West		

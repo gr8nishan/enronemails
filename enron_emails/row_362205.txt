@@ -1,0 +1,14 @@
+Casey Evans needs the following files retrieved from the server backup as they were deleted on Friday, Jan 31:
+
+M:\Common\Power\RISKMGMT\CMP\  -  various excel files containing volume and pricing information for a power transaction entered into in 2000
+
+M:\Common\Power\RISKMGMT\Admin\Risk Procedures & Info\  -  various backup word documents of daily procedures related to the power risk management group
+
+M:\Common\Power\RISKMGMT\Options\  -  excel files of daily positions for the power options desk during August of 2000
+
+
+
+Donnie Vinson needs the following files retrieved from the server backup as they were deleted on Wednesday, Jan 29:
+
+M:\Common\Power\Donnie's Risk Projects  -  various excel files containing ad-hoc position queries from numerous days
+

@@ -1,0 +1,7 @@
+The following change has been put on hold.  I will notify you when it is rescheduled.
+
+Dec. 14		
+From 10:30 p.m. through 12/15 at 2:00 a.m., Enron Network Services will remove routing from the 192.168.73.x interfaces on ENA-CR1-ARD and ENA-CR2-ARD. This change will result in an intermittent disruption of service to devices on the ETS Ardmore networks.  This change will not affect devices on the 10.0.0.0 segment.  The outage is expected to last for less than two minutes.  This change is necessary to fully implement the new MAN.  
+
+ETS Solution Center - Houston, at 713-345-4745
+ETS Solution Center - Omaha, at 402-398-7454

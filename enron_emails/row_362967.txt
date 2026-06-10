@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	perfomance review
+
+Date:		1/9/2001
+Time:		12:00 PM - 4:05 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

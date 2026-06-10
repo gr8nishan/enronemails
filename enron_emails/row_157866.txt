@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Bob Gifford/Mobil/Exxon Audit Meeting EB3907
+
+Date:		11/29/2000
+Time:		1:00 PM - 4:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

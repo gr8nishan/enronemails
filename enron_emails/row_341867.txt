@@ -1,0 +1,17 @@
+We can discuss.  Today is shot, can we met tomm?
+
+ -----Original Message-----
+From: 	Gilbert-smith, Doug  
+Sent:	Wednesday, January 30, 2002 3:19 PM
+To:	Hayden, Frank
+Subject:	VaR 
+
+Frank,
+
+how do you want the power measured for your liquidity matrix? I also want to make sure that the correlations, while independently calced, are accurate.
+
+Let me know,
+
+Thanks,
+
+Doug

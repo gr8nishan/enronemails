@@ -1,0 +1,7 @@
+.textmain {  font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: normal; color: #000000; text-decoration: none} 
+[IMAGE]	[IMAGE]	[IMAGE]	
+		[IMAGE] 	
+
+
+[IMAGE]	     [IMAGE]    SPECIAL  OFFER: NOW 50% OFF SUBSCRIPTION...   [IMAGE]   	[IMAGE]	
+		[IMAGE] 	

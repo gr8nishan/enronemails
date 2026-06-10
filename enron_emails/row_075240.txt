@@ -1,0 +1,20 @@
+
+
+Start Date: 10/10/01; HourAhead hour: 14;  No ancillary schedules awarded.  Variances detected.
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001101014.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- Ancillary Import Schedule ----
+@@@ Ancillary service awarded.     
+     Details: (Pref Amt:  75.00 / Final Amt:   0.00 / DA Final Amt:   0.00 / HA Amt:   0.00)
+     <Price Data Unavailable>
+  SC_ID: ECTRT
+  TIE_POINT: MALIN_5_RNDMTN
+  INTERCHG_ID: 22_EPMI_1010HS
+  ENGY_TYPE: CRPLC
+
+
+

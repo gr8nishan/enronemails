@@ -1,0 +1,13 @@
+?????
+
+-----Original Message-----
+From: Thames, Davis 
+Sent: Monday, February 25, 2002 11:27 AM
+To: Geaccone, Tracy
+Subject: RE: TW model
+
+
+You can change the assumption on the assumptions page. The issue is that lindy didn't build in fuel retention in the average rate. I would think that you should. 
+Hdt
+--------------------------
+Davis Thames

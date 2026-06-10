@@ -1,0 +1,21 @@
+PRELIMINAR PORT - LOG:
+
+13 0600 EOSP N22 46 E059 34
+ROB:FO:3614,6 DO:127 FW:232
+13 0640 POB
+   0950 ALL FAST
+   1034 ARMS CONNECTED
+   1220 COMMENCED COOLDOWN CARGO TKS
+14 0756 COMPL. COOLDOWN
+   0822 COMMENCED LOADING
+
+ETD 14 2400 LT
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no.+873 330853910
+Fax   : Inmarsat fax no.+873 330853913
+Telex : Inmarsat B telex no.+583 330853915
+Telex : Inmarsat C telex no.+583 430853910 (24hrs.watch)

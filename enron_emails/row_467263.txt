@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Fred D. Lagrasta
+Status last changed by: Rebecca  . Young
+Expense Report Name: 012802
+Report Total: $305.31
+Amount Due Employee: $305.31
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Frank  . Hayden
+Status last changed by:  Automated Administrator
+Expense Report Name: Pre-petition Expense
+Report Total: $27.48
+Amount Due Employee: $27.48
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

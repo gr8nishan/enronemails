@@ -1,0 +1,23 @@
+this is only a test
+
+
+
+<<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>>
+* To remove yourself from this mailing list, point your browser to:
+http://i.pm0.net/remove?mbc:10
+* Enter your email address (PMIMS@enron.com) in the field
+provided and click "Unsubscribe". The mailing list ID is "mbc:10".
+
+OR...
+
+* Reply to this message with the word "remove" in the subject line.
+
+This message was sent to address PMIMS@enron.com
+X-PMG-Recipient: PMIMS@enron.com
+<<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>> <<<>>>
+
+
+
+
+
+pmguid:8.xc1.434ad

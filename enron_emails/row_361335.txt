@@ -1,0 +1,3 @@
+Just a note while I'm thinking about it...I've written LT-MGMT to adhoc during today's testing, so I think we'll need to rerun Friday's calc if we need to do any adhoc queries on Monday.
+
+= )

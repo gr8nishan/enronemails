@@ -1,0 +1,5 @@
+Netscape will be down briefly at approximately 1545.  We are installing a
+new Verasign certificate.  Please log off SI now and attempt to log back on
+in 3 minutes.  You will need to accept the new certificate.  
+
+Mkt Ops (916) 351-2499

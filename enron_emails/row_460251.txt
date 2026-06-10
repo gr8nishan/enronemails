@@ -1,0 +1,24 @@
+17:40:21 Synchronizing Mailbox 'Perlingiere, Debra'
+17:40:21 Synchronizing Hierarchy
+17:40:22 Synchronizing Favorites
+17:40:22 Synchronizing Folder 'Inbox'
+17:40:29 	   19 item(s) added to offline folder
+17:40:29 	   1 item(s) updated in offline folder
+17:40:29 	   2 item(s) deleted in offline folder
+17:40:29 Synchronizing Folder 'Outbox'
+17:40:29 Synchronizing Folder 'Sent Items'
+17:40:30 	   3 item(s) added to offline folder
+17:40:30 	   7 item(s) deleted in offline folder
+17:40:30 Synchronizing Folder 'Calendar'
+17:40:31 	   1 item(s) updated in offline folder
+17:40:31 Synchronizing Folder 'Contacts'
+17:40:31 Synchronizing Folder 'Drafts'
+17:40:32 Synchronizing Folder 'Journal'
+17:40:32 Synchronizing Folder 'Notes'
+17:40:32 Synchronizing Folder 'Tasks'
+17:40:32 Synchronizing Folder 'Deleted Items'
+17:40:34 	   9 item(s) added to offline folder
+17:40:34 	   28 item(s) deleted in offline folder
+17:40:34 Synchronizing Views
+17:40:34 Synchronizing Forms
+17:40:35 Done

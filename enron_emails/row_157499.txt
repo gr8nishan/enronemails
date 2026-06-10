@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Tangie
+
+Date:		9/14/2000
+Time:		4:05 PM - 5:25 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

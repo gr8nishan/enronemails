@@ -1,0 +1,41 @@
+Facility Planning approves the amendment to the term for Agave CBS contract #26490 for 70,000 Dth and contract # 26606 for 40,000 Dth:
+
+SHIPPER:                      Agave Energy Company
+TERM:                             11/01/01 Thru 10/31/03
+CONTRACT:                 26490
+REC PT./VOLUME:     Agave Atoka #3        (500305)       32,000 Dth/d
+REC PT./VOLUME:     Agave Long Arroyo (500307 )        2,100 Dth/d
+REC PT./VOLUME:     Agave Salt Creek     (500313)            100 Dth/d
+REC PT./VOLUME:     Yates L.E.C. Plant     (56339)         33,000 Dth/d
+REC PT./VOLUME:      Agave Red Bluff       (500238)         2,000 Dth/d
+REC PT./VOLUME:      Agave Rio Pecos    (500303)             800 Dth/d
+DEL PT./VOLUME:       Socal Needles         (10487)         70,000 Dth/d
+
+
+
+
+
+Martha Cormier
+02/20/2001 12:43 PM
+To:	Perry Frazier/ET&S/Enron@ENRON, Ted Chavez/GPGFIN/Enron@ENRON, Paul Cherry/GPGFIN/Enron@ENRON, Dale Eldridge/ET&S/Enron@ENRON, Dennis Lee/ET&S/Enron@ENRON, Kevin Hyatt/ET&S/Enron@Enron, Martha Cormier/ET&S/Enron@ENRON
+cc:	 
+
+Subject:	Revision to Contract #26490 Agave Energy Company Extension, Amendment #3
+
+Credit and Capacity Requested - (Date Correction)
+
+SHIPPER:                      Agave Energy Company
+TERM:                             11/01/01 Thru 10/31/03
+CONTRACT:                 26490
+REC PT./VOLUME:     Agave Atoka #3        (500305)       32,000 Dth/d
+REC PT./VOLUME:     Agave Long Arroyo (500307 )        2,100 Dth/d
+REC PT./VOLUME:     Agave Salt Creek     (500313)            100 Dth/d
+REC PT./VOLUME:     Yates L.E.C. Plant     (56339)         33,000 Dth/d
+REC PT./VOLUME:      Agave Red Bluff       (500238)         2,000 Dth/d
+REC PT./VOLUME:      Agave Rio Pecos    (500303)             800 Dth/d
+DEL PT./VOLUME:       Socal Needles         (10487)         70,000 Dth/d
+
+Thanks,
+Michelle
+
+

@@ -1,0 +1,22 @@
+kim's Weather for 12/31/2001
+
+=================
+Your Weather Alert
+=================
+
+Houston, TX
+
+Rain expected tommorrow.
+
+Current Conditions and 10 Day Forecast
+
+http://www.weather.com/weather/local/77002?par=WXChangeEmail
+
+
+Storm Watch
+
+http://www.weather.com/newscenter/stormwatch/index.html?par=WXChangeEmail
+
+Click here to unsubscribe from weather alerts http://cgi.weather.com/cgi-bin/email/alert_email_unsub.cgi?var1=1000150573&var2=dFWI6P1nDT0ACJbG4rB3SXqkE&m=m
+
+Your e-mail address on record with Weather.com is kim.ward@enron.com.  Weather.com e-mails are never sent unsolicited.  Weather.com only sends e-mails to registered members.

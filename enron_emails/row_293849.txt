@@ -1,0 +1,14 @@
+This is top exposure by Counterparty and an Enron entity level.  This does not take into account OTM positions with affiliates.  Be aware the data is a direct download from the risk systems and has not been checked for accuracy.
+
+We are still scrubbing the data for assignment opportunities to reduce margin positions.  We will brief you sometime tomorrow.
+
+Bill
+
+ -----Original Message-----
+From: 	Mcginnis, Stephanie  
+Sent:	Tuesday, October 23, 2001 4:57 PM
+To:	Bradford, William S.
+Cc:	Brackett, Debbie R.
+Subject:	Top 100 Exposures
+
+ 

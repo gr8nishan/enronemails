@@ -1,0 +1,22 @@
+The Michigan Court of Appeals has asked the State Bar of Michigan to provide the following information directly to its members via e-mail:
+
+The Michigan Court of Appeals website has been infected by the Nimda worm virus and so will be inaccessible until further notice.  Please contact the local Clerk's Office of the Court by telephone at one of the numbers listed below if you are in need of information provided on the website. Visitors to the website during the past few days may want to check their computer systems to ensure that they are not infected with the Nimda worm.
+
+Detroit Clerk's office:
+313-256-9212 (through 9/21/2001) 
+313-972-5678 (on 9/24/2001 and thereafter) 
+
+Southfield Clerk's office:
+248-353-6763
+
+Lansing Clerk's office:
+517-373-0786
+
+Grand Rapids Clerk's office:
+616-456-1167
+
+
+
+---
+You are currently subscribed to coa-virusalert as: mark.e.haedicke@enron.com
+To unsubscribe send a blank email to leave-coa-virusalert-1563688T@lists.michbar.org

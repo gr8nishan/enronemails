@@ -1,0 +1,11 @@
+The following 2 employees transferred IN to ETS effective 11/12/01:
+
+	Employee name:			Kevin Howard			Teri Bachand
+	Effective date:				11/12/01			11/12/01
+	Date position accepted:			11/12/01			11/12/01
+	Transfer In/Out:				IN				IN
+	Old company name:			ECM Treasury			ECM Treasury
+	Old company position:			VP Finance			Coord Admin
+	New company name:			Enron Ops Svcs		Enron Ops Svcs
+	New company position:			VP Finance (EGS)		Sr.  Admin Asst. (title has not been confirmed yet)
+						VP Commercial & Fncl Transaction Support (ETS)

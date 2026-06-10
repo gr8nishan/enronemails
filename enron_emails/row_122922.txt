@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: jd121101
+Report Total: $217.00
+Amount Due Employee: $217.00
+Amount Approved: $217.00
+Amount Paid: $434.00
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,15 @@
+Dutch,
+
+Can you please provide your bid for the indicated monthly volume (see attached).
+
+I had the following in my model:
+
+Last Night Settle (Mid)		$3.5315
+Volume adjustment		+  .0228
+Mid Quote			$3.5315 
+
+Thanks,
+
+Eric
+
+ 

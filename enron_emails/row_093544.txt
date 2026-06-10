@@ -1,0 +1,26 @@
+FYI - The books are already created in Erms (Netco) and we don't have a field to activate or inactivate books.  Please advise the users not to use the inactive books.
+
+Thanks,
+Cecilia
+
+ -----Original Message-----
+From: 	Valdes, John  
+Sent:	Monday, January 28, 2002 3:51 PM
+To:	Perich, Stephen; Irvin, Tracey; Cheung, Cecilia; Hare, Bill D.; Ramesh, Ganapathy
+Cc:	Keiser, Kam
+Subject:	FW: New Books - Natural Gas
+
+This may help.
+
+ << File: Summary of Book Requests.xls >> 
+
+ -----Original Message-----
+From: 	Valdes, John  
+Sent:	Monday, January 28, 2002 3:34 PM
+To:	Irvin, Tracey; Cheung, Cecilia; Hare, Bill D.; Ramesh, Ganapathy
+Cc:	Keiser, Kam
+Subject:	New Books - Natural Gas
+
+Attached you will find the new books that have been set up for UBS Energy.  There are some books that do not have a trader name attached.  These books will be inactive until a trader is assigned at a later date.  Please let me know if you have any questions.
+
+John

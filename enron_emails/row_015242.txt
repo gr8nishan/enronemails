@@ -1,0 +1,12 @@
+Hi everyone, 
+We have another Brown Bag Lunch on Option Pricing this Friday, June 8, 12 noon at 19C2. 
+
+Sevil will demonstrate PJM Bid Profiler,  a tool or an application that is used by some of the 
+North East traders to look at unit specific energy bids in daily auction of PJM and NePool. 
+This tool was created by using Delphi and Perl (database programming languages).
+
+Come and enjoy it.
+
+Best,
+Zimin, Alex
+

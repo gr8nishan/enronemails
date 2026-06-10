@@ -1,0 +1,43 @@
+William,   things look better  but,    George does not have access to the EPMI Hourly Ercot book.       This is the book that he trades primarily.
+He also needs EPMI Ercot Asset.
+
+Thanks,
+JMF
+
+
+ -----Original Message-----
+From: 	Crooks, William  
+Sent:	Monday, October 22, 2001 1:26 PM
+To:	Forney, John M.
+Subject:	RE: George Phillips
+
+John:
+
+	Have him log out of EnPower, log back in and try again.  I've got him set up in Blotter with East portfolio.  Let me know if this did not work.
+
+Regards,
+Bill x53492
+
+ -----Original Message-----
+From: 	Forney, John M.  
+Sent:	Monday, October 22, 2001 1:22 PM
+To:	Crooks, William
+Subject:	RE: George Phillips
+
+The Resolution desk has given me the password.   However,  George was not set up in deal blotter under North America,  East Region.   I have since submitted another E-request for George.   The reason is,   he cannot log onto blotter or create deals under his name.
+Can you watch out for this?
+
+JMF
+
+ -----Original Message-----
+From: 	Crooks, William  
+Sent:	Monday, October 22, 2001 1:08 PM
+To:	Forney, John M.
+Subject:	George Phillips
+
+John:
+
+	The user ID was apparently set to GPHILLIP  The password should be the same.  If that does not work, please let me know.
+
+Regards,
+Bill x53492

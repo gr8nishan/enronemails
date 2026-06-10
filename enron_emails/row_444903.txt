@@ -1,0 +1,26 @@
+HOEGH GALLEON	20-Oct 12:00LT	20-Oct 10:00(UTC)		
+A) Position at noon:	N27?29.0'	E034?10.0'	
+B) Dist. From last noon:	417nm					
+C) Dist. To go to next port:	165nm					
+D) Next port:	SUEZ	20-Oct     22:00			
+E) 1: Av. wind/sea	Wind:	NW5	Sea:	NW4	
+    2: Average speed	16.68kn	RPM:84.41	
+    3: BOG 	232.4m3					
+    5: F.O Consumed	29MT					
+    6: G.O. Consumed 0.0MT					
+    7: Average vapor press	Average Liquid Temp:					
+Tk1:	0.047	bar	-159.60	?C			
+Tk2:	0.045	bar	-159.71	?C			
+Tk3:	0.045	bar	-159.66	?C			
+Tk4:	0.045	bar	-159.67	?C			
+Tk5:	0.047	bar	-159.58	?C			
+
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no. 330853910
+Fax   : Inmarsat fax no. 330853913
+Telex : Inmarsat B telex no. 330853915
+Telex : Inmarsat C telex no. 430853910 (24hrs.watch)

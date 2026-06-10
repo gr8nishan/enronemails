@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Mark R. McConnell
+Status last changed by: Audrey D. Robertson
+Expense Report Name: Expense Report
+Report Total: $711.20
+Amount Due Employee: $711.20
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

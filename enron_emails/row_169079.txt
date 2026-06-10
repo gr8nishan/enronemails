@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Rosalee T. Fleming
+Status last changed by:  Automated Administrator
+Expense Report Name: Rosalee T. Fleming
+Report Total: $2,592.53
+Amount Due Employee: $2,592.53
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

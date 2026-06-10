@@ -1,0 +1,32 @@
+Please set up the following on Java Web Start
+
+PAUL E Y'BARBO 
+Phone : (713) 345-4173 Employee Type : ENRON EMPLOYEE 
+Email : paul.y'barbo@enron.com Job Title : ACCOUNT DIRECTOR 
+Location : ECN 1344 Supervisor : WATSON, KIMBERLY S 
+Fax : (713) 646-2551 Contract Company : TRANSWESTERN PIPELINE CO 
+Cellular : (713) 825-8046 Company Number : 0060 
+Pager :  Cost Center : GPG-WEST EXEC-ACCT/REG TEAM 
+City : HOUSTON
+
+MARK R MCCONNELL 
+Phone : (713) 345-7896 Employee Type : ENRON EMPLOYEE 
+Email : mark_mcconnell@enron.net Job Title : ACCOUNT DIRECTOR 
+Location : EB 1343 Supervisor : WATSON, KIMBERLY S 
+Fax : (713) 646-4095 Contract Company : TRANSWESTERN PIPELINE CO 
+Cellular : (713) 822-4862 Company Number : 0060 
+Pager :  Cost Center : GPG-WEST EXEC-ACCT/REG TEAM 
+City : HOUSTON
+
+Dianne.. Please send an email to Paul and Mark when complete.
+
+Paul and Mark..  Please reboot your machine after you receive the email from Diane.  You will have to push Java WebStart to your PC.  To do so go to windows Start , Programs, JavaWebStart, and click on the Java Logo. 
+
+
+
+Robert A. "Bobby" Mason
+(713) 853-5196
+(281) 615-0000 cell
+(713) 646-8000 fax
+robert.mason@enron.com
+

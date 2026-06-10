@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Richard B. Sanders
+Status last changed by:  Automated Administrator
+Expense Report Name: RBS-9.14.01
+Report Total: $6,455.50
+Amount Due Employee: $6,455.50
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

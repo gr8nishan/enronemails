@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: George B. Stanley
+Status last changed by:  Automated Administrator
+Expense Report Name: GBS 102301 AMEX
+Report Total: $7,437.90
+Amount Due Employee: $7,437.90
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

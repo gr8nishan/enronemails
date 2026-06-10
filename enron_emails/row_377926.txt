@@ -1,0 +1,28 @@
+Everything went ok - the following 21 deals have an invalid counterparty, and 
+so errored out during the move from NG-PRICE to NG-PR-OPT. Please change the 
+counterparty code to a valid one:
+;
+EH4013.1
+N06657.1
+NA8234.1
+NB0716.1
+NF6752.1
+NF6752.2
+NI9844.1
+NI9849.1
+NK1130.1
+NM0745.1
+NM0751.1
+NM0760.1
+Q16262.1
+Q16404.1
+Q40242.1
+Q49752.1
+Q51902.1
+Q51910.1
+Q56703.1
+QQ8923.1
+QQ8924.1
+;
+Thanks,
+Jeremy

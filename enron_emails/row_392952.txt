@@ -1,0 +1,19 @@
+Jeremy,
+
+The following curves will need modification:
+
+GDP-NNG/TOK/PAN:
+21st 			2.21
+22nd thru 26th		2.21
+27th			2.63
+
+NNG/TOK/13:
+21st thru 27th		2.325
+
+GDP-IROQUOIS:
+21st			2.81
+22nd thru 26th		2.81
+27th			3.21
+
+
+			

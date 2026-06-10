@@ -1,0 +1,5 @@
+Per Jim Steffes request, this is what I talked about in Houston.
+
+I had particularly emphasized the need to define the functions of Control Areas that we want independent from the vertical utilities so that we can leverage that to push for single control areas.
+
+ 

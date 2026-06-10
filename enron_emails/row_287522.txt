@@ -1,0 +1,20 @@
+Cara,
+
+QA is currently testing a fix to the problem you are having.  It should be released to stage soon.  I will let you know.
+
+Regards,
+Will
+
+ -----Original Message-----
+From: 	Semperger, Cara  
+Sent:	Tuesday, June 26, 2001 1:49 PM
+To:	Smith, Will
+Subject:	One more piece of the puzzle to help me test
+
+I cannot get RT position manager to run in TestP,  which will show me the total of MWH that are unrouted.
+
+I get this error message when I try.
+
+c
+
+ << OLE Object: Picture (Device Independent Bitmap) >> 

@@ -1,0 +1,10 @@
+Company: 000236     Arng: 66917-00009     Eff Date: 2001-10-27
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                       407                   407
+Working                         407                   407
+Capacity Allocation               0  CCR                0
+Confirmed                         0                     0
+

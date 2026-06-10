@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Monthly Accounting Meeting conference room EB4194/Larry
+
+Date:		9/22/2000
+Time:		1:30 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

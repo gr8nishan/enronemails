@@ -1,0 +1,13 @@
+Your message
+
+  To:      Dowjones1 (E-mail); Dowjones2 (E-mail); Gas Daily (E-mail);
+Iferc1 (E-mail); Iferc2 (E-mail); NGI (E-mail)
+  Sent:    Tue, 23 Oct 2001 14:09:27 -0500
+
+was delivered to the following recipient(s):
+
+Mailbox - Gas Daily on Tue, 23 Oct 2001 14:06:08 -0500
+    MSEXCH:MSExchangeMTA:HOUSTON:GAGE
+
+
+ - C.DTF 

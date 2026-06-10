@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Stacy  . Dickson-Granmayeh
+Status last changed by:  Automated Administrator
+Expense Report Name: Stacy Dickson-Granmayeh
+Report Total: $230.89
+Amount Due Employee: $230.89
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

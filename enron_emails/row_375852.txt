@@ -1,0 +1,9 @@
+Errol & Joey,
+
+The post id for Friday's date (1304275) was manually pulled in.  I manually pulled in the post id for Monday (1306371) therefore, positions are in and var is being re-run.  To avoid manually pulling in the post ids in the future for this book,  the WHERE clause in the gas daily tab needs to be filled in with either "1=1" or "Region Code = DESK".  Please contact me if you have any questions.
+
+Thanks,
+Susan
+x3-1462
+
+    

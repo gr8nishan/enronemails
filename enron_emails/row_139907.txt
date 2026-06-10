@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: V. Charles  . Weldon
+Status last changed by:  Automated Administrator
+Expense Report Name: CWeldon 101901
+Report Total: $140.16
+Amount Due Employee: $140.16
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

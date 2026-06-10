@@ -1,0 +1,199 @@
+Things are getting weird in the PG&E hydro divestiture  proceeding.? The 
+utility has notified the Commission that it has withdrawn  from the 
+"Settlement Agreement For Valuation and Disposition of Hydroelectric  Assets" 
+dated August 8, 2000.? 
+?
+Since?Rule 51(c) of the Commission,s Rules of Practice and Procedure  
+specifies that the applicant to a proceeding must be a party to a 
+settlement,  the consequence of Pacific Gas and Electric Company,s withdrawal 
+is to  invalidate the settlement. 
+?
+Dan
+Received: from dymwsm07.mailwatch.com by ArterHadden.com; Mon, 20 Nov 2000 
+19:28:40 -0500
+Received: from dymw0104.mailwatch.com (dymw0104.allegro.net [204.253.83.244]) 
+by dymwsm07.mailwatch.com (8.11.0/8.11.0) with SMTP id eAL0Sgk22879 for 
+<douglass@arterhadden.com>; Mon, 20 Nov 2000 19:28:42 -0500
+Received: from 204.253.83.71 by dymw0104.mailwatch.com with SMTP ( 
+WorldSecure Server SMTP Relay(WSS) v4.3); Mon, 20 Nov 00 19:27:18 -0500
+X-Server-Uuid: d007647a-7e79-11d4-a501-00508bd358de
+Received: from can01new.pge.com (can01new.pge.com [131.89.128.10]) by 
+dymwsm09.mailwatch.com (8.11.0/8.11.0) with ESMTP id eAL0RIq17337 for 
+<douglass@arterhadden.com>; Mon, 20 Nov 2000 19:27:18 -0500
+Received: from dns00.pge.com (dns00 [131.89.128.66]) by can01new.pge.com 
+(8.9.1a/8.9.1) with ESMTP id QAA04425; Mon, 20 Nov 2000 16:08:41 -0800 (PST)
+Received: from dns04.comp.pge.com by dns00.pge.com (8.8.8+Sun/SMI-4.1) id 
+QAA20264; Mon, 20 Nov 2000 16:08:40 -0800 (PST)
+Received: from exchange01.comp.pge.com by dns04.comp.pge.com ( 
+8.8.8+Sun/SMI-4.1) id QAA16159; Mon, 20 Nov 2000 16:05:42 -0800 (PST)
+Received: by exchange01.comp.pge.com with Internet Mail Service ( 
+5.5.2650.21) id <V62MSY2G>; Mon, 20 Nov 2000 16:05:41 -0800
+Message-ID: <D9CB5ADB95A6D311A7A300805F8BA0D403821ACD@exchange04.comp.pge.com>
+From: "Salinas, Rosemary" <RASd@pge.com>
+To: "'anhd@barakatconsulting.com'" <anhd@barakatconsulting.com>,   
+"'ar@landwater.com'" <ar@landwater.com>, "'arjkm@jps.net'" <arjkm@jps.net>,   
+"'askaff@energy-law-group.com'" <askaff@energy-law-group.com>,   
+"'athomas@newenergy.com'" <athomas@newenergy.com>,   "'atrowbridge@dbsr.com'" 
+<atrowbridge@dbsr.com>,   "'bar@cpuc.ca.gov'" <bar@cpuc.ca.gov>,   
+"'barbara_klemstine@apses.com'" <barbara_klemstine@apses.com>,   
+"'bassaka@steefel.com'" <bassaka@steefel.com>,   "'bepstein@fablaw.com'" 
+<bepstein@fablaw.com>,   "'bfinkelstein@turn.org'" <bfinkelstein@turn.org>,   
+"'bill@jbsenergy.com'" <bill@jbsenergy.com>,   "'blaising@braunlegal.com'" 
+<blaising@braunlegal.com>,   "'bloomje@la.whitecase.com'" 
+<bloomje@la.whitecase.com>,   "'bmcc@mccarthylaw.com'" 
+<bmcc@mccarthylaw.com>,   "'brecher@slip.net'" <brecher@slip.net>,   
+"'bsk@cpuc.ca.gov'" <bsk@cpuc.ca.gov>,   "'c.gardiner@pamsf.com'" 
+<c.gardiner@pamsf.com>,   "'campbem@hdcdojnet.state.ca.us'" 
+<campbem@hdcdojnet.state.ca.us>,   "'cgeorge@eob.ca.gov'" 
+<cgeorge@eob.ca.gov>,   "'chartwell3@aol.com'" <chartwell3@aol.com>,   
+"'chatigny@nid.dst.ca.us'" <chatigny@nid.dst.ca.us>,   "'chilen@llgm.com'" 
+<chilen@llgm.com>,   "'chrisw@greenlining.org'" <chrisw@greenlining.org>,   
+"'chrisw@greenlining.org'" <chrisw@greenlining.org>,   "'cnota@fs.fed.us'" 
+<cnota@fs.fed.us>,   "'cpeyton@sacbee.com'" <cpeyton@sacbee.com>,   
+"'ctd@cpuc.ca.gov'" <ctd@cpuc.ca.gov>,   "'darcy@cea.sfex.com'" 
+<darcy@cea.sfex.com>,   "'dcarroll@dbsr.com'" <dcarroll@dbsr.com>,   
+"'ddavie@hesinet.com'" <ddavie@hesinet.com>,   
+"'ddifferding@exec.swrcb.ca.gov'" <ddifferding@exec.swrcb.ca.gov>,   
+"'deanna.harwood@noaa.gov'" <deanna.harwood@noaa.gov>,   
+"'derkp@newsdata.com'" <derkp@newsdata.com>,   "'dgallery@tomatoweb.com'" 
+<dgallery@tomatoweb.com>,   "'difellman@energy-law-group.com'" 
+<difellman@energy-law-group.com>,   "'dmarcus@slip.net'" 
+<dmarcus@slip.net>,   "'douglass@arterhadden.com'" 
+<douglass@arterhadden.com>,   "'dwrlegal@water.ca.gov'" 
+<dwrlegal@water.ca.gov>,   "'dwrlegal@water.ca.gov'" 
+<dwrlegal@water.ca.gov>,   "'dws@keywaycorp.com'" <dws@keywaycorp.com>,   
+"'ecrem@ix.netcom.com'" <ecrem@ix.netcom.com>,   "'edf@cpuc.ca.gov'" 
+<edf@cpuc.ca.gov>,   "'edoneill@dwt.com'" <edoneill@dwt.com>,   
+"'eidcamp5@el-dorado.ca.us'" <eidcamp5@el-dorado.ca.us>,   "'eke@aelaw.com'" 
+<eke@aelaw.com>, "'ens@eob.ca.gov'" <ens@eob.ca.gov>,   "'epa@humboldt1.com'" 
+<epa@humboldt1.com>,   "'etiedemann@kmtg.com'" <etiedemann@kmtg.com>,   
+"'fcady@psln.com'" <fcady@psln.com>,   "'fdavis@nexant.com'" 
+<fdavis@nexant.com>,   "'fgrierson@aol.com'" <fgrierson@aol.com>,   
+"'fish4ifr@aol.com'" <fish4ifr@aol.com>,   "'fogelmanm@steefel.com'" 
+<fogelmanm@steefel.com>,   "'fosterbc@sce.com'" <fosterbc@sce.com>,   
+"'frances.francis@spiegelmcd.com'" <frances.francis@spiegelmcd.com>,   
+"'furutanj@efawest.navfac.navy.mil'" <furutanj@efawest.navfac.navy.mil>,   
+"'gfraser@roseville.ca.us'" <gfraser@roseville.ca.us>,   "'gig@cpuc.ca.gov'" 
+<gig@cpuc.ca.gov>,   "'gkk@cpuc.ca.gov'" <gkk@cpuc.ca.gov>,   
+"'gkstepan@duanemorris.com'" <gkstepan@duanemorris.com>,   
+"'guyphil@ix.netcom.com'" <guyphil@ix.netcom.com>,   
+"'honest@compuserve.com'" <honest@compuserve.com>,   
+"'hope.schmeltzer@opr.ca.gov'" <hope.schmeltzer@opr.ca.gov>,   
+"'j_abercrombie@amadorwa.com'" <j_abercrombie@amadorwa.com>,   
+"'jack.gipsman@usda.gov'" <jack.gipsman@usda.gov>,   "'jbennett@gmssr.com'" 
+<jbennett@gmssr.com>,   "'jcarey@mines.edu'" <jcarey@mines.edu>,   
+"'jci@cpuc.ca.gov'" <jci@cpuc.ca.gov>,   "'jedavis@icfconsulting.com'" 
+<jedavis@icfconsulting.com>,   "'jedavis@icfconsulting.com'" 
+<jedavis@icfconsulting.com>,   "'jennykim@calindian.org'" 
+<jennykim@calindian.org>,   "'jes@cpuc.ca.gov'" <jes@cpuc.ca.gov>,   
+"'jkarp@whitecase.com'" <jkarp@whitecase.com>,   "'jlondon@gralegal.com'" 
+<jlondon@gralegal.com>,   "'jmalkin@orrick.com'" <jmalkin@orrick.com>,   
+"'jmeith@minasianlaw.com'" <jmeith@minasianlaw.com>,   "'jmh@cpuc.ca.gov'" 
+<jmh@cpuc.ca.gov>,   "'johanna_thomas@edf.org'" <johanna_thomas@edf.org>,   
+"'johnpchristensen@msn.com'" <johnpchristensen@msn.com>,   "'joseh@lif.org'" 
+<joseh@lif.org>,   "'jp.tindell@co.nevada.ca.us'" 
+<jp.tindell@co.nevada.ca.us>,   "'jpayne@mp.usbr.gov'" <jpayne@mp.usbr.gov>,  
+ "'jphillips@minasianlaw.com'" <jphillips@minasianlaw.com>,   
+"'jsole@caiso.com'" <jsole@caiso.com>,   "'jsqueri@gmssr.com'" 
+<jsqueri@gmssr.com>,   "'jweil@aglet.org'" <jweil@aglet.org>,   
+"'kam@eslawfirm.com'" <kam@eslawfirm.com>,   "'karen@klindh.com'" 
+<karen@klindh.com>,   "'kevins@ncpa.com'" <kevins@ncpa.com>,   
+"'kfugere@gmssr.com'" <kfugere@gmssr.com>,   "'kfyip@seiworldwide.com'" 
+<kfyip@seiworldwide.com>,   "'kmccrea@sablaw.com'" <kmccrea@sablaw.com>,   
+"'langridr@nature.berkeley.edu'" <langridr@nature.berkeley.edu>,   
+"'lcottle@whitecase.com'" <lcottle@whitecase.com>,   "'ldunswo@smud.org'" 
+<ldunswo@smud.org>,   "'lgurick@calpx.com'" <lgurick@calpx.com>,   
+"'lmh@eslawfirm.com'" <lmh@eslawfirm.com>,   "'lwhouse@el-dorado.ca.us'" 
+<lwhouse@el-dorado.ca.us>,   "'magrak@c-zone.net'" <magrak@c-zone.net>,   
+"'mboccadoro@aol.com'" <mboccadoro@aol.com>,   
+"'mdjoseph@adamsbroadwell.com'" <mdjoseph@adamsbroadwell.com>,   
+"'melanie_gillette@rmiinc.com'" <melanie_gillette@rmiinc.com>,   
+"'mer@cpuc.ca.gov'" <mer@cpuc.ca.gov>,   "'mesa@stetsonengineers.com'" 
+<mesa@stetsonengineers.com>,   "'michael.corrigan@powerex.com'" 
+<michael.corrigan@powerex.com>,   "'mike-jines@reliantenergy.com'" 
+<mike-jines@reliantenergy.com>,   "'mokewatershed@excite.com'" 
+<mokewatershed@excite.com>,   "'mpa@aelaw.com'" <mpa@aelaw.com>,   
+"'mschwebs@energy.state.ca.us'" <mschwebs@energy.state.ca.us>,   
+"'mtdemo@mtdemocrat.com'" <mtdemo@mtdemocrat.com>,   "'murphya@steefel.com'" 
+<murphya@steefel.com>,   "'nevillm@hdcdojnet.state.ca.us'" 
+<nevillm@hdcdojnet.state.ca.us>,   "'nhoge@turn.org'" <nhoge@turn.org>,   
+"'nicholson@foothill.net'" <nicholson@foothill.net>,   
+"'patricia.olson@asm.ca.gov'" <patricia.olson@asm.ca.gov>,   
+"'patrickm@crossborderenergy.com'" <patrickm@crossborderenergy.com>,   
+"'paul_maxwell@rmiinc.com'" <paul_maxwell@rmiinc.com>,   
+"'phanschen@mofo.com'" <phanschen@mofo.com>,   "'philm@scdenergy.com'" 
+<philm@scdenergy.com>,   "'pmb@bkslawfirm.com'" <pmb@bkslawfirm.com>,   
+"'pmiller@aspeneg.com'" <pmiller@aspeneg.com>,   "'psly@ebmud.com'" 
+<psly@ebmud.com>, "'pstohr@dbsr.com'" <pstohr@dbsr.com>,   
+"'pva@cpuc.ca.gov'" <pva@cpuc.ca.gov>,   "'ques@calindian.org'" 
+<ques@calindian.org>,   "'ralls@duanemorris.com'" <ralls@duanemorris.com>,   
+"'randy.chinn@sen.ca.gov'" <randy.chinn@sen.ca.gov>,   
+"'RASHORTZ@morganlewis.com'" <RASHORTZ@morganlewis.com>,   
+"'rcsstl@cdmnet.com'" <rcsstl@cdmnet.com>,   "'rflinsacto@att.net'" 
+<rflinsacto@att.net>,   "'rhendry@co.humboldt.ca.us'" 
+<rhendry@co.humboldt.ca.us>,   "'rhendry@co.humboldt.ca.us'" 
+<rhendry@co.humboldt.ca.us>,   "'rlecamus@sempra.com'" 
+<rlecamus@sempra.com>,   "'rliebert@cfbf.com'" <rliebert@cfbf.com>,   
+"'rmccann@cal.net'" <rmccann@cal.net>,   "'robshulman@countyofplumas.com'" 
+<robshulman@countyofplumas.com>,   "'ronknecht@aol.com'" 
+<ronknecht@aol.com>,   "'rrcollins@n-h-i.org'" <rrcollins@n-h-i.org>,   
+"'rschmidt@bartlewells.com'" <rschmidt@bartlewells.com>,   
+"'rshimizu@mieco.com'" <rshimizu@mieco.com>,   
+"'rtavares@energy.state.ca.us'" <rtavares@energy.state.ca.us>,   
+"'rtf@cpuc.ca.gov'" <rtf@cpuc.ca.gov>,   "'rud@cpuc.ca.gov'" 
+<rud@cpuc.ca.gov>,   "'rumla@earthlink.net'" <rumla@earthlink.net>,   
+"'Russell_Jernigan@urscorp.com'" <Russell_Jernigan@urscorp.com>,   
+"'sak@bkslawfirm.com'" <sak@bkslawfirm.com>,   "'salleyoo@dwt.com'" 
+<salleyoo@dwt.com>,   "'schneider@rsvl.net'" <schneider@rsvl.net>,   
+"'scottst@mid.org'" <scottst@MID.ORG>,   "'Slayman@energy.state.ca.us'" 
+<Slayman@energy.state.ca.us>,   "'SLTeichler@DuaneMorris.com'" 
+<SLTeichler@duanemorris.com>,   "'SMorrison@caiso.com'" 
+<SMorrison@caiso.com>,   "'spuccini@dfg.ca.gov'" <spuccini@dfg.ca.gov>,   
+"'sshupe@sonoma-county.org'" <sshupe@sonoma-county.org>,   
+"'ssmyers@hooked.net'" <ssmyers@hooked.net>,   "'steve.edmondson@noaa.gov'" 
+<steve.edmondson@noaa.gov>,   "'steve.herman@gen.pge.com'" 
+<steve.herman@gen.pge.com>,   "'steve_ponder@fpl.com'" 
+<steve_ponder@fpl.com>,   "'stevegreenwald@dwt.com'" 
+<stevegreenwald@dwt.com>,   "'sumner.koch@sce.com'" <sumner.koch@sce.com>,   
+"'swald@calhrc.org'" <swald@calhrc.org>,   "'t18@cpuc.ca.gov'" 
+<t18@cpuc.ca.gov>,   "'tcumpston@co.el-dorado.ca.us'" 
+<tcumpston@co.el-dorado.ca.us>,   "'theresa_mueller@ci.sf.ca.us'" 
+<theresa_mueller@ci.sf.ca.us>,   "'timmc@volcano.net'" <timmc@volcano.net>,   
+"'tmberliner@duanemorris.com'" <tmberliner@duanemorris.com>,   
+"'tnichols@ci.redding.ca.us'" <tnichols@ci.redding.ca.us>,   
+"'tridam@mlode.com'" <tridam@mlode.com>,   "'txb@cpuc.ca.gov'" 
+<txb@cpuc.ca.gov>,   "'vhconsult@earthlink.net'" <vhconsult@earthlink.net>,   
+"'wam@mrwassoc.com'" <wam@mrwassoc.com>,   "'wbooth@booth-law.com'" 
+<wbooth@booth-law.com>,   "'wesl@rcrcnet.org'" <wesl@rcrcnet.org>,   
+"'williams@mha-inc.com'" <williams@mha-inc.com>,   "Manheim, William (Law)" 
+<WVM3@pge.com>, "'ycwa@ycwa.com'" <ycwa@ycwa.com>,   "'yubakeeper@syrcl.org'" 
+<yubakeeper@syrcl.org>,   "'Lyn@cpuc.ca.gov'" <Lyn@cpuc.ca.gov>
+Subject: A.99-09-053/Notice of Withdrawal from Settlement
+Date: Mon, 20 Nov 2000 16:05:30 -0800
+MIME-Version: 1.0
+X-Mailer: Internet Mail Service (5.5.2650.21)
+X-WSS-ID: 16071EEC395263-01-01
+Content-Type: multipart/mixed;  
+boundary="----_=_NextPart_000_01C0534E.C28B56C0"
+
+Filed today, November 20, 2000, is Pacific Gas and Electric Company's Notice
+of Withdrawal from Settlement, "Settlement Agreement For Valuation and
+Disposition of Hydroelectric Assets."
+
+The files are saved in Microsoft Word 6.0/95.
+
+
+ <<CLK Notice Of Withdrawal Of Settlement 11-20-00 .doc>>   <<NOTICE OF
+WITHDRAWL OF SETTLEMENT.doc>>  <<CER 11-20-00 by reg and electronic
+mail.doc>>
+
+
+Rosemary Salinas
+Case Coordinator
+Revenue Requirements Department
+Phone:  (415) 973-5450
+E-mail:  RASd@pge.com
+
+ - CLK Notice Of Withdrawal Of Settlement 11-20-00 .doc
+ - NOTICE OF WITHDRAWL OF SETTLEMENT.doc
+ - CER 11-20-00 by reg and electronic mail.doc

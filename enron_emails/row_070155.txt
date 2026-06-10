@@ -1,0 +1,14 @@
+The West Desk Calendar has been added to Outlook.  If you follow the instructions below, you can add it to your outlook bar:
+
+1. Go to All Public Folders
+2. Go to Other Enron Entities Folder
+3. Go to Enron North America Folder
+4. Go to Enron North America West Gas Folder
+5. Go to West Desk Calendar and right click	
+6. Click "Add to Outlook Bar" and it should appear on your left side.
+
+Let me know if you need any help.
+
+Please use this folder to enter your days out of the office whether it be vacation, business, or sick
+
+Ina Rangel

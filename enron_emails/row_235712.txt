@@ -1,0 +1,20 @@
+14:09:48 Synchronizing Mailbox 'Sager, Elizabeth'
+14:09:48 Synchronizing Hierarchy
+14:09:48 Synchronizing Favorites
+14:09:48 Synchronizing Folder 'Inbox'
+14:09:53 	   5 item(s) added to offline folder
+14:09:53 	   1 item(s) updated in offline folder
+14:09:53 	   4 item(s) deleted in offline folder
+14:09:53 Synchronizing Folder 'Outbox'
+14:09:53 Synchronizing Folder 'Sent Items'
+14:09:54 	   2 item(s) added to offline folder
+14:09:54 Synchronizing Folder 'Calendar'
+14:09:54 Synchronizing Folder 'Contacts'
+14:09:54 Synchronizing Folder 'Drafts'
+14:09:54 Synchronizing Folder 'Journal'
+14:09:54 Synchronizing Folder 'Notes'
+14:09:54 Synchronizing Folder 'Tasks'
+14:09:54 Synchronizing Folder 'Deleted Items'
+14:09:54 Synchronizing Views
+14:09:54 Synchronizing Forms
+14:09:55 Done

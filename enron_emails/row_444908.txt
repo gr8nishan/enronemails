@@ -1,0 +1,19 @@
+26 1415 BUNKERBARGE ALONGSIDE
+   1500 BUNKERHOSE CONNECTED
+   1510 COMMENCED BUNKERING
+   1930 COMPLETED BUNKERING, RECEIVED 2000 MT FO
+   1955 BUNKERBARGE OFF
+   2100 ANCHOR AWAY
+   2130 RESUMED SEAPASSAGE 
+	ROB: 2677 MT DO 137 MT 
+
+ETA LAKE CHARLES 08 NOV 0500 LT 
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no. 330853910
+Fax   : Inmarsat fax no. 330853913
+Telex : Inmarsat B telex no. 330853915
+Telex : Inmarsat C telex no. 430853910 (24hrs.watch)

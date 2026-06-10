@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Michelle Y. Lokay
+Status last changed by: Michelle Y. Lokay
+Expense Report Name: Expenses 02/27/02
+Report Total: $767.89
+Amount Due Employee: $767.89
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,16 @@
+Prices in the January 3, 2002 Real-Time Market and January 4, 2002
+Day-Ahead Market are correct.
+
+Please note that Market Monitoring will no longer be reserving prices due
+to ECA-B.  Code modifications were made on December 20th to automate the
+ECA-B price replacements.  Current real-time prices reflect any necessary
+changes due to ECA-B.
+
+This e-mail information is a copy of the official posting which can be
+found at the following address of our website:
+http://mis.nyiso.com/public/htm/OperMessages/CurrentOperMessages.htm#mm
+
+
+---
+You are currently subscribed to nyiso_tie as: paul.d.thomas@enron.com
+To unsubscribe send a blank email to leave-nyiso_tie-629431H@lyris.nyiso.com

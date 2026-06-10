@@ -1,0 +1,44 @@
+The below is a list of Monday, October 22 deals in which the Confirmation was not sent by COB on October 23rd (T/D + 1)
+
+ Financial and Physical			
+Total Deals	=	5251	
+Total Deals Not Sent	=	142	
+Fax Processing	=	0	
+Fax Failure	=	62	
+System Failure	=	48	
+Percentage sent to C/P	=	97.30%	
+
+External CP     	Deal No.   	Status       	Reason               	Book Admin	Confirm	Comm   	
+TRANSCANENEFIN 	YC5480.1  	Generated   	Rebook to ECC, Fee Discrep	Tagg Bridge	Patrick M.	NG    	
+TRANSCANENEFIN 	YC5486.1  	Generated   	Rebook to ECC, Fee Discrep	Tagg Bridge	Patrick M.	NG    	
+PEOPLESENECOR  	YC6668.1  	Generated   	?????	Laura V.	Diane A.	NG    	
+ENGAGEENECAN   	YC6819.1  	Generated   	?????	Amy C.	Diane A.	NG    	
+SOUTHJERRES    	YC6854.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+SOUTHJERRES    	YC6856.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+ALLEGHENENESUP 	YC6859.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+ALLEGHENENESUP 	YC6908.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+ALLEGHENENESUP 	YC6909.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+SMITHBARAAAENE 	YC7206.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+CONSOLIDEDIENE 	YC7469.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+AQUILA RISK    	YC7470.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+ALLEGHENENESUP 	YC7943.1  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+ALLEGHENENESUP 	YC7943.2  	Generated   	Batch Error	Tagg Bridge	Patrick M.	NG    	
+BPCORNORAME    	YC7484.1  	New deal    	Stmt Premium discrep	Michelle A.	Diane A.	NG    	
+NOBLEGASMARKET 	YC6748.1  	Pending     	Pending Derek Verbal	Matthew O.	Diane A.	NG    	
+SEGUNDONAVDRI  	YC6756.1  	Pending     	Pending Derek Verbal	Matthew O.	Diane A.	NG    	
+WASATCHENELLC  	YC6996.1  	Pending     	Pending Derek Verbal	Matthew O.	Diane A.	NG    	
+GASMARSA       	YC7000.1  	Pending     	Pending Derek Verbal	Thunderball	Bianca O.	PN    	
+NOBLEGASMARKET 	YC7074.1  	Pending     	Pending Derek Verbal	Matthew O.	Diane A.	NG    	
+HUNTPETCOR     	YC7429.1  	Pending     	Pending Derek Verbal	Laura V.	Diane A.	NG    	
+WASATCHENELLC  	YC7452.1  	Pending     	Pending Derek Verbal	Matthew O.	Diane A.	NG    	
+KERRMCGEENESER 	YC6042.1  	Pending     	Rebook to Kerr-McGee	Matthew O.	Diane A.	NG    	
+LOUISDREENESER 	YC7067.1  	Pending     	Rebook to Louis Dreyfus	Laura V.	Diane A.	NG    	
+LOUISDREENESER 	YC7068.1  	Pending     	Rebook to Louis Dreyfus	Laura V.	Diane A.	NG    	
+VIRGINIAPOWENE 	YC7178.1  	Pending     	Rebook to Virginia Power	Amy C.	Diane A.	NG    	
+VIRGINIAPOWENE 	YC7178.2  	Pending     	Rebook to Virginia Power	Amy C.	Diane A.	NG    	
+AESNEWENE      	YC6350.1  	Pending     	Sent to credit-Darren V.	Matthew O.	Diane A.	NG    	
+SACCAPASSOC    	YC7497.1  	Pending     	Sent to credit-Nidia M.	Thunderball	Bianca O.	CL    	
+WORTHINGSTECOM 	YC7540.1  	Pending     	Sent to Reviewer    	Wesley W.	Rebecca B.	SHRC  	
+DUKEENEMER     	YC5848.1  	Pending     	Bkr DK's	Thunderball	Bianca O.	BENZ  	
+BANKAMENAT     	YC6284.1  	Pending     	Bkr has reversed position	Thunderball	Bianca O.	BRNT  	
+BANKAMENAT     	YC6284.2  	Pending     	Bkr has reversed position	Thunderball	Bianca O.	CL    	

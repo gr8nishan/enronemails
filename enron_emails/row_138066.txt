@@ -1,0 +1,20 @@
+In short, the version of StackManagerServer you are using will no longer work after our next release.  The version you working with is about 9 months old.  There has been significant modifications to the interface, event model, and message types.  
+
+Your version of SMServer cannot be used any longer.  We are still in the process of finishing development.  After we have completed it, we may be able to provide some assistance.  However, there will be little time for you to make modifications prior to our release.
+
+Regards,
+Michael
+ 
+ -----Original Message-----
+From: 	Dudmesh, John  
+Sent:	Tuesday, June 05, 2001 4:33 AM
+To:	Guadarrama, Michael
+Subject:	EOL Changes
+
+Mike,
+
+Further to my call yesterday can you let me know what changes to StackManager are proposed.
+
+many thanks,
+
+John Dudmesh

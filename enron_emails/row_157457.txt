@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Rick &Sheila - Prioritization of Flowing Gas Phase II Doc - your office
+
+Date:		7/21/2000
+Time:		1:30 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

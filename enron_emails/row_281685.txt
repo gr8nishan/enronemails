@@ -1,0 +1,31 @@
+Company: 002909     Arng: 62408-00081     Eff Date: 2001-06-01
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                       247                   245
+Working                         247                   245
+Capacity Allocation             247                   245
+Confirmed                         0  PRR                0
+
+
+Company: 002909     Arng: 62408-00082     Eff Date: 2001-06-01
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     5,062                 5,027
+Working                       5,062                 5,027
+Capacity Allocation           5,062                 5,027
+Confirmed                         0  PRR                0
+
+
+Company: 002909     Arng: 62408-00083     Eff Date: 2001-06-01
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     1,861                 1,848
+Working                       1,861                 1,848
+Capacity Allocation           1,861                 1,848
+Confirmed                         0  PRR                0

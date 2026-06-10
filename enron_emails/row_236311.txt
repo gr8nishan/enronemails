@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Stephen C. Hall
+Status last changed by:  Automated Administrator
+Expense Report Name: Steve C. Hall
+Report Total: $71.75
+Amount Due Employee: $71.75
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

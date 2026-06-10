@@ -1,0 +1,10 @@
+Z,
+Here is the path to Larry May's exotics file:
+
+O:/erms/erms_adm/Firmtrad/2000/1ggfiles/Exotic Pipe Options.xls
+
+Here is the path to John Arnold's Exotic file:
+
+O:/Global_trading/Financial_trading/Dec-01/gasex_1231.xls
+
+Brad Jones

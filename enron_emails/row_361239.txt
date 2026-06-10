@@ -1,0 +1,5 @@
+What is your status on liquidations? I noticed that you are looking at the fin liq report, etc. Are you running the Max Exp and liq rec even though the liquidations for Dec are not final? 
+
+Stacey, should we have also set up the Orig trading book? Should we have included that in the book requests?
+
+John

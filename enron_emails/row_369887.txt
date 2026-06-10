@@ -1,0 +1,25 @@
+
+
+We Agree
+
+
+
+
+"Eileen Ponton" <kponton@duke-energy.com> on 04/11/2001 10:35:23 AM
+
+To:   David Avila/LSP/ENSERCH/US@TU, Charlie Stone/Texas Utilities@TU, Melissa
+      Jones/Texas Utilities@TU, HPL.SCHEDULING@ENRON.COM, LIZ.BELLAMY@ENRON.COM
+cc:
+Subject:  noms/ actual flow for april 10th
+
+
+
+nom       mcf       mmbtu
+40,000         41,447         42,566
+
+
+
+btu = 1.027
+
+
+

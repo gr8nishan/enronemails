@@ -1,0 +1,20 @@
+
+Oops,  I forgot you.
+
+KK
+
+ -----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Monday, December 17, 2001 5:19 PM
+To:	Breese, Mark; Gregory, Paul
+Subject:	transport model
+
+ 
+
+Mark,
+
+This is a copy of the transport model.  We don't breakout the monthly cash flows but the individual tabs hold all the prices and volumes.  You could use that to get the value you need.
+
+Thanks
+
+Kam

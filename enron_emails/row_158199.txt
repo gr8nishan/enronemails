@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Julia's Staff Mtg. Conf. EB4102
+
+Date:		1/24/2001
+Time:		11:30 AM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

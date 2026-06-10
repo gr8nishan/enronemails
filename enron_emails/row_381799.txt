@@ -1,0 +1,21 @@
+
+pls approve
+-----Original Message-----
+From: enron_update@concureworkplace.com
+[mailto:enron_update@concureworkplace.com]
+Sent: Wednesday, November 28, 2001 4:20 PM
+To: David Delainey
+Subject: <<Concur Expense Document>> - DPL112801
+
+
+The following expense report is ready for approval:
+
+Employee Name: Daniel P. Leff
+Status last changed by:  Automated Administrator
+Expense Report Name: DPL112801
+Report Total: $955.80
+Amount Due Employee: $955.80
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

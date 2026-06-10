@@ -1,0 +1,20 @@
+Enron is currently in the process of migrating to Windows2000, and the entire 
+roll-out is expected to take several months.
+
+If you are a SAP user and have migrated to Windows2000, you,ll notice some 
+changes in the buttons (or icons) on the SAP screens.  The attached document 
+summarizes the changes you,ll see from SAP,s "old" to "new" looks, and it 
+will be a valuable reference tool for you as you familiarize yourself with 
+the new look in SAP.
+
+If you have not yet been migrated to Windows2000, please retain this message 
+and attachment for future reference.
+
+Questions regarding the above-mentioned changes may be directed to the ISC 
+Call Center at 713.345.4727.  If you have questions about the Windows2000 
+migration, please contact the Enron Resolution Center at 713.853.1411.
+
+Thank you.
+
+
+

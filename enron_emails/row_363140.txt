@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Meet with Sally , Gorgane Hodges re:exposure EB3389
+
+Date:		8/28/2000
+Time:		4:15 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

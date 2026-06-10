@@ -1,0 +1,8 @@
+Hi,
+Just for fun, I have put a little model to calculate implied probability of merging between two companies at this address.
+
+http://researchtest.dev.corp.enron.com/merging/
+
+Any comments are appreciated.
+Thanks,
+-Chonawee

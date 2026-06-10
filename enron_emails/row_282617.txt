@@ -1,0 +1,1 @@
+Need to discuss how we currently use No-Notice in daily scheduling allocations, how the tariff identifies No Notice service, and how the No Notice Qty is to be maintained in the new contract system according to the tariff.     

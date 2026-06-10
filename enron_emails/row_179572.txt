@@ -1,0 +1,19 @@
+please approve
+
+ -----Original Message-----
+From: 	enron_update@concureworkplace.com@ENRON  
+Sent:	Monday, November 26, 2001 9:35 AM
+To:	Jeffrey Shankman
+Subject:	<<Concur Expense Document>> - GH11-19-01
+
+The following expense report is ready for approval:
+
+Employee Name: Gary J. Hickerson
+Status last changed by:  Automated Administrator
+Expense Report Name: GH11-19-01
+Report Total: $7,999.49
+Amount Due Employee: $7,999.49
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

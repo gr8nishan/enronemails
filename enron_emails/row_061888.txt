@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: David  . Fuller
+Status last changed by:  Automated Administrator
+Expense Report Name: DF10-24-01
+Report Total: $940.44
+Amount Due Employee: $940.44
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

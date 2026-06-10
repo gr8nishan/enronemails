@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Call Center Meeting w/Sheila, Bob Martinez, Gerry, Donna - 4102
+
+Date:		3/28/2001
+Time:		10:00 AM - 11:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

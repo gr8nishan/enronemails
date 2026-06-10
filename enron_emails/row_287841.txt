@@ -1,0 +1,19 @@
+Done.
+
+I checked with the DBA... we have data in testp valid through June 24.
+
+Regards,
+Will
+
+ -----Original Message-----
+From: 	Bentley, Corry  
+Sent:	Tuesday, July 17, 2001 11:33 AM
+To:	Smith, Will
+Subject:	June 21 Test
+
+
+For June 21, could you remove routing records for TVA (Into-System)
+ 
+Thanks,
+
+Corry

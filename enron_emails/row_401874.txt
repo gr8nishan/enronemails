@@ -1,0 +1,25 @@
+The planning and execution of this migration and testing effort has been flawless.  It is a testament to the tremendous talent and professionalism of Enron's IT department that all of you have performed at such a high level under such difficult circumstances.
+ 
+--jay 
+
+-----Original Message-----
+From: Stock, Steve 
+Sent: Monday, January 14, 2002 8:31 AM
+To: DL-IT Front Office; Ballmer, Charles; Barber, Michael; Chitradurga, Sundar; Harmon, Kenneth M.; Henry, Jane Hilburn; Luu, Duong; Nat, Steve; Nommensen, Dave; Ogden, Arlene; Poston, David; Powell, John D.; Ramesh, Ganapathy; Rao, Ramesh; Ray, Edward; Schomer, Chris; Tang, Mable; Warner, John; Wei, Zhiyong
+Cc: McAuliffe, Bob; Webb, Jay; Perlman, Beth; Rub, Jenny; Johnson, Jeff; Greig, Iain; Smith, Regan M.; Kitchen, Louise; Pickering, Mark; Piper, Greg; Beck, Sally
+Subject: Estate Migration
+Importance: High
+
+
+
+The Estate version of the systems were commissioned successfuly onto Estate hardware this weekend with the users completing their testing on sunday, and it looks as though we are in good shape for doing the same for NetCo this week.
+ 
+Just a few weeks ago there was a lot of doubts that it could be done, but thanks to a great display of team work, and just plain hard work, with many late nights (and a few sleep overs....), we met our first major milestone!!!!!
+ 
+Thanks for the outstanding efforts over the last two weeks, that made this weekend possible.  
+ 
+best regards
+
+Steve
+
+ 

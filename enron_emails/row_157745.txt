@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Pooling/Omaha in town for mtg  3AC-19C1
+
+Date:		8/8/2000
+Time:		8:30 AM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

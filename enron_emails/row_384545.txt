@@ -1,0 +1,5 @@
+Please note that effective immediately, we will no longer be reporting p/l. This also means that at this point there is no need to flatten positions or do any type of deal entry. The risk group will continue to calculate books for credit purposes only.
+
+If you have any questions please don't hesitate to ask,
+
+John

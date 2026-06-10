@@ -1,0 +1,6 @@
+Eric actually has a stack manager already so please hook that up to his books when you have the info.
+
+Thanks,
+
+Doug
+Doug-Gilbert Smith

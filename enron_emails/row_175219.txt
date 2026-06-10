@@ -1,0 +1,20 @@
+
+System Outage Notification
+Groups Affected:  Development and Production
+
+Outage Description:
+	The system will be unavailable for the weekend Production Build.  
+            The systems include "Apollo Production", "HR Production", IBuyIt, and IPayIt.
+
+Date & Time of Outage: 
+	
+	Outage Start: (CST) April 12, 2002 @ 6:00 pm
+
+	Outage End: (CST) April 14, 2002 at 05:00:00 PM
+
+	Outage Implication: No access during this outage 
+
+Contacts:
+Contact:	Contact Information:	
+ISC Customer Care 	713-345-4727	
+		

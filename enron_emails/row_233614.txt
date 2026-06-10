@@ -1,0 +1,22 @@
+The system won't let me review these requests.  It says that I am not authorized to review the content.    Liz
+
+ -----Original Message-----
+From: 	ARSystem <ARSystem@mailman.enron.com>@ENRON [mailto:IMCEANOTES-ARSystem+20+3CARSystem+40mailman+2Eenron+2Ecom+3E+40ENRON@ENRON.com] 
+Sent:	Thursday, June 14, 2001 7:20 PM
+To:	Sager, Elizabeth
+Subject:	Your Approval is Overdue: Access Request for harlan.murphy@enron.com
+
+This request has been pending your approval for  17 days.  Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000036752&Page=Approval to review and act upon this request.
+
+
+
+
+
+Request ID          : 000000000036752
+Request Create Date : 5/23/01 12:19:11 PM
+Requested For       : harlan.murphy@enron.com
+Resource Name       : Westlaw
+Resource Type       : Applications
+
+
+

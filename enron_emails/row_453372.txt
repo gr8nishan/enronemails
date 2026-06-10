@@ -1,0 +1,8 @@
+16:31:07 Synchronizing Mailbox 'Sanders, Richard B.'
+16:31:07 Synchronizing Hierarchy
+16:31:08 	   1 folder(s) added to offline store
+16:31:08 Synchronizing Favorites
+16:31:09 Synchronizing Folder 'Inbox'
+16:31:23 	   34 item(s) added to offline folder
+16:31:23 	   4 item(s) updated in offline folder
+16:31:23 Canceled

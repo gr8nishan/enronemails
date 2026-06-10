@@ -1,0 +1,9 @@
+Jason,
+ 
+you can find the CA list of plants under O:\Fundy_Ops\Industrials\CA mipdplnt.xls
+
+
+You can also find the entire mipd database in Access under  O:\Fundy_Ops\Industrials\pi_main.mbd
+
+Hope this helps,
+Biliana

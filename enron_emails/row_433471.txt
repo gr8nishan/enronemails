@@ -1,0 +1,22 @@
+FYI
+
+ -----Original Message-----
+From: 	eserver@enron.com@ENRON [mailto:IMCEANOTES-eserver+40enron+2Ecom+40ENRON@ENRON.com] 
+Sent:	Wednesday, April 04, 2001 3:19 PM
+To:	jderric@enron.com
+Subject:	<<Concur Expense Document>> - Philadelphia
+
+The Approval status has changed on the following report:
+
+Status last changed by: Sherri Sera
+Expense Report Name: Philadelphia
+Report Total: $2,197.18
+Amount Due Employee: $2,197.18
+Amount Approved: $2,197.18
+Amount Paid: $0.00
+Approval Status: Accounting Review
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

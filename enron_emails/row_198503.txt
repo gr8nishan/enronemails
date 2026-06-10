@@ -1,0 +1,3 @@
+Hey Gang,
+
+Just a heads up, but you may need to edit your Copy Physical Macro in your P&L's that are saved in the Netco/Regions folder... The changes were simply renaming sheets in the Macro... O 

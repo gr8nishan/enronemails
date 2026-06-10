@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Sally out of office
+
+Date:		8/30/2000
+Time:		2:44 PM - 3:44 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

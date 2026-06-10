@@ -1,0 +1,1 @@
+Following the flowchart for power, the Texas gas team feels that EES should handle customers below 1,000 MMBtu/day and EA handles all accounts above that number.

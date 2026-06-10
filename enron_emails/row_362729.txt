@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	lunch w/ Andrea Dahlke @ Post Oak Grill
+
+Date:		9/12/2000
+Time:		12:00 PM - 1:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

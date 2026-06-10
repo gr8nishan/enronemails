@@ -1,0 +1,11 @@
+EnronOnline
+Trade Counts and Volume for April 13th, 2001 
+
+			EXTERNAL		INTERNAL		TOTAL			
+COUNTRY	COMMODITY	CATEGORY	COUNT	QTY	COUNT	QTY	COUNT	QTY	UNIT OF MEASURE	
+USA	Bandwidth	Physical	        -   	            -   	          4 	                4 	          4 	                4 	DSO miles	
+USA	Bandwidth	Physical	        -   	            -   	          4 	              96 	          4 	              96 	Unit per PER	
+USA	Crude	Financial	        -   	            -   	          3 	     150,000 	          3 	     150,000 	Barrel per month	
+USA	Power	Financial	          8 	      4,177 	        18 	       58,694 	        26 	       62,871 	MWh	
+USA	Power	Physical	      321 	  910,586 	      110 	  1,112,813 	      431 	  2,023,399 	MWh	
+		Total	      329 		      139 		      468 			

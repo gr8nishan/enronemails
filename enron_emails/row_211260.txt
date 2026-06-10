@@ -1,0 +1,7 @@
+Bill:
+
+Please deploy the following local.env file into TDS stage. It will connect to sitstge instead of sitpara, so we can complete the dealcapture to CPR to positions loop.
+(We cannot use sitpara because we cannot create deals into the production instance sitpara points to.)
+
+ 
+Thanks

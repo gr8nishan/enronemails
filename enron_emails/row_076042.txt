@@ -1,0 +1,19 @@
+
+
+Start Date: 10/25/01; HourAhead hour: 5;  No ancillary schedules awarded.  No variances detected. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001102505.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- Generation Schedule ----
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/25/01
+  UNIT_ID: CALGEN_1_UNITS
+

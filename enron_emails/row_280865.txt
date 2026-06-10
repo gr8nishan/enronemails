@@ -1,0 +1,23 @@
+Cooper,
+ 
+As far as I know we will continue to use E-connect.  At some point we will actually split our networks from Estate, and I'd expect that UBS will have a change then.  I'm told that the split is a few months out.
+ 
+Thanks, 
+ 
+Greg
+
+-----Original Message----- 
+From: Richey, Cooper 
+Sent: Fri 01/02/2002 3:18 PM 
+To: Hibbert, Greg 
+Cc: 
+Subject: vpn connectivity
+
+
+
+Greg, 
+
+do you know the status of VPN connectivity going forward for UBS employees?  
+
+thx, 
+cooper 

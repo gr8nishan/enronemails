@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Bradford O. Larson
+Status last changed by: Karen K. Heathman
+Expense Report Name: Bradford Larson
+Report Total: $1,365.45
+Amount Due Employee: $1,365.45
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,3 @@
+Here is Staff's third set of data requests to the California Generator  Group.
+ - datarequest 3 to generators.wpd 
+ - datarequest 3 to generators (rich).rtf 

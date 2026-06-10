@@ -1,0 +1,7 @@
+Today's EnronOnline numbers are as follows:
+
+	Transactions = 5,269 (up from 4825)
+	Total Users Transacting = 944 (up from 898)
+	Total Counterparties = 248 (up from 231)
+
+Eric

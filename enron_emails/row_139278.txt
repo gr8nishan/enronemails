@@ -1,0 +1,4 @@
+Could we run the model for the value of the option to have reserved primary 
+firm capacity at a point only?  For example, what would be the option value for 
+Mojave/Topock or PG&E/Topock capacity by itself (w/out additional mainline 
+capacity to go with it)?

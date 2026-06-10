@@ -1,0 +1,9 @@
+ERCOT's XML Interface has been down since
+10 am. They have a database problem and do not know
+when they will fix it. This will affect all real-time data
+coming from ERCOT. The Report Query (web-scraper) will
+not be affected. The schedules submission, etc will be
+affected.
+
+Valentin
+

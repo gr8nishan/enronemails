@@ -1,0 +1,4 @@
+
+There is a new forwards detail in excel queries directory called "Forwards Detail_with_instr_dt". It is the same as Forwards Detail_old except it includes a column for deal entry date. Thanks.
+
+Scott

@@ -1,0 +1,14 @@
+Kevin,
+
+Attached are electricity price discovery results for the following:
+
+Palo Verde Peak Wtd Average Daily
+Palo Verde Off-Peak Wtd Average Daily
+Palo Verde Gas Spark - SJuan (tied to closest gas price discovery point--looks to be SJuan)
+Palo Verde Electricity Spark Spread - 8000 Kwh Turbine
+Palo Verde Electricity Spark Spread - 10000 Kwh Turbine
+
+The data starts in 1996 when prices started to be posted.
+
+ 
+Lorna

@@ -1,0 +1,84 @@
+The messages below can better explain what's going on IT wise... O 
+
+ -----Original Message-----
+From: 	Qavi, Faheem  
+Sent:	Monday, February  4, 2002 8:43 AM
+To:	Winfree, O'Neal D.
+Subject:	FW: UPDATE: FW: 02-01-2002 Key Points
+Importance:	High
+
+Oneal,
+
+	Looks like they did not migrate the accounts over the weekend.  We can try again tomorrow to migrate the Netco directory over to the Netco environment.  Thanks.
+
+Faheem A. Qavi
+Enron Net Works
+IT Security & Controls
+* Faheem.Qavi@Enron.Com  
+(  (713) 345-8338
+
+
+ -----Original Message-----
+From: 	Martinez, Bob  
+Sent:	Saturday, February 02, 2002 3:57 PM
+To:	Adamik, Darren; Andrews, Stephen; Ballmer, Charles; Barber, Michael; Behney, Chris; Beyer, Troy; Bode, Gary; Brennan, Ryan; Burgess, Simon; Castrejana, Pete; Cheng, John; Coles, Frank; Cox, Paige; Croucher Jr., Mike; Deleon, Roberto; Dietrich, Dan; Harrelson, Mike; James, Matthew; Jameson, Lance; Kachinski, Joe; Larkin, Brian; Le, Rick; Link, Kathy; Marcinkowski, Danielle; Matson, Randy; McNair, Darren; Qavi, Faheem; Ray, Edward; Setliff, John; Shishido, Scott; Smith, Bruce; Staggs, Micah; Stevens, Wilford; Thelen, Todd; Van Arsdall, Leah
+Cc:	Cochinwala, Mustafa; Bucknell, Martin; Dopson, LaMetrice; Dziadek, Keith; Gubser, Marlin; McAuliffe, Bob
+Subject:	FW: UPDATE: FW: 02-01-2002 Key Points
+Importance:	High
+
+f.y.i.
+
+Just in case you are not on the distribution list.
+
+Bob
+
+
+
+ -----Original Message-----
+From: 	Henry, Jane Hilburn  
+Sent:	Friday, February 01, 2002 2:27 PM
+To:	Stock, Steve; Johnson, Jeff; Schomer, Chris; Smith, Regan M.; Ballmer, Charles; Larkin, Brian; Newland, William; Patel, Piyush; Ward, Bob; Brewer, Charles; Tang, Mable; Charbonnet, Clement; Matson, Randy; Nat, Steve; Nommensen, Dave; Merrell, Brad; Ogden, Arlene; Chitradurga, Sundar; Jia, Winston; Luu, Duong; Poston, David; Powell, John D.; Ramesh, Ganapathy; Rao, Ramesh; Warner, John; Wei, Zhiyong; Dolan, Michael; Barber, Michael; Gubser, Marlin; Dziadek, Keith; Sanborn, Brandee; Sanvido, Terry; Constantine, Chris; Pua, Cornelio; Wang, N. Jessie; Simpson, Stephen; Hall, Rich; Cheng, John; Shishido, Scott; Saleem, Aftab; Krishnaswamy, Jayant; Brennan, Ryan; Pullicino, Marcus; Schmidt, Mark; Renaud, Todd; McNair, Darren; Qavi, Faheem; Deleon, Roberto; Beyer, Troy; James, Matthew; Martinez, Bob; Yanowski, Tommy J.; Conley, Tom; Cinelli, Steve; McKeel, Richard; Harmon, Kenneth M.; Stevens, Wilford; Smith, Bruce; Fortney, Bill; Wong, Jeremy; Lim, Francis S.; Yang, Sean; Dronet, David; Bharathi, Jaikishore; Sugrue, Jim; Setliff, John; Pena, Matt; Clark, Cynthia; D'Souza, Romeo; Ray, Edward; Burchfield, Richard; McAuliffe, Bob; Forster, David; Webb, Jay; Rub, Jenny
+Cc:	'steve.benton@ubsw.com'; 'bryan.thal@ubsw.com'; Meinel - UBS, Matt; 'matt.meinel@ubsw.com'
+Subject:	UPDATE: FW: 02-01-2002 Key Points
+Importance:	High
+
+Legal was unable to produce the document needed for the data moves today.  Looks like they are pushing for Monday; therefore, IT Infrastructure will not be converting the NetCo accounts over the weekend.  
+
+The new estimated delivery for logins will be Monday night sometime.  We can discuss this issue in further detail at Monday's 9:00.
+
+-Jane
+
+ -----Original Message-----
+From: 	Henry, Jane Hilburn  
+Sent:	Friday, February 01, 2002 12:13 PM
+To:	Stock, Steve; Johnson, Jeff; Schomer, Chris; Smith, Regan M.; Ballmer, Charles; Larkin, Brian; Newland, William; Patel, Piyush; Ward, Bob; Brewer, Charles; Tang, Mable; Charbonnet, Clement; Matson, Randy; Nat, Steve; Nommensen, Dave; Merrell, Brad; Ogden, Arlene; Chitradurga, Sundar; Jia, Winston; Luu, Duong; Poston, David; Powell, John D.; Ramesh, Ganapathy; Rao, Ramesh; Warner, John; Wei, Zhiyong; Dolan, Michael; Barber, Michael; Gubser, Marlin; Dziadek, Keith; Sanborn, Brandee; Sanvido, Terry; Constantine, Chris; Pua, Cornelio; Wang, N. Jessie; Simpson, Stephen; Hall, Rich; Cheng, John; Shishido, Scott; Saleem, Aftab; Krishnaswamy, Jayant; Brennan, Ryan; Pullicino, Marcus; Schmidt, Mark; Renaud, Todd; McNair, Darren; Qavi, Faheem; Deleon, Roberto; Beyer, Troy; James, Matthew; Martinez, Bob; Yanowski, Tommy J.; Conley, Tom; Cinelli, Steve; McKeel, Richard; Harmon, Kenneth M.; Stevens, Wilford; Smith, Bruce; Fortney, Bill; Wong, Jeremy; Lim, Francis S.; Yang, Sean; Dronet, David; Bharathi, Jaikishore; Sugrue, Jim; Setliff, John; Pena, Matt; Clark, Cynthia; D'Souza, Romeo; Ray, Edward; Burchfield, Richard; McAuliffe, Bob; Forster, David; Webb, Jay; Rub, Jenny
+Cc:	'steve.benton@ubsw.com'; 'bryan.thal@ubsw.com'; Meinel - UBS, Matt; 'matt.meinel@ubsw.com'
+Subject:	02-01-2002 Key Points
+
+
+Reminders:
+1)  Status are due at 3:00 under:  
+	O:\InfoTech\Development Support\UBS Integration Team\<YOUR TEAMS WORKING FOLDER>\Status Reports\
+2)  Review open issues under:
+	O:\InfoTech\Development Support\UBS Integration Team\_IT Integration Management\UBS_Integration_PM_Working_Doc-V2.01.xls
+
+Announcements:
+1)  EOL identifier will be changed to ETX
+2)  HR and Security working on Dual Access issue with Legal
+3)  A posting to how you will be handling your mail, common drives, etc....to be posted today.
+4)  NetCo employees to be churning to ECS today and through next week.  Their phones will be inactive in ECN this coming Monday.
+  
+New Issues:
+1)  Database refreshes for Curves - Meeting to be handled by Mable Tang 
+
+
+
+ 
+
+
+
+
+
+
+
+

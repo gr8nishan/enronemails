@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Lynn/Vacation Donna Scott/Vacation
+
+Date:		11/17/2000
+Time:		7:00 AM - 6:00 PM (Central Standard Time)
+
+Detailed Description:

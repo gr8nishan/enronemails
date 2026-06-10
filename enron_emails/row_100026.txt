@@ -1,0 +1,45 @@
+Yes, in my new role I am performing settlement duties that require my access to Global Facilities.
+
+Should you have any more concerns, please contact my manager Chris Stokley.
+Jim
+
+
+
+
+Rhonda L Denton
+04/17/2001 08:06 AM
+To:	Jim Reyes/PDX/ECT@ECT
+cc:	 
+
+Subject:	Approval is Overdue: Access Request for jim.reyes@enron.com
+
+Is there a purpose for your use of Global Facilities?  These facilities are for wholesale power delivery.
+---------------------- Forwarded by Rhonda L Denton/HOU/ECT on 04/17/2001 10:04 AM ---------------------------
+
+
+ARSystem <ARSystem@mailman.enron.com> on 04/16/2001 07:23:09 PM
+To:	"rhonda.l.denton@enron.com" <rhonda.l.denton@enron.com>
+cc:	 
+Subject:	Approval is Overdue: Access Request for jim.reyes@enron.com
+
+
+This request has been pending approval for  2 days and you are the alternate.  Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000029219&Page=Approval to review and act upon this request.
+
+
+
+
+
+Request ID          : 000000000029219
+Approver            : kim.s.theriot@enron.com
+Request Create Date : 4/13/01 12:07:11 PM
+Requested For       : jim.reyes@enron.com
+Resource Name       : Global Facility North America Power
+Resource Type       : Applications
+
+
+
+
+
+
+
+

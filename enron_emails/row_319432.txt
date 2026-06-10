@@ -1,0 +1,20 @@
+ 
+
+--------- Inline attachment follows ---------
+
+From:  <MAILER-DAEMON@aol.com>
+To: Joehillings@aol.com
+Date: Tuesday, December 11, 2001 2:34:27 GMT
+Subject: 
+
+The original message was received at Mon, 10 Dec 2001 21:34:23 -0500 (EST)
+from root@localhost
+
+   ----- The following addresses had permanent fatal errors -----
+<steven.kean@enron.com>
+
+   ----- Transcript of session follows -----
+... while talking to mailman.enron.com.:
+>>> RCPT To:<steven.kean@enron.com>
+<<< 550 5.1.1 <steven.kean@enron.com>... User unknown
+550 <steven.kean@enron.com>... User unknown

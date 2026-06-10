@@ -1,0 +1,43 @@
+
+
+EnronOnline
+Trade Counts and Volume for May 25, 2001 
+
+			EXTERNAL		INTERNAL		TOTAL			
+COUNTRY	COMMODITY	CATEGORY	COUNT	QTY	COUNT	QTY	COUNT	QTY	UNIT OF MEASURE	
+Austria	Power	Physical	        13 	           21,183 	        -   	                   -   	        13 	           21,183 	MWh	
+Belgium	Natural Gas	Physical	          6 	         275,000 	        -   	                   -   	          6 	         275,000 	MMBtu	
+Canada	Natural Gas	Financial	        10 	      5,185,000 	          1 	         460,000 	        11 	      5,645,000 	MMBtu	
+Canada	Natural Gas	Financial Option	          1 	         441,750 	        -   	                   -   	          1 	         441,750 	MMBtu	
+Canada	Natural Gas	Physical	      228 	    12,921,411 	        -   	                   -   	      228 	    12,921,411 	MMBtu	
+Canada	Power	Financial	          6 	           11,220 	          3 	                144 	          9 	           11,364 	MWh (Canada)	
+Denmark	Power	Financial	        -   	                   -   	          2 	           25,680 	          2 	           25,680 	MWh	
+France	Power	Physical	          2 	                686 	        -   	                   -   	          2 	                686 	MWh	
+Germany	Coal	Physical	          1 	                    9 	        -   	                   -   	          1 	                    9 	SECA Contract - Metric Tonnes	
+Germany	Power	Physical	        44 	         107,720 	        -   	                   -   	        44 	         107,720 	MWh	
+Norway	Power	Financial	          9 	         128,400 	        -   	                   -   	          9 	         128,400 	MWh	
+Singapore	Crude	Financial	          1 	           50,000 	        -   	                   -   	          1 	           50,000 	Barrel	
+Switzerland	Power	Physical	        20 	             4,956 	        -   	                   -   	        20 	             4,956 	MWh	
+United Kingdom	Crude	Financial	          8 	         295,000 	          1 	           25,000 	          9 	         320,000 	Barrel	
+United Kingdom	Metals	Financial	      389 	             3,475 	        64 	                   -   	      453 	             3,475 	LME Registered mt Lot	
+United Kingdom	Natural Gas	Physical NBP	        53 	      6,874,280 	        -   	                   -   	        53 	      6,874,280 	MMBtu	
+United Kingdom	Natural Gas	Physical NBP Option	          1 	         920,000 	        -   	                   -   	          1 	         920,000 	MMBtu	
+United Kingdom	Oil Products	Financial	          2 	           15,000 	        -   	                   -   	          2 	           15,000 	Crack bl/m	
+United Kingdom	Oil Products	Financial	          9 	           43,611 	        -   	                   -   	          9 	           43,611 	mt 	
+United Kingdom	Power	Physical	          3 	         262,080 	        -   	                   -   	          3 	         262,080 	MWh	
+USA	Crude	Financial	      214 	    10,245,000 	        48 	      2,255,000 	      262 	    12,500,000 	Barrel per month	
+USA	Emissions	Physical	          1 		        -   		          1 	                   -   	Emission allowance	
+USA	Gas Pipeline Capacity	Physical	          2 	         312,800 	        -   	                   -   	          2 	         312,800 	MMBtu	
+USA	LPG	Financial	          3 	           60,000 	        -   	                   -   	          3 	           60,000 	Gallon	
+USA	Natural Gas	Financial	      776 	  362,343,595 	      340 	  134,544,118 	   1,116 	  496,887,713 	MMBtu	
+USA	Natural Gas	Financial Option	        24 	    22,900,000 	        11 	    10,280,000 	        35 	    33,180,000 	MMBTU	
+USA	Natural Gas	Physical	   1,925 	    72,573,246 	        44 	         892,172 	   1,969 	    73,465,418 	MMBtu	
+USA	Oil Products	Financial	        18 	         455,000 	          3 	           30,000 	        21 	         485,000 	Barrel	
+USA	Power	Financial	        35 	         216,620 	          6 	           40,164 	        41 	         256,784 	MWh	
+USA	Power	Physical	      583 	      7,799,151 	        94 	      2,704,082 	      677 	    10,503,233 	MWh	
+USA	Rate and Currency	Financial	        -   	                   -   	          2 	      2,750,000 	          2 	      2,750,000 	EUR/1	
+USA	Rate and Currency	Financial	        -   	                   -   	          1 	      5,000,000 	          1 	      5,000,000 	FX USD	
+USA	Rate and Currency	Financial	        -   	                   -   	          1 	         300,000 	          1 	         300,000 	GBP/1	
+USA	Rate and Currency	Financial	        -   	                   -   	          1 	      1,000,000 	          1 	      1,000,000 	USD/1	
+USA	Weather	Financial	          4 	                  11 	        -   	                   -   	          4 	                  11 	Cooling Degree Day	
+ Total 			   4,391 		      622 		   5,013 			

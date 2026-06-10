@@ -1,0 +1,6 @@
+
+
+Buyer	PO#	POI		 Dekatherm 	 Rate/Dth 	 Rate_Type 	 Invoice Amount 
+USGT	27268	500622	 	10,800 	 	$0.0800 	 Total	 	    $864.00 
+USGT	27268	500622	 	38,531 	 	$0.0900 	 Total		 $3,467.79 
+	TOTALS		49,331		 				 $4,331.79 

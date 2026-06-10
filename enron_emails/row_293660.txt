@@ -1,0 +1,35 @@
+Dear john,
+
+Good news !
+
+Your order # WB-000325484 has been shipped.
+
+SKU#       Quantity     Item Description               Total
+T009201      1          Color Ink Cartridge          $29.95
+
+          Subtotal:       $29.95
+          Sales Tax:      $0.00
+          Shipping:       $0.00
+
+          Total:          $29.95
+
+$29.95 will be charged to your credit card for these items.
+
+If your order was shipped via UPS or Federal Express,
+you can track the progress of your shipment by
+clicking on the following link:
+
+http://wwwapps.ups.com/tracking/tracking.cgi?tracknum=1Z9100X40309422575
+
+If you have any questions, please reply to epsonstoreorders@ea.epson.com.
+If you prefer, you can call us at 1-800-873-7766
+between 6:00 a.m. and 6:00 p.m. Pacific Time, Monday through Friday.
+Please be sure to reference your order number with any inquiries.
+
+Thank you for choosing Epson products. We look forward to serving
+you again in the near future.
+
+Sincerely,
+
+Customer Service
+epsonstoreorders@ea.epson.com

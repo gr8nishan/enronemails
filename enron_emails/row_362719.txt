@@ -1,0 +1,12 @@
+CALENDAR ENTRY:	EVENT
+
+Description:
+	My Anniversary
+
+Date:		6/24/2001
+Duration (days):	1
+Not for public viewing
+
+Chairperson:	Stacey W White
+
+Detailed Description:

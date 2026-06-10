@@ -1,0 +1,49 @@
+
+Thank you for your order with Kingshill. Your details have been recorded as follows: 
+Date: Thursday, February 07, 2002 
+Name: Mrs Louise Nettelton 
+Telephone: 07778757656 
+Email: louise@enron.com 
+Order No: 3507 
+********************* 
+Code: Y04537P 
+Item: SLIM SKIRT    
+* Pale Pink 
+* 18 
+Quantity: 1 
+Price: 255.00 
+Code: Y40354T 
+Item: SAND SWEATER    
+* Sand 
+* L 
+Quantity: 1 
+Price: 95.00 
+Code: Y99930T 
+Item: DRIVING SHOE 
+* Sand 
+*  8 (41) 
+Quantity: 1 
+Price: 69.00 
+Code: Y04536P 
+Item: STAND COLLAR JACKET    
+* Pale Pink 
+* 18 
+Quantity: 1 
+Price: 519.00 
+Code: Y40356D 
+Item: SCOOP NECK TUNIC    
+* Beige 
+* L 
+Quantity: 1 
+Price: 109.00 
+Code: Y40350B 
+Item: GARTER STRETCH TUNIC    
+* Navy 
+* L 
+Quantity: 1 
+Price: 155.00 
+********************* 
+Tax: 0.00 
+Shipping: 0.00 
+Total: 1,202.00 
+If you have any questions, please contact us. 

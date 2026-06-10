@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	GPG United Way Rally - Energizer
+
+Date:		8/21/2000
+Time:		3:00 PM - 4:00 PM (Central Standard Time)
+
+Detailed Description:

@@ -1,0 +1,48 @@
+It has been pointed out to us that saving your e-mail messages to the network 
+as described in our earlier instructions does not save the &From:8 and &To:8 
+addresses, the day and time sent or the subject line. We need this 
+information. The simplest way to ensure this information is captured is to 
+&Forward8 a copy of each message to yourself first, then save the forwarded 
+copy to the network. Detailed instructions follow for Lotus Notes and 
+Microsoft Exchange:
+
+Lotus Notes:
+Open the message.
+Click on the &Forward8 button at the top of the message, or from the 
+&Actions8 menu choose &Forward8.
+Put your own name in the &To:8 address field at the top of the screen. You do 
+need to change anything else in the message.
+Click on the &Send8 button at the top of the message, or from the &Actions8 
+menu choose &Send8.
+Open the forwarded message.
+From the &File8 menu choose &Export(8.
+Make sure you have changed the &Save in8 directory to &O:\Corporate\HPL 
+Sale\<your user name>8, substituting your actual network user name for &<your 
+user name>8.
+Choose a name for the mail message.
+Click Save.
+
+Microsoft Exchange:
+Select or open the message.
+Click on the &Forward8 button at the top of the screen, or from the &Actions8 
+menu choose &Forward8.
+Put your own name in the &To:8 address field at the top of the screen. You do 
+need to change anything else in the message.
+Click on the &Send8 button at the top of the message, or from the &File8 menu 
+choose &Send8.
+Select or open the forwarded message.
+From the &File8 menu choose &Save As(8.
+Make sure you have changed the &Save in8 directory to &O:\Corporate\HPL 
+Sale\<your user name>8, substituting your actual network user name for &<your 
+user name>8.
+Choose a name for the mail message.
+Click Save.
+
+We,re sorry for the confusion. If there are any questions please call Mark 
+Thibodeaux (x39373) or Russell Long (x53754).
+
+Thank you,
+
+Mark Thibodeaux
+Enron Corp.
+IT Compliance

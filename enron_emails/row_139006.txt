@@ -1,0 +1,16 @@
+The migration of the applications to Model Office will begin tonight and complete tomorrow by lunch.  The migration will be as follows:
+
+1.  Tuesday Evening - PLE/TMS Migration
+2.  Wednesday Morning - CMS/CRS/CAS Migration
+3.  Wednesday Morning - Database Migrations
+
+If you have any questions regarding these moves, then please let me know.
+
+Thanks!
+
+ab.
+
+Andy Brady
+Enron Transportation Service, IT
+Work Phone - 713-853-7110
+Work Fax - 713-853-6756

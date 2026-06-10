@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Lunch w/ Shanna Funkhouser, CANNOT CANCEL
+
+Date:		11/1/2000
+Time:		11:30 AM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

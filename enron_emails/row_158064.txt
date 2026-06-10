@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Knowledge Center Mtg - Lynn's office for Sheila Nacey
+
+Date:		8/31/2000
+Time:		10:00 AM - 12:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

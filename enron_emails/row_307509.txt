@@ -1,0 +1,9 @@
+As of 4:00 pm today, the EnronOnline stats are as follows:
+
+	Total External Transactions = 5,768
+	Number of Counterparties = 312
+	Number of Users Transacting = 1,175
+
+This drop off is comparable to normal post bid-week drop off of 15-20%.
+
+Eric

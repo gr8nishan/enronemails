@@ -1,0 +1,14 @@
+There will be a delay in the data for the following series due to a technical
+problem at the source.
+
+FCN01Y
+FCN03Y
+FCN06Y
+FCN1YY
+FCN2YY
+FCN3YY
+FCN5YY
+FCN7YY
+FCN10YY
+FCN20YY
+FCN30YY

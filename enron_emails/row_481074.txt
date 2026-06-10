@@ -1,0 +1,18 @@
+The following two new PNR points have been established for Transwestern per marketing's request.
+
+DRN numbers have been requested.
+
+Dennis, please add these to the PNR templates.
+
+POI		78293
+POI Name	PNR NNG/TW Gray
+Loc		I&GN Survey, Blk 33, sec 148, Gray Co, TX
+
+
+POI		78294
+POI Name	PNR NNG/TW Halley
+Loc		G&MMB&A Survey, Blk F, RR SEc 31, Winkler Co, TX
+
+
+Karen
+

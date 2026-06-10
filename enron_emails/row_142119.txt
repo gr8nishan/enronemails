@@ -1,0 +1,17 @@
+This is an automatically generated Delivery Status Notification.
+
+Delivery to the following recipients failed.
+
+       ,jparks1@houston.rr.com
+
+
+
+
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=JPARKS>
+To: Curry, Randall </O=ENRON/OU=NA/CN=RECIPIENTS/CN=Rcurry>, ',jparks1@houston.rr.com'
+Date: Friday, May 31, 2002 7:01:11 GMT
+Subject: 
+
+ 

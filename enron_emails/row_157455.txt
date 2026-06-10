@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	ESA Presentation (HAVE TO ATTEND) 4102
+
+Date:		7/21/2000
+Time:		9:30 AM - 12:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

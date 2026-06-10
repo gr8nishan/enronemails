@@ -1,0 +1,9 @@
+The FERC interest rate is 9.02%.  I updated the NPV's based on that rate.  I added  a comparison between the 15% discount rate per term for the rates as bid.
+
+Thanks,
+James
+
+
+
+
+ 

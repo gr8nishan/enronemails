@@ -1,0 +1,6 @@
+Your SportsLine password has been reset to:
+     sport12596
+Return to SportsLine:
+     http://football209.fantasy.sportsline.com/mp/splash/protect?league=&owner=&xurl=%2Fmp%2Fj%3Fleague%3Dgetbad%26o%3D01fd2211a110976a&product=mgmt&spln_id=teamchick&password=teamchick
+You can reset your password to something of your choice by going to:
+     http://cbs.sportsline.com/u/contests/register/update.htm

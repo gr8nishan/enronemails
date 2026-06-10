@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Interview Z
+
+Date:		12/14/2000
+Time:		9:00 AM - 9:30 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,15 @@
+Alstom ESCA and PJM representatives will give a presentation for providing solutions for PJM.
+
+Morning presentation will include following topics:
+
+1. Relationship between Alstom ESCA, PJM and Loadstar.
+2. Market Interface
+3. Scheduling
+4. VMS, Settlements
+
+Afternoon will have demonstration of LMP Training Simulator.
+
+I'll send a detail agenda after confirming with Alstom ESCA. 
+
+Thanks.
+Madhup

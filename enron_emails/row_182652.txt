@@ -1,0 +1,17 @@
+
+"market_relations@nyiso.com" <market_relations@nyiso.com> writes to the NYISO_TECH_EXCHANGE Discussion List:
+
+Dear Market Participants,
+
+The NYISO web servers are down and the nyiso.com site is not available.  We
+are working on the problem and anticipate having the servers available
+soon.  In the meantime, you can submit bids directly to one of the
+following addresses:
+
+https://mtdev2.nyiso.com
+https://mt2.nysio.com
+
+Regards,
+
+Customer Relations
+518-356-6060

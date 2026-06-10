@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	EB47C2 - Contract/Pt Legal Entity Training
+
+Date:		4/18/2001
+Time:		12:00 PM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

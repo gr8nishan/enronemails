@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Sylvia Pollan
+Status last changed by:  Automated Administrator
+Expense Report Name: Dinner w/Traders
+Report Total: $289.38
+Amount Due Employee: $289.38
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

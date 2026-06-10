@@ -1,0 +1,13 @@
+Credit Approval Requested
+
+Capacity approval is not required to add interruptible points
+
+Shipper :		Richardson Products Company	
+Contract # :		24198	
+Service Type :	Amended FT - To add 1 new interruptible receipt and delivery point
+MDQ:			Unchanged at 35,714 Dth/d
+Rate:			Unchanged
+Term:			January 23, 2002 thru November 30, 2002
+
+
+Mike Bodnar

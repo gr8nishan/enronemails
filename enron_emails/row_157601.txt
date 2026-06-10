@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Phil Lowry/Britt Davis - Three Allen Center
+
+Date:		4/17/2001
+Time:		3:00 PM - 4:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

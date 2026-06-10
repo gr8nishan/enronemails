@@ -1,0 +1,2 @@
+rlogin chewbacca
+if it asks for a password, then enter your UNIX password

@@ -1,0 +1,110 @@
+According to our records, there is an invoice in your iBuyit Payables in-box 
+that requires your action.
+
+To launch iBuyit Payables, click on the link below:
+http://iBuyitPayables.enron.com
+Note:  Your iBuyit Payables User ID and Password are your PID and Password 
+(eHRonline/SAP ID and Password).  
+
+If you have already logged into iBuyit Payables and resolved the invoice, 
+then no action is required.  
+
+Following is important information that will help you resolve this invoice:
+*  Who To Call For Help
+*  iBuyit Payables Overview
+*  iBuyit Payables Training Materials
+*  iBuyit Payables Check List
+*  iBuyit Payables Frequently Asked Questions
+
+Who To Call For Help
+*  For help using the iBuyit Payables system, contact the Integrated 
+Solutions Center (ISC) at (713) 345-4727.
+*  For invoice payment status, contact the Accounts Payable Call Center at 
+(713) 853-7127 or toll free  (866) AP ENRON, or send an e-mail to 
+iBuyit.payables@enron.com <mailto:iBuyit.payables@enron.com>. 
+
+iBuyit Payables Overview
+When?  iBuyit Payables, a web-based system that will enable you to code and 
+approve invoices on-line, was activated on May 1st.
+
+Who?  Invoices that were previously submitted to Houston Accounts Payable for 
+processing and payment, will now be processed through iBuyit Payables 
+beginning May 1st.  Invoices that are entered into SAP locally (for example, 
+at a field location), will not be impacted by iBuyit Payables on May 1st.
+
+How?  This is how iBuyit Payables works (for non-purchase order related 
+invoices):
+1)  An order is placed with a vendor.  The vendor is provided with the 
+company name and number, the contact name, and coder's EID number.
+2)  The goods and services are received and the vendor sends the invoice 
+(with the company name and number, the contact name, and coder's EID number ) 
+to the new PO box.
+3)  Accounts Payable scans the invoice, enters invoice header information 
+into SAP, and electronically routes the invoice through iBuyit Payables for 
+coding.
+4)  The coder receives an e-mail with a link to iBuyit Payables, logs into 
+the system with their PID and password (SAP/eHRonline password), and codes 
+the invoice.
+5)  The coder should either forward the invoice for approval or approve the 
+invoice, according to the invoice review and approval guidelines of their 
+business unit.
+6)  Upon approval, the invoice is finalized, posted in SAP, and paid. 
+
+iBuyit Payables Training Materials
+Online training materials are available for Coders, Approvers, and Buyers.  
+To access system presentations and quick reference cards, visit the 
+Integrated Solutions Center Document Library:
+<http://sap.enron.com/sap_doclib/user/file_list.asp?cabinet_id=265>. 
+Note:  You must use the Enron standard Microsoft Internet Explorer to view 
+these materials.
+
+iBuyit Payables Check List
+Following Are the Steps that You Should Take to Prepare for iBuyit Payables:
+1)  Code and Approve Invoices in iBuyit Payables
+*  Effective immediately, no longer manually code invoices with coding 
+sheets.  
+*  Effective immediately, remind vendors to submit invoices directly to the 
+new PO Box.  If you receive an invoice, forward it to Accounts Payable via an 
+AP drop box or mail to the new PO Box:  PO Box 4734, Houston, TX 77210-4734, 
+ATTN:  Enron Accounts Payable.  Be sure to include the company name and 
+number, contact name, and the coder,s EID on the invoice, but do not include 
+a coding sheet.
+*  Beginning May 1st, when you receive an e-mail from 
+iBuyit.Payables@enron.com, click on the link provided, login to the system, 
+and code and approve invoices online in iBuyit Payables.
+*  Beginning May 8th, any invoices with coding sheets received by Accounts 
+Payable will be entered into iBuyit Payables and electronically routed back 
+to the coder. The invoice will then need to be coded and approved (again) in 
+iBuyit Payables to generate a payment. 
+*  Continue to follow the invoice review and approval guidelines of your 
+business unit.  Use iBuyit Payables as a tool to electronically facilitate 
+the current manual process. 
+2)  Confirm Your PID 
+You will use your PID and password (eHRonline and/or SAP ID and password) to 
+login to iBuyit Payables.  To access your PID and/or reset your password call 
+the ISC Call Center at (713) 345-4727 or click on the link to the ISC web 
+site below:
+<http://spr2ess1.enron.com/scripts/wgate.dll?~service=XGWFC2&_FUNCTION=Z_WWW_R
+ESET_PASSWORD> 
+3)  Confirm Your EID
+EID (External Identification Number) allows Enron employees to share unique 
+identification numbers externally without creating a security risk.  Accounts 
+Payable will use EIDs to electronically route invoices through iBuyit 
+Payables for coding.  Your EID can be accessed via eHRonline:  log on to 
+eHRonline, choose &Personal Information,8 and select &Other.8  Your EID will 
+be listed.
+4)  Remind Others Who Purchase of Important Vendor Information
+If you code invoices, let others know what they need to communicate to 
+vendors to expedite invoice processing.  Instruct them to provide the vendor 
+with the company name and number, invoice contact name, coder EID, and the 
+new PO Box.  (Placing the coder,s EID on the invoice will enable Accounts 
+Payable to properly route the invoice for coding in the system.)
+
+iBuyit Payables Frequently Asked Questions
+To review frequently asked iBuyit questions and answers, visit the iBuyit 
+Portal:
+<http://ibuyit.enron.com/gss/ibuyit/ibuyitfaqs.doc>
+
+Questions?
+For general information about iBuyit, send an e-mail to 
+<mailto:ibuyit@enron.com>.

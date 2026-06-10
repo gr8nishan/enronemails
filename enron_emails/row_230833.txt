@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: W L. Schuler
+Status last changed by:  Automated Administrator
+Expense Report Name: W. Lance Schuler
+Report Total: $33.92
+Amount Due Employee: $33.92
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,5 @@
+
+
+Error in response file Response_20010713_1046.csv
+Declined by ISO...
+Details: 7/13/2001,"10:40 - 10:50","CARBGN_6_UNIT 1",,SUPP,SEQ,0,0,24.94,0,9,64.04,0.06,0,16,DECLINE,10,49,EPMI_SteveMerriss,N

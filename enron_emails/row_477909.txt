@@ -1,0 +1,38 @@
+	Announcing the GPG Intranet
+	 Consolidation Project
+	 (home.GPG.enron.com)
+	
+	
+	
+Why are we doing this?
+In the spirit of the One GPG campaign, we are consolidating all of the GPG 
+Intranet sites to present a common look and feel by leveraging the latest web 
+technology.  This effort will reduce the cost to maintain these sites and 
+servers.
+
+How will it affect me as a user? As a user you will be able to search the GPG 
+Intranet, create your own myGPG.com page and update content you are 
+responsible for whenever you need.
+
+(.as a Webmaster?
+By utilizing Content Management tools, Webmasters will be able to focus on 
+development efforts.  Standards will be put in place regarding navigation, 
+graphics, content and performance.  Tools will be available to check the 
+performance and usage of your site.
+
+What are the next steps?
+The Intranet team will be contacting Webmasters with content on the current 
+GPG website (www.ots.enron.com) to discuss the migration.  All content on the 
+existing web server will be moved to the new GPG Intranet.
+
+What is the future direction?
+The initial rollout will include the migration of the existing GPG site 
+(www.ots.enron.com), content management of that information and the 
+myGPG.com.  
+
+Meetings will be setup with each operating company's Webmaster to discuss 
+timelines for integrating the remaining web servers into the new environment.
+
+Questions
+LaDonna Dervin is the project manager for the project and can be reached at 
+713.853.7103 if you have any questions regarding the project.

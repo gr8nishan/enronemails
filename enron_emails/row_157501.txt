@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	8:00 Morning mtg. changes.  Conf:  EB4194 Attendees: S. Corman, J. Buchanan, T. Kowalke, S. January, L. Blair, G. Spraggins, D. Schoolcraft.
+
+Date:		5/1/2001
+Time:		4:00 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

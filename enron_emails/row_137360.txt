@@ -1,0 +1,18 @@
+The previous information that was sent out included internal transactions. As of today the list would display external transactions only. Call me if you have any questions.
+Regards
+jr
+3-6460
+
+
+
+Note: Transactions are in pairs, therefore the number of gas transactions for Mar 15 is 18 etc. 
+
+
+
+
+
+
+
+
+
+

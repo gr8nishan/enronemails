@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Janel R. Guerrero
+Status last changed by:  Automated Administrator
+Expense Report Name: JGuerrero 10/24/01
+Report Total: $835.67
+Amount Due Employee: $835.67
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

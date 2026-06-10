@@ -1,0 +1,14 @@
+Your message
+
+  To:      whitfield@blackstone.com
+  Cc:      Koehler, Anne C.
+  Subject: Due Diligence Documents
+  Sent:    Mon, 10 Dec 2001 15:02:57 -0500
+
+was delivered to the following recipient(s):
+
+Whitfield, Benjamin on Mon, 10 Dec 2001 15:00:27 -0500
+    MSEXCH:MSExchangeMTA:TBG_DOMAIN:TBG-NYMSX2
+
+
+ - C.DTF 

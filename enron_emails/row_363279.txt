@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	AA mtg w/Patsy Anna 3127
+
+Date:		7/17/2000
+Time:		3:30 PM - 4:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

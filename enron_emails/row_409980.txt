@@ -1,0 +1,27 @@
+Jean, can you help me?  My cell phone was stolen from my briefcase sometime this afternoon.  I also received this message that the recipient below in not known....I do not know who this person is or what/why is was returned to me, so now I am worried that someone was at my computer doing something before the screensaver came on.  Can you help me do some detective work here?
+
+Thanks, Kim. 
+
+-----Original Message-----
+From:
+postmaster/internet////////RFC-822/postmaster#a#l2000-c#f#papl#f#com@ppl
+web.com
+[mailto:postmaster/internet////////RFC-822/postmaster#a#l2000-c#f#papl#f
+#com@pplweb.com]
+Sent: Monday, September 10, 2001 1:48 PM
+To: undisclosed-recipients
+Subject: Returned Mail: Message Could Not Be Delivered
+
+
+To:Mathews_Mark_G/SERVERA@l2000-c
+550 Mathews_Mark_G/SERVERA@l2000-c .... OM.UX 1014 Recipient not known at destination.
+
+
+--------- Inline attachment follows ---------
+
+From:  <Unix-User/internet////////RFC-822/postmaster#o#internet#o##o##o##o##o##o##o##o#RFC-822#o#postmaster#h#a#h#pplweb#h#f#h#com#a#l2000-c@l2000-c>
+Date: Monday, September 10, 2001 4:14:02 GMT
+Subject: 
+
+To:Mathews_Mark_G/SERVERA@l2000-c
+550 Mathews_Mark_G/SERVERA@l2000-c .... OM.UX 1014 Recipient not known at destination.

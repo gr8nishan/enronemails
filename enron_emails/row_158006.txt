@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Meeting - PRC - CANNOT CANCEL
+
+Date:		8/21/2000
+Time:		4:30 PM - 5:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

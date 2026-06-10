@@ -1,0 +1,39 @@
+Anne,
+Below please find a list of Portland trading systems.  If anyone has something to add, please e-mail directly to Anne.
+
+
+Portland Systems:
+Trader Position and Pricing Spreadsheets
+Trader historical price spreadsheets
+Fundamental Analysis Group's Source Code, SQL Server, Databases, etc.
+California Scheduling System and Source Code including CAPS and FSP
+Volume Management System and Source Code including Settle15 and VMS
+Scheduling Spreadsheets
+Real Time Lotus Notes Databases
+Microsoft Outlook Contacts, etc.
+Structuring Models
+Services Desks Models and Spreadsheets
+New Generation Database and Spreadsheets
+All Enpower Systems and Tools
+WSCC Customer Lists and Market Assessment Database prepared by Middle Market and Origination Group
+IPC Phones in Portland
+All Portland IT Infrastructure including servers and Local Area Network
+
+ -----Original Message-----
+From: 	Kitchen, Louise  
+Sent:	Thursday, December 13, 2001 9:16 AM
+To:	Allen, Phillip K.; Arnold, John; Arora, Harry; Belden, Tim; Black, Don; Breslau, Craig; Calger, Christopher F.; Davies, Derek; Davis, Mark Dana; Devries, Paul; Duran, W. David; Forster, David; Foster, Chris H.; Grigsby, Mike; Herndon, Rogers; Lagrasta, Fred; Luce, Laura; Thomas, Jake; Milnthorp, Rob; Neal, Scott; Presto, Kevin M.; Shively, Hunter S.; Sturm, Fletcher J.; Swerzbin, Mike; Vickers, Frank; Tycholiz, Barry; Neal, Scott; Presto, Kevin M.; Shively, Hunter S.; Sturm, Fletcher J.; Swerzbin, Mike; Vickers, Frank; Tycholiz, Barry; Haedicke, Mark E.; Bradford, William S.; Colwell, Wes; Beck, Sally; Hall Jr., Robert L.; Hodges, Georgeanne; Patrick, Michael K.; Buy, Rick; Port, David; Oxley, David; Rub, Jenny; Webb, Jay; Forster, David; Zufferli, John; Badeer, Robert; Rosman, Stewart; Motley, Matt; Choi, Paul; Heizenrader, Tim; Will, Lloyd; Arora, Harry; Gilbert-smith, Doug; Curry, Mike; Duran, W. David; Robinson, Mitch; Gaskill, Chris; Le Dain, Eric; Redmond, Brian; Douglas, Steve H.  (Tax)
+Cc:	Koehler, Anne C.; Lavorato, John; Taylor, Mark E (Legal)
+Subject:	NETCO
+
+As we move forward in the planning stages for NETCO we need to identify all systems which need to be moved or copied into the entity.  We have identified the great majority of the systems to be moved but we may not be able to identify particular tools used by your group or you individually.  This would include spreadsheets etc.
+
+Please send lists of systems and software required to Anne Koehler by close of business today.
+
+To be clear we can (subject to the negotiation) move/copy systems and some data however, we CANNOT move either transaction data if counterparty specific or data obtained from a counterparty under a confidentiality agreement.
+
+For Houston traders, Geof Storey is compiling your lists.
+
+Thanks
+
+Louise

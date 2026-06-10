@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Grace L. Blair
+Status last changed by: Ava L. Garcia
+Expense Report Name: Omaha Trip
+Report Total: $819.76
+Amount Due Employee: $819.76
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

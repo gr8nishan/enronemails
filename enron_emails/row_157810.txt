@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	EB3907 Wisconson Gas Meeting with Chris Sebesta
+
+Date:		12/5/2000
+Time:		11:00 AM - 4:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

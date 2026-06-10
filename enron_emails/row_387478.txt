@@ -1,0 +1,10 @@
+Good Afternoon John,
+
+Here is the SQL string you requested.
+
+Thanks,  Poston
+
+ 
+
+Please let me know if you have any questions or when you are ready to redeploy the stored procedure.
+

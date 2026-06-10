@@ -1,0 +1,12 @@
+Clara,
+
+Per our telephone discussion, as of today, please remove the following two Argentina Gas Books from the cash flow calculations.  Due to the economic
+uncertainty and peso devaluation, we will be treating these transactions on an accrual basis.  I will continue to value and officialize the books daily for Credit.
+
+	EI-ARG-GAS-TRSP-PRC
+	EI-ARG-GAS-PRC
+
+Please give me a call if you have questions.
+
+Thanks!
+Martha

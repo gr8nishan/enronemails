@@ -1,0 +1,18 @@
+
+
+Start Date: 1/6/02; HourAhead hour: 13;  No ancillary schedules awarded.  Variances detected.
+Variances detected in Load schedule.
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002010613.txt
+
+---- Load Schedule ----
+$$$ Variance found in table tblLoads.
+     Details: (Hour: 13 / Preferred: 354.08 / Final: 354.05)
+  TRANS_TYPE: FINAL
+  LOAD_ID: PGE3
+  MKT_TYPE: 2
+  TRANS_DATE: 1/6/02
+  SC_ID: ENRJ
+

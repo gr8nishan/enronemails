@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Eric & Lisa's wedding
+
+Date:		9/8/2001
+Time:		9:57 AM - 10:57 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,28 @@
+thank you
+
+
+ -----Original Message-----
+From: 	Bhatia, Randy  
+Sent:	Thursday, January 03, 2002 8:54 AM
+To:	Keiser, Kam
+Subject:	RE: netco files
+
+kam,
+
+i created a folder within Netco / West called "Summary P&L" and put the sum p&l and the phillip/mike email file in there.  fyi, neither report will work at the moment, as the macros are pointed to the old pnl's.  once the new pnl's are created, it won't be tough to get them running, just let me know.
+
+thanks,
+-rb
+
+
+ -----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Thursday, January 03, 2002 8:46 AM
+To:	Worthing, Ashley; Pehlivanova, Biliana; Jones, Monte; Bhatia, Randy; O'Rourke, Ryan
+Subject:	netco files
+
+We are finalizing the list of files to be moved over to Netco today.  Please look in O:\erms\erms_adm\Netco\West and if there is a file you used to run, (price reports, the wood report, broker, desk to desk, consolidated P&L for the website, etc.) that you don't see out there now, please save a copy to this directory this morning.
+
+Thanks
+
+KK

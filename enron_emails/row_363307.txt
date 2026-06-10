@@ -1,0 +1,12 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Academy Awards
+
+Date:		3/25/2001
+Time:		7:00 PM - 10:00 PM (Central Standard Time)
+Not for public viewing
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

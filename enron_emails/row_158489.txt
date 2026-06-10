@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	REMINDER
+
+Description:
+	Lynn needs to leave at 4:30
+
+Date:		12/11/2000
+Time:		4:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

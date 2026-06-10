@@ -1,0 +1,15 @@
+
+FYI - this was done ahead of schedule and we have signed off on the estate app.  If you have questions, let me know.  Thanks.
+ -----Original Message-----
+From: 	Schomer, Chris  
+Sent:	Wednesday, January 09, 2002 5:30 PM
+To:	Murphy, Melissa Ann; Wallumrod, Ellen; Anderson, Diane; Theriot, Kim S.; Reeves, Leslie
+Cc:	Warner, John; Smith, Regan M.; Rao, Ramesh
+Subject:	Estate Deal Clearing Systems now in production
+
+All,
+
+Due to the great work by Ron Nolte and the rest of Deal Clearing team, all deal clearing systems have been tested and will be migrated to production tonight.  The development team felt comfortable enough with the modifications and the testing that was done to migrate all systems to productions tonight.  Please let Ron or myself know if you encounter any problems.
+
+Thanks,
+Chris

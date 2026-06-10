@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Thursday, August 10, 2000 at 5:30 PM at La Griglia, 2002 W. Gray.  RSVP to Carol Gardner ext. 5160
+
+Date:		8/10/2000
+Time:		5:30 PM - 8:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

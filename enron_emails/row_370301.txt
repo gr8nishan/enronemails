@@ -1,0 +1,8 @@
+Please note c/p name change
+
+from:	Societe Des Moteurs Electriques De Normandie
+to:	Tecumseh-Europe S.A.
+CPID:	83433
+
+Joe
+37302

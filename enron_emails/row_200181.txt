@@ -1,0 +1,38 @@
+
+
+ -----Original Message-----
+From: 	Baker, Andrew  
+Sent:	Tuesday, May 01, 2001 8:01 AM
+To:	EEL eBusiness Infrastructure Operations,
+Cc:	Vorster, Darren; Williams, Jason
+Subject:	Feed configuration on eulon-apcom010p
+
+Guys,
+
+How's this on going?
+
+Thanks,
+Andy.
+---------------------- Forwarded by Andrew Baker/LON/ECT on 01/05/2001 14:00 ---------------------------
+
+ 
+Darren Vorster
+30/04/2001 10:45
+To:	EEL eBusiness Infrastructure Operations/LON/ECT@ECT
+cc:	Andrew Baker/LON/ECT@ECT 
+
+Subject:	Feed configuration on eulon-apcom010p
+
+Hi
+
+I would like to ensure that the feed configuration is correct on eulon-apcom010p.
+
+Can you let me know when someone has got 15 mins to check the configuration.
+
+Thanks
+
+Darren Vorster
+
+
+
+<Embedded Picture (Device Independent Bitmap)>

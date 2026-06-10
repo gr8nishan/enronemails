@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	John-Home Pilot, Night Owl Mtg. conference room 4194 attendees: B. Miller, A. Mulligan, L. Cramer, J. McDaniel, M, Locknar, S. Walden.
+
+Date:		10/16/2000
+Time:		1:30 PM - 2:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

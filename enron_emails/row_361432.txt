@@ -1,0 +1,28 @@
+
+     Casey,
+
+     That is done.
+     Sorry about the delay, it was just because of the UBS meeting and our meeting ....
+
+    Thanks,
+    Kroum
+    x39980
+
+
+
+ -----Original Message-----
+From: 	Evans, Casey  
+Sent:	Tuesday, January 22, 2002 2:41 PM
+To:	Crooks, William; Kroumov, Kroum
+Cc:	Albrecht, Kristin; White, Stacey W.; Postlethwaite, John
+Subject:	Script Needed
+
+There are additional counterparties which need to have their primary counterparty changed on all active deals....just as we've done previously...to East Performance or West Performance.  I am attaching a spreadsheet which lists the secondary counterparty codes for all of these entities, separated according to East or West portfolio.
+
+We would like to be able to run the script tomorrow morning, if possible.
+
+Please call if you have any questions. 
+Thanks!
+Casey
+
+ << File: Performance Script Needed.xls >> 

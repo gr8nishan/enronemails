@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Market Affiliate Meeting
+
+Date:		10/17/2000
+Time:		8:30 AM - 9:30 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

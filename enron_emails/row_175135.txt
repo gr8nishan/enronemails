@@ -1,0 +1,53 @@
+Phone number below.
+
+Rich 
+NorthWestern Energy
+406-497-4208
+
+-----Original Message-----
+From:	Paul Baratelli [SMTP:Paul.Baratelli@nerc.net]
+<mailto:[SMTP:Paul.Baratelli@nerc.net]> 
+Sent:	Tuesday, April 09, 2002 12:37 PM
+To:	Interchange Scheduling & Accounting Subcommittee (ISAS)
+Subject:	UPDATE-ETAG 1.7 Active and Pending Production Files-UPDATE
+
+
+ 	ALL,
+ 
+	A new Master E-Tag 1.7 Registry has been re-generated in the Active
+and Pending folder to include corrections to tagging URLs and Source/Sink.
+This is to replace the ETag files generated at 1:45 PM EDT. 
+		Download the new Active and Pending file(s) 
+		to have the lastest version of the E-Tag 
+		1.7 Master Registry from 
+	http://www.nerc.net/tsin/registry/Pending/
+<http://www.nerc.net/tsin/registry/Pending/> 
+	http://www.nerc.net/tsin/registry/Active/
+<http://www.nerc.net/tsin/registry/Active/> 
+	or
+	ftp://www.nerc.net/tsin/registry/Pending/
+<ftp://www.nerc.net/tsin/registry/Pending/> 
+	ftp://www.nerc.net/tsin/registry/Active/
+<ftp://www.nerc.net/tsin/registry/Active/> 
+  
+	Paul Baratelli
+	NERC
+	1(609) 452-8060
+ 
+	To remove yourself from a NERC list, send an email to
+majordomo@nerc.com <mailto:majordomo@nerc.com> .  In the body of the message
+include 'unsubscribe' and the list name. 
+	Format:
+	unsubscribe [list name]
+	Example:
+	unsubscribe tisworld
+	Where 'tisworld' is the name of the list you wish to unsubscribe to.
+This will remove you from the list.
+	The list that I am sending to are 
+	osc
+	tagven
+	tisworld
+ 
+	If you are on the isas@wscc.com <mailto:isas@wscc.com>  list, you
+will have to contact the owner of that list to be removed.
+ 

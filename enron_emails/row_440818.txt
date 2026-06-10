@@ -1,0 +1,22 @@
+
+--------------------------
+Rick S.
+
+
+-----Original Message-----
+From: enron_update@concureworkplace.com <enron_update@concureworkplace.com>
+To: Shapiro, Richard <Richard.Shapiro@ENRON.com>
+Sent: Fri Oct 26 12:31:18 2001
+Subject: <<Concur Expense Document>> - JGuerrero 10/24/01
+
+The following expense report is ready for approval:
+
+Employee Name: Janel R. Guerrero
+Status last changed by:  Automated Administrator
+Expense Report Name: JGuerrero 10/24/01
+Report Total: $835.67
+Amount Due Employee: $835.67
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

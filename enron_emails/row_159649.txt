@@ -1,0 +1,21 @@
+Barry,
+
+Your account for West Gas Mid Market has been set up as a Mid Market Client for trading on behalf of your customers via EnronOnline.
+
+The following User ID and Password will give you access to live prices on the Website at http://www.enrononline.com:
+
+User ID:	ADM87719
+Password:	WELCOME!
+
+Note:  The User ID and Password are case sensitive.  Please keep your User ID and Password secure as this allows you to transact on EnronOnline.
+
+Before transacting can begin, please submit an Excel spreadsheet listing of the counterparties (must be the full legal entity name) you wish to transact with.  Existing EnronOnline customers will be placed in a drop down menu for you to choose from.  Any counterparty name not currently on EnronOnline will be submitted to Credit for their review and approval.  For counterparty questions, please contact me.
+
+For questions regarding the functionality of the Mid Market Client application, please contact Lindsay Renaud at x5-3703.
+
+Regards,
+
+Lisa
+Lisa Lees
+EnronOnline
+713-853-6322

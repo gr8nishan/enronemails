@@ -1,0 +1,16 @@
+The message that you sent was undeliverable to the following:
+	cherri_thomas@pgn.com (user not found)
+
+Possibly truncated original message follows:
+
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=LGANG>
+To: Cherri (E-mail) <cherri_thomas@pgn.com>
+Date: Monday, June 24, 2002 5:55:49 GMT
+Subject: 
+
+
+
+
+**********************************************************************

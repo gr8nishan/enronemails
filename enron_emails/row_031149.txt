@@ -1,0 +1,5 @@
+The PRELIMINARY DPR reflects a Maturity Gap Risk violation for North America Gas Trading in the following amount:
+
+	Limit:			200 Bcf
+	Maturity Gap Risk:	(370) Bcf
+

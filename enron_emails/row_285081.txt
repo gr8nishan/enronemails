@@ -1,0 +1,13 @@
+Charlie,
+
+It's my understanding that the steam turbine outputs are:
+
+No. 6    14 MW
+No. 7	25 MW
+No. 8    57 MW
+
+These are nominal outputs--they may not add up to the gross 105 used in the gas calculation, so just apportion them as necessary.
+
+Thanks!
+
+Mike

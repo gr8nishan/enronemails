@@ -1,0 +1,6 @@
+All:
+
+	The migration freeze has ended and the EnPower database was moved to a new and more powerful server Saturday.  I received feedback from those parties testing Deal Entry, Deal Blotter and FSP's EnPowerDealLibrary. Currently we are planning to migrate the applications with Legal Entities at COB today.  Please let me know if you have any concerns.  After one day with the new applications, we will run the script to populate the Legal Entities columns for existing deals (Tuesday night.)  Finally, on Thursday we will remove the Legal Entities columns from Deal Peers (which were never populated.)
+
+Regards,
+Bill x53492

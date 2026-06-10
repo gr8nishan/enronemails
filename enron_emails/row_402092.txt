@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Brent A. Price
+Status last changed by:  Automated Administrator
+Expense Report Name: Brent Price
+Report Total: $462.06
+Amount Due Employee: $462.06
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

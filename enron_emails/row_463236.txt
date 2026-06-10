@@ -1,0 +1,47 @@
+Hi Louise,
+ 
+just thought you should know... 
+ 
+we've kept the mixed Estate/NetCo Application Development teams bound together for these migration efforts and its just remarkable how hard these people are working. Most of the DBA team, headed by Mable Tang(Oracle) and Charles Brewer(SQL Server) have been putting in very long hours and last night most didn't go home! (really). The LiveLink team were here untill the small hours too.
+ 
+The Infrastructure Server people in particular (Charles Ballmer and Michael Barber) and their team members have worked very hard over the last week, getting ready. 
+ 
+They are all set to pull off the NetCo migration during the latter part of next week and through the weekend, and everyone seems to be very confident that we'll pull it off. 
+ 
+I'd like to make special mention of one young lady called Jane Henry (just a Specialist!) who has more front than Sainsbury's (can't explain that to an American!), who has been acting as anchor and project co-ordinator for all the activities and working long nights. She manages to keep control of all those strong personalities and kept us all on track. I'd be very gratefull if you could find time to drop her a quick line.... she'd be impressed at the recognition....
+ 
+regards
+ 
+Steve
+ 
+
+-----Original Message----- 
+Subject: RE: Saturday Update
+
+
+I'd like to thank everyone involved in the efforts since Friday night! I know a number of you stayed through the night to get us in good shape for this morning. Well done especially to those people. Great teamwork.
+ 
+Its outstanding how much effort everyone has put into this, and I look forward to seeing the completion of the testing tomorrow.
+ 
+See you there!
+ 
+best regards
+ 
+Steve
+
+-----Original Message----- 
+From: Henry, Jane Hilburn 
+Sent: Sat 1/12/2002 3:23 PM 
+To: Stock, Steve; Johnson, Jeff; Schomer, Chris; Smith, Regan M.; Ballmer, Charles; Larkin, Brian; Newland, William; Patel, Piyush; Ward, Bob; Brewer, Charles; Tang, Mable; Charbonnet, Clement; Matson, Randy; Nat, Steve; Nommensen, Dave; Merrell, Brad; Ogden, Arlene; Chitradurga, Sundar; Jia, Winston; Luu, Duong; Poston, David; Powell, John D.; Ramesh, Ganapathy; Rao, Ramesh; Warner, John; Wei, Zhiyong; Dolan, Michael; Barber, Michael; Gubser, Marlin; Dziadek, Keith; Sanborn, Brandee; Sanvido, Terry; Constantine, Chris; Pua, Cornelio; Wang, N. Jessie; Simpson, Stephen; Hall, Rich; Cheng, John; Shishido, Scott; Saleem, Aftab; Krishnaswamy, Jayant; Brennan, Ryan; Pullicino, Marcus; Schmidt, Mark; Renaud, Todd; McNair, Darren; Qavi, Faheem; Deleon, Roberto; Beyer, Troy; James, Matthew; Martinez, Bob; Yanowski, Tommy J.; Conley, Tom; Cinelli, Steve; McKeel, Richard; Harmon, Kenneth M.; Stevens, Wilford; Smith, Bruce; Fortney, Bill; Wong, Jeremy; Lim, Francis S.; Yang, Sean; Dronet, David; Bharathi, Jaikishore; Ray, Edward 
+Cc: 
+Subject: Saturday Update
+
+
+
+We have completed the Estate migration.  There are a few outstanding issues with EnPower that Dave Poston's team will resolve, but I have been told that they are minor.
+
+We will still have the 4:00 PM today and 12:00 PM tomorrow checkpoints on the Bridgeline for informational purposes. 
+
+Please feel free to call my cell with any additional concerns: 713-515-1601. 
+
+-Jane 

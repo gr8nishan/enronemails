@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	DesMoines Team on SBA Tenaska - Lynn's office
+
+Date:		10/26/2000
+Time:		3:00 PM - 4:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

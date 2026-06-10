@@ -1,0 +1,6 @@
+All, just to let you know in case you didn't know already, the new Table Edit has been put into Production (actually went in on 7-13).  I also wanted to thank you all for helping me test this app.
+
+Thanks,
+
+Brett Pate
+Enpower QA

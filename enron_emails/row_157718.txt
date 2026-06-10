@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Ava @ Hyatt / Enron @ A Glance
+
+Date:		10/26/2000
+Time:		7:00 AM - 8:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

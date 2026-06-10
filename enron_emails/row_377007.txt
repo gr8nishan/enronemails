@@ -1,0 +1,37 @@
+All,
+
+This is a reminder that the sign-off forms are due by COB, Wednesday, August 1.
+
+For those who have submitted the sign-off forms, thanks!!
+
+Best regards,
+Karima
+ -----Original Message-----
+From: 	Husain, Karima  
+Sent:	Wednesday, July 18, 2001 11:13 AM
+To:	Abel, Chris; Araujo, Thomas; Baumbach, David; Brackett, Debbie R.; Brown, Matt A.; Giron, Darron C.; Glover, Sheila; Gossett, Jeffrey C.; Hanson, Kristen J.; Harrell, Willie; Hernandez, Nancy; Ihrig, Chad; Jacobsen, John; Keiser, Kam; Lafave, Jill; Lombardi, Kelly; Love, Phillip M.; Mao, Shari; McLaughlin Jr., Errol; Prejean, Frank; Sorenson, Jefferson D.; Sweeney, Kevin; Swinney, John; Vasan, Sue; Venturatos, Steve; Bowen, Bob; Brogan, Theresa T.; Chew, Carol; Cross, Richard; Dawes, Cheryl; Denny, Jennifer; Fondren, Mark; Gillis, Brian; Groves, Eric; McIntyre, Burton; Moorer, Torrey; Hunter, Larry Joe; Nicoll, Kenny; Reeves, Kathy; Stevens, Martha; Tan, Gladys; Taylor, Dimitri; Torres, Carlos; Wlodarski, Patryk; Sharma, Shifali; Hall, D. Todd; Dinh, Christine; Varma, Rajiv; Sharma, Larrissa
+Cc:	Krishnaswamy, Jayant; Fortney, Bill; Nolte, Ron; Ramesh, Ganapathy; Powell, John D.; Luu, Duong; Gupta, Sanjay; Schomer, Chris; Dunsmore, Ken; Onggowidjaja, Jennifer; Sanvido, Terry; Wisemiller, Cindy; Brewer, Charles; Hsieh, Alex; Fisher, Stephen; Lee, Kevin; Alexander, Kim D; DL-TAGG ERMS; Brockhan, Richard
+Subject:	ERMT migration to Oracle 8i postponed
+
+All,
+
+The ERMT database migration to Oracle 8i has been postponed to Saturday, August 11, 2001.
+
+In the meantime, we request you to please continue to test your production code on egsdevel.  Please test ALL your Excel and Access files, and make sure that you're using the Oracle 8i driver for ODBC.  
+
+Attached please find the copy of the sign-off form for the Oracle 8i upgrade.  If you haven't done so already, please send the signed form by Wednesday, August 1, via interoffice mail to my attention at EB2512D.
+
+ 
+
+For users in Houston:  the floor support person will continue to check up in your area(s) to answer questions related to testing.
+
+For users outside of Houston:  please contact us immediately via phone or email, if you encounter any problems with your testing.
+
+Thank you so much for your cooperation and support.
+
+Best regards,
+
+Karima Husain
+
+
+

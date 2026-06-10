@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Naveen C. Andrews
+Status last changed by: Rita J. Hennessy
+Expense Report Name: Pre-Petition Final Expense
+Report Total: $97.15
+Amount Due Employee: $97.15
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

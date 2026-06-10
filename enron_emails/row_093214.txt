@@ -1,0 +1,14 @@
+Kam,
+
+Could you please provide us with the natural gas unliquidated value of the Bankruptcy book with book code HH as of 12/31/01 using 11/30/01 commodity and interest rate curves.  We saw the following post ID's associated with Natural Gas Bankruptcy book in Run M:
+
+	HHY	NG	1452835
+	HHM	NG	1452834
+	HHI	NG	1452833
+	HHD	NG	1452832
+	HHP	NG	1452831 
+
+Thanks for your help.
+
+Tiffany Miller
+5-8485

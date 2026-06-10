@@ -1,0 +1,24 @@
+
+
+Start Date: 10/10/01; HourAhead hour: 17;  No ancillary schedules awarded.  Variances detected.
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001101017.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- SC Trades Schedule ----
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: EPMI
+  MKT_TYPE: 2
+  TRANS_DATE: 10/10/01
+  TRADING_SC: VERN
+  PNT_OF_INTRC: SP15
+  SCHED_TYPE: ENGY
+  PURCH_SALE: 1
+  DEAL_NO: 1
+
+

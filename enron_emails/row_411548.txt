@@ -1,0 +1,18 @@
+
+PROCESSING
+
+		PG&E		2/1/02-10/31/02	20,000/d	Blmfld to Calif	Processing
+
+TENDERED
+
+TW/24198	Richardson	Eff 1/23/02		35,714/d	Add Blk #16		Tendered 1/22
+
+TW/25374	Oneok		Ext to 2/28/02	12,500/d	Panhdle to Beaver	EXECUTED
+
+TW/27377	Agave		Ext to 3/31/02	10,000/d	Pecos to W. Ward	Tendered 1/24
+
+TW/27803	BP		1/1/03-12/31/04	25,000/d	Blmfld to Needles	Tendered 1/28
+
+TW/27913	Sempra		2/1/02-2/28/02	15,000/d	Blmfld to Topock	Tendered 1/24
+
+	

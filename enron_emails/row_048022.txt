@@ -1,0 +1,45 @@
+We got to check this one out - see how it works.
+
+
+Harry
+
+
+ -----Original Message-----
+From: 	Crenshaw, Shirley  
+Sent:	Thursday, October 25, 2001 2:09 PM
+To:	Associate & Analyst Program; Gilbert-smith, Doug; Arora, Harry; Stalford, Robert; Davis, Mark Dana; Wang, Steve; Mack, Iris; Meyn, Jim; Hiemstra, Nick; Seksaria, Rahul; Heintzelman, Pete; Baughman, Edward D.; May, Tom; Dean, Anne; Dean, Clint; Gulmeden, Utku; Gulmeden, Utku; Will, John; Will, Lloyd; Aucoin, Berney C. ; Cross, Edith; Andrews, Naveen; Imai, Rika; McMichael Jr., Ed; Breese, Mark; Cisneros, Michelle D.; Khanna, Sanjeev; Zhang, Michelle; Yang, Zhiyun; Adam Stevens (E-mail); Alex Huang (E-mail); Amitava Dhar (E-mail); Anguel Grigorov (E-mail); Anita DuPont (E-mail); Bob Lee (E-mail); Chonawee Supatgiat (E-mail); Christopher Pernoud (E-mail); Gwyn Koepke (E-mail); Heather A. Johnson (E-mail); Jaesoo Lew (E-mail); Jason Sokolov (E-mail); Jose Marquez (E-mail); Joseph Hrgovcic (E-mail); Karthik Rajan (E-mail); Kenneth Deng (E-mail); Kevin G Moore (E-mail); Lance Cunningham (E-mail); Leann Walton (E-mail); Martin Lin (E-mail); Maureen Raymond (E-mail); Mauricio Mora (E-mail); Mike A Roberts (E-mail); Mitra Mujica (E-mail); Nelson Neale (E-mail); Osman Sezgen (E-mail); Paulo Issler (E-mail); Pinnamaneni Krishnarao (E-mail); Pravas Sud (E-mail); Praveen Mellacheruvu (E-mail); Rabi De (E-mail); Rakesh Bharati (E-mail); Sandeep Kohli (E-mail); Sarah Wooddy (E-mail); Seksan Kiatsupaibul (E-mail); Sevil Yaman (E-mail); Shalesh Ganjoo (E-mail); Shane Green (E-mail); Shravan Chopra (E-mail); Sofya Tamarchenko (E-mail); Sriram Vasudevan (E-mail); Steve Bennett (E-mail); Tanya Tamarchenko (E-mail); Therese Candella (E-mail); Tom Barkley (E-mail); Tom Halliburton (E-mail); Vasant Shanbhogue (E-mail); Vince J Kaminski (E-mail); Wichai Narongwanich (E-mail); William Smith (E-mail); Zimin Lu (E-mail)
+Subject:	Presentation Announcement
+
+
+You are invited to attend the following presentation: 
+
+PSIM: A Power Simulation Tool
+
+PSIM is a proprietary model developed by Enron Research Group.
+
+?	It takes Power, Gas, Weather and demand information into consideration and 
+	uses Monte-Carlo simulation to assess the expected deal value and risk distribution. 
+?	It evaluates complex electricity related contracts such
+as Full Requirement  and load following contract. 
+?	It also provides a valuation tool for power assets and asset management deals.
+?	It works for both deal specific or portfolio issues.
+
+In this presentation we will show how the model can be used to deal with various types 
+of contracts, explain the model structure and point out further applications. 
+
+Date:		October 30, 2001
+Time: 	4:00 pm
+Location: 	EB5C2
+Presenter: 	Alex Huang
+
+
+Registration is required for a head count. 
+Please call Shirley Crenshaw at 3-5290 to register.
+
+Pizza and soft drinks will be served. 
+
+
+
+
+
+

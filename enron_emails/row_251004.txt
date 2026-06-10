@@ -1,0 +1,130 @@
+---------------------- Forwarded by Andrea Bertone/ENRON_DEVELOPMENT on 
+07/19/99 12:11 PM ---------------------------
+
+
+Lindolfo Ernesto Paixao
+07/16/99 04:31 PM
+To: James M Bannantine/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Diomedes 
+Christodoulou/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Ricky Lynn 
+Waddell/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Jose Bestard@ENRON_DEVELOPMENT, 
+Terence H Thorn/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Jane 
+Wilson/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Randy 
+Young/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Joe 
+Kishkill/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, George 
+Wasaff/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Miguel 
+Padron/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Scott 
+Porter/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Xavier A 
+Suniga/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Steve 
+Pearlman/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Don 
+Black/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Richard A 
+Lammers/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Remi 
+Collonges/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Orlando 
+Gonzalez/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Luiz 
+Maurer/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Robert H 
+George/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, D'Arcy 
+Carroll/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Claudia 
+Brun/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Andre 
+Cangucu/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Brett R 
+Wiggs/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Allison 
+Venditti/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Idel 
+Metzger/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Ricardo D 
+Cunha/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Marcelo 
+Parodi/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Jose 
+Linardi/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, msiqueira@elektro.com.br, Robert 
+Gross/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Edson 
+Pavao/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Emmanuel 
+Rengade/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, John A 
+Hutten/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Jose 
+Anson/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Kent 
+Castleman/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Robson 
+Freitas/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Luiz 
+Watanabe/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, George 
+Frumkin/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Jose 
+Bestard/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Richard G 
+Francis/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, assad@elektro.com.br, 
+baccaro@elektro.com.br, Laine A Powell/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, 
+Denise M Macedo/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Jose Lucio 
+Reis/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Carlos Gustavo 
+Azevedo/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Julie 
+Ramos/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Adriano 
+Pereira/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Andrea 
+Bertone/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, bottone@elektro.com.br, Mike G 
+Smith@ENRON_DEVELOPMENT, Michael 
+Guerriero/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Pedro Henrique 
+Oliveira/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Michael 
+Grimes/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, freds@elektro.com.br, Ricardo 
+Mucci/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Richard A 
+Lammers/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Dianne 
+White/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Mathis 
+Conner/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Milson 
+Filho/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Joaoalb@elektro.com.br, Elizabeth 
+Serralheiro/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Edward E 
+Graham/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT
+cc:  
+
+Subject: REGULATORY AFFAIRS DATABASE
+
+Regulatory Affairs, electronic Database:  http://ei-sp-data 01/regulatory
+
+Considering communication as one of Enron,s most important values, we are 
+pleased to announce the new Brazilian Regulatory Affairs, electronic 
+Database. The aim of this database is much more than a collection of 
+information. Instead, it was created to make our work easier, more efficient 
+and more effective by stimulating the exchange of ideas on the main 
+regulatory issues throughout the company. 
+
+
+The new database is a web site already available in Enron,s intranet. To 
+access it, all you have to do is type the address 
+http://ei-sp-data01/regulatory in your browser. The site is divided into six 
+parts, which are:
+
+1)   Pertinent Legislation
+In this link you will find the Brazilian Federal Constitution, emphasizing 
+the most important articles for Regulatory Affairs, some Federal Laws, 
+Decrees and  &Portarias8 from  Ministry of Mines and Energy;
+
+2)   Documents
+Contains Concessions (Elektro,s  Contract),  Authorizations (EPE, ECE), 
+Procedures, Resolutions, other documents from ANEEL, MAE and  ONS as well as 
+those sent by Regulatory Affairs;
+
+3)   Discussion Room
+In this link you can contribute messages to the regulatory topics being 
+discussed. You can also begin a new internal discussion by creating a new 
+topic. Your message will be displayed in the topic form so everyone 
+interested can read it. You should be aware that all Enron,s employees will 
+have access to view it;
+
+4)   Links
+Here you will find links to many pertinent sites such as ANEEL, ELETROBRAS, 
+CSPE, Diario Oficial da Uni?o, MAE, MME, ONS and news through Panorama 
+Setorial;
+
+5)   Current Activities of Brazilian Regulatory Affairs at EISC
+This link contains the current month,s weekly events as well as monthly and 
+annual reports;
+
+6)   Give your feedback 
+If you have a suggestion about how to improve the system, and we hope you 
+will, this is where you will make it. In order to suit our needs, this 
+database is going to be modified based on the users, comments.
+
+All pieces of information and documents, when  possible and economically 
+viable, will have both English and Portuguese versions.
+
+It was intended to create something basic, make it available to everybody  
+and receive feedback from the users. The next step will be the development of 
+a &search engine8 and the inclusion of more information. The system is quite 
+easy to navigate but we will be more than happy to answer any questions you 
+have regarding the database. 
+
+Please feel free to call Carlos Gustavo Azevedo at 011 5503-1295 or via 
+e-mail.
+
+FYI - This Database was developed by Carlos Gustavo (Regulatory Affairs) and 
+Adriano Pereira, items 3 and 6 ( Information Systems).
+
+PAIX?O
+
+ 

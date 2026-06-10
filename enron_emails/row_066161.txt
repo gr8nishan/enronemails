@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: San Juan Outage Mtg.
+Report Total: $425.65
+Amount Due Employee: $425.65
+Amount Approved: $425.65
+Amount Paid: $425.65
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

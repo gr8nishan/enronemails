@@ -1,0 +1,18 @@
+Helen, here is my updated address information.  Many thanks, Kim.
+
+
+Name:			Kim Watson
+Title:		Account Executive	____________________
+Company:		Enron Corp_____________________
+Physical Address:	1400 Smith, EB4145K_____________________
+			Houston, TX 77002_____________________
+Phone:		(713) 853-3098_____________________
+Fax:			(713) 646-8085____________________
+Best E-Mail Address:	kwatson@enron.com
+
+Home Address:	2001 Holcombe Blvd. #2406_____________________
+			Houston, TX 77030_____________________
+
+Assistant Name:	Pilar Ramirez_____________________
+Assistant E-Mail:	pilar.ramirez@enron.com_____________________
+Assistant Phone:	(713) 853-4706_____________________

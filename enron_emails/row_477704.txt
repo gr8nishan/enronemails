@@ -1,0 +1,26 @@
+The links mentioned below have been moved to another server. The Dashboard links in the TW Transportation/My TW Transportation have been updated accordingly.
+
+Thanks,
+Sandy McCary
+Enron Transportation Services - IT
+713 853-5996
+
+ -----Original Message-----
+From: 	Dervin, LaDonna  
+Sent:	Friday, November 30, 2001 10:27 AM
+To:	McCary, Sandy
+Cc:	Kenagy, Gary; Carter, Kimberly
+Subject:	TW Analysis & Fuel Measurement Moved
+
+Sandy,
+	We are shutting down home.ets.enron.com today, here are the new links you needed.
+
+
+TW Analysis and Fuel Measurement Performance (Real Time Chart) have been move from Etshousp01 to Gthou-ww04p. 
+
+The links are:  http://gthou-ww04p/TWMarketing/TW-Analysis/dealanalysis.html   (TW Analysis)
+               http://gthou-ww04p/TWMarketing/rtchart/home.html  (Fuel Measurement Performance)
+
+
+Thanks,
+ld

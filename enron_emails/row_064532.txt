@@ -1,0 +1,25 @@
+Good Morning,
+
+We have a new Enpower Position Manager ready for DEMO.  The new Position Manager has the capability to build a custom volumetric real-time position based on the data in Enpower.  I think it could replace the Forward Obligations Report, current Real Time Position manager, and the Day Ahead Hourly Position Manager if you guys like it.  I will be conducting the demonstration tomorrow, Thursday, August 9th, in Mount Hood starting at 11:00am.  Please stop by if you can and let me know your thoughts.
+
+Thanks,  David Poston
+
+DEMO Schedule
+11:00 - 11:20 Group Demonstration & walk-through
+11:20 - 2:00pm Available for ad-hoc demonstrations, questions, or if you can't make it at 11:00
+
+
+Features included in the new Consolidated Position Manager
+
+Three different ways of creating desired criteria Wizard/Intermediate/Advanced
+Ability to save created criteria as a favorite for reuse
+Import and Export one or all favorites
+Changing colors for the different views
+Custom refresh intervals
+Automatic fail over to the database when server is down for full fault tolerance
+Full Help integration
+Real-time data through caching server
+Highly customizable views through grouping and sorting
+Able to quickly drill down on views Daily -> Hourly -> Detail
+Exporting data into excel
+Printing data 

@@ -1,0 +1,40 @@
+Tara and Matt,
+
+
+Following is list of error message for west pl 5/19/2001 - 5/21/2001 as of this morning --
+
+
+
+Pipeline Name		Msg_Received_DTM		Msg_Desc			Status
+----------------------		------------------------------------	--------------------------		-----------------------------------
+Northwest - Cycle 3	05/22/2001 7:55:56 AM		HTTP/1.0 500 Server Error 	Job failed
+Northwest - Cycle 6					HTTP/1.0 500 Server Error 	Job failed
+Northwest - Cycle 7	05/22/2001 7:56:17 AM		HTTP/1.0 500 Server Error 	Job failed
+Northwest - Cycle 9	05/22/2001 7:53:13 AM		HTTP/1.0 500 Server Error 	Job failed
+Northwest - Cycle 13					HTTP/1.0 500 Server Error 	Job failed
+
+Kern -Cycle 1						HTTP/1.0 500 Server Error 	Job failed
+Kern -Cycle 2						HTTP/1.0 500 Server Error 	Job failed
+Kern -Cycle 3						HTTP/1.0 500 Server Error 	Job failed
+Kern -Cycle 4						HTTP/1.0 500 Server Error 	Job failed
+
+
+
+
+
+
+
+Finding --
+
+
+Kern's web site still down, therfore there is not data captured since monday;
+Northwest's site is still down this morning, but it appears posting data for cycle 6 and 13, all data for 6 and 13 were all captured since last saturday, but there is no data posted for cycle 3, 7, 9 since last Sunday and jobs for these 3 cycles still trying.
+
+
+
+
+
+
+
+
+Eddie

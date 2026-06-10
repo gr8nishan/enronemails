@@ -1,0 +1,24 @@
+FYI
+
+ -----Original Message-----
+From: 	Adamik, Darren P.  
+Sent:	Friday, May 11, 2001 11:36 AM
+To:	Marshall, Lucy; Slaughter, Sally; Resendez, Rosalinda; Candella, Therese; Black, Tamara Jae; Guerra, Claudia; Chapman, Christy; Gardner, Stephanie; Harvey, Claudette; Collins, Angie; Coneway, Betty J.; Ford, Yolanda; Underwood, Jody; Darrah, Jacqui; Weatherly, Stacy; Taylor, Helen Marie; Choate, Heather; Hogan, Irena D.; Saldana, Alex; Dent, Rochelle; Montemayor, Perla; Rangel, Ina; Young, Becky; Vuittonet, Laura; Hardy, Kimberly; Presas, Jessica; Quezada, Daniel; Arteaga, Airam; Bates, Kimberly; Taylor, Liz; Burns, Jennifer; Schoppe, Tammie; Ford, Sue; Maronge, Bridget; Brown, Carol Ann; Dalton, Dorothy; Estrada, Mercedes; Adams, Tracy; Gipson, Kischa
+Cc:	Knight, Robert; 'David A Cummings'; Hill, Ben; Peebles, Leslie
+Subject:	Broadcast Message - Trading Floor Stentofons
+Importance:	High
+
+With ECS (Enron Center South) rapidly approaching completion, Enron is forced to change the numbering scheme on the existing Stentofon system.  To increase our capacity to support this expansion, we must increase the number of valid Stentofon address numbers.  Enron currently uses 100, 200, 300, 400, 500, 600 and 900 series numbers for the addresses.  In order to add more addresses to the system, Enron will be converting the dial plan from a three digit dialing system to a four digit dialing scheme on the Stentofon system.  This conversion is scheduled to occur on the weekend of May 18th.
+
+In efforts to minimize confusion, we will convert all Stentofon addresses in EB1 to a 4000 series number.    (i.e.  If your Stento number was 364, then your new number will be 4364.)  We will also change all speed dials to reflect the new dialing scheme.  Please instruct the users within your group of this change.
+
+
+Thank you for your understanding and cooperation.
+
+Regards, 
+Darren Adamik
+Mgr.-Trading Technology 
+Enron Net Works, LLC 
+713.853.4764 Office
+713-853-9828 Fax
+mailto:darren.p.adamik@enron.com

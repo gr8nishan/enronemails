@@ -1,0 +1,30 @@
+HOEGH GALLEON, DATE:	08 June 01	12:00	17:00	(UTC)
+A) Position at noon:	N	25? 55'	W	087? 43'
+B) Dist. From last noon:	328	nm
+C) Dist. To go to next port:	384	nm
+D) ETA next port:	LAKE CHARLES	09-Jun 11:00	LT
+E) 1: Av. wind/sea	Wind:	var 3	Sea:	3
+    2: Average speed	13.67	kn	RPM:	67.74
+    3: BOG 	367.7	m3
+    5: F.O Consumed	53	MT
+    6: G.O. Consumed	0	MT
+    7: Average vapor press		Average liq. Temp:
+Tk1:	0.138	bar	-158.32	?C
+Tk2:	0.136	bar	-158.28	?C
+Tk3:	0.137	bar	-158.27	?C
+Tk4:	0.136	bar	-158.32	?C
+Tk5:	0.140	bar	-158.26	?C
+
+Due to boiler-problem it has been necessary to send the gas to vent-
+mast. The temperature of the cargo have now decreased, so the boil-off
+will be below average the next 24 hours.
+Both boilers are now back in service, no more venting is expected.
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no. 330853910
+Fax   : Inmarsat fax no. 330853913
+Telex : Inmarsat B telex no. 330853915
+Telex : Inmarsat C telex no. 430853910 (24hrs.watch)

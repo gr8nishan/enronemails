@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: William S. Bradford
+Status last changed by:  Automated Administrator
+Expense Report Name: WBradford.11.26.01
+Report Total: $275.60
+Amount Due Employee: $275.60
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

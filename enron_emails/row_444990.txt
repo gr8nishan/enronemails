@@ -1,0 +1,25 @@
+HOEGH GALLEON	25-Oct 12:00LT	25-Oct 10:00(UTC)		
+A) Position at noon:	N36?59.0'	E002?17.0'	
+B) Dist. From last noon:	414nm					
+C) Dist. To go to next port:	375nm					
+D) Next port:	ALGECIRAS		21-Aug 13:00				
+E) 1: Av. wind/sea	Wind:	NW5	Sea:	NW5	
+    2: Average speed	17.25kn	RPM:87.16			
+    3: BOG 	232.2 m3					
+    5: F.O Consumed	24 MT					
+    6: G.O. Consumed	0.0MT					
+    7: Average vapor press	Average Liquid Temp:					
+Tk1:	0.039	bar	-159.50	?C			
+Tk2:	0.038	bar	-159.44	?C			
+Tk3:	0.039	bar	-159.59	?C			
+Tk4:	0.038	bar	-159.51	?C			
+Tk5:	0.040	bar	-159.41	?C			
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no. 330853910
+Fax   : Inmarsat fax no. 330853913
+Telex : Inmarsat B telex no. 330853915
+Telex : Inmarsat C telex no. 430853910 (24hrs.watch)

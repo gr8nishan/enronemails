@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Omaha Luncheon w/Shelley Corman The Met
+
+Date:		4/18/2001
+Time:		11:30 AM - 1:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

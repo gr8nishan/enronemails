@@ -1,0 +1,20 @@
+yes, they a a delaware enitity that holds SO2 for PP&L, clearly a tax dodge
+
+ -----Original Message-----
+From: 	Taylor, Michael E  
+Sent:	15 October 2001 20:10
+To:	Siegel, Adam
+Subject:	CEP Rights?
+
+Account ID	Plant Name	Holding Company Name	Operator Name	Ownership Percent	
+999900000466	CEP Rights, Inc.	CEP Rights, Inc.	CEP Rights, Inc.	100	
+
+Adam,
+
+Do you know who is CEP RIghts, Inc?  I pulled this info from the ATS_Ownership file.  Are they a holding company?
+
+Thanks,
+Michael Taylor
+Coal and Emissions Trading
+Enron Global Markets
+(713) 853-1885

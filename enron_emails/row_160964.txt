@@ -1,0 +1,12 @@
+          An additional change control has been entered for this week....
+
+ 
+Mar. 2 
+From 10:30 p.m. through 3/3 at 2:00 a.m., the Corporate Server team will perform maintenance on the application cluster server.  This change will affect applications located on the R drive.  This change will not affect gas control. 
+ 
+ 
+ 
+ETS Solution Center - Houston, at 713-345-4745 
+ ETS Solution Center - Omaha, at 402-398-7454
+
+ 

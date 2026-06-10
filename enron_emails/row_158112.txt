@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	TW - Automate PNR - 4194
+
+Date:		7/19/2000
+Time:		1:30 PM - 2:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

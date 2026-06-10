@@ -1,0 +1,5 @@
+Antigen for Exchange found P918D2Vol1.doc.pif infected with
+W32/Sircam@mm.Worm (Norman) virus.
+The file is currently Removed.  The message, "P918D2Vol1", was
+sent from Chuck Jerian  and was discovered in IMC Queues\Inbound
+located at Distrivision/NORTHAMERICA/C1PLENAEXI01.

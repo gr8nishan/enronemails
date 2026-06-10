@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Terry K. - Oncall Thanksgiving
+
+Date:		11/23/2001
+Time:		7:00 AM - 8:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

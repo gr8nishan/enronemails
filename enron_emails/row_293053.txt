@@ -1,0 +1,5 @@
+The hold up in setting curves is we need a C$ forward curve.  If this curve was set sooner we could get ours out earlier.
+
+Regards,
+
+Jon

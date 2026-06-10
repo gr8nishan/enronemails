@@ -1,0 +1,24 @@
+Dear All:
+
+Today we have calculated and entered the annuity to account for CSU options tranfer from LT-SW to ST-WROCK for May 2001.  Here are the specifics:
+
+Deal #: 601709.1
+Amount: $3,480,801
+LT-SW will be paying ST-WROCK for the position transferred.
+
+In addition to entering the annuity, I have zeroed out May, 2001 strip in LT-SW deal # 573463.1 and added May strips in ST-WROCK deal # 576470.1.
+
+Please let me know if you have any questions.
+
+Thanks,
+Fran
+503.464.7973
+
+
+ -----Original Message-----
+From: 	Motley, Matt  
+Sent:	Thursday, May 03, 2001 10:35 AM
+To:	Dunton, Heather; Chang, Fang
+Subject:	CSU rockies
+
+did you do the annuity and move the position for May yet?

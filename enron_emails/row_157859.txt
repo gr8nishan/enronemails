@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Julia Staff Meeting - 43rd. Suede Room
+
+Date:		2/16/2001
+Time:		8:00 AM - 5:00 PM (Central Standard Time)
+
+Detailed Description:

@@ -1,0 +1,16 @@
+
+
+ -----Original Message-----
+From: 	Yang, Sean  
+Sent:	Monday, January 28, 2002 3:27 PM
+To:	Kaminski, Vince J
+Subject:	Thanks -- Exotica
+
+
+Vince,
+
+  Thank you very much.
+
+   I figoured how to compile the exotica dll already -- with the security check.
+
+  Sean

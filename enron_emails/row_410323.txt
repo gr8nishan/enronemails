@@ -1,0 +1,57 @@
+Jeanne, Perry,
+
+Is the data current? If Perry is comfortable that the data is ready to go, I would like to place this into production today 10/19/01 if at all possible.
+
+Toby
+
+ -----Original Message-----
+From: 	Miller, Mary Kay  
+Sent:	Friday, October 19, 2001 11:53 AM
+To:	Kuehl, Toby; Darveaux, Mary
+Cc:	Schoolcraft, Darrell; Licciardo, Jeanne; Lohman, TK; Betancourt, Ramona ; Watson, Kimberly; Frazier, Perry
+Subject:	RE: url for tw unsubscribed capacity report 
+
+Looks ok to me-  thanks  for the work on this-  MK
+
+ -----Original Message-----
+From: 	Kuehl, Toby  
+Sent:	Friday, October 19, 2001 7:54 AM
+To:	Miller, Mary Kay; Darveaux, Mary
+Cc:	Schoolcraft, Darrell; Licciardo, Jeanne; Lohman, TK; Betancourt, Ramona ; Watson, Kimberly; Frazier, Perry
+Subject:	RE: url for tw unsubscribed capacity report 
+Importance:	High
+
+Mary Kay, Mary,
+
+The requested changes have been made to the "TW Unsubscribed Capacity". Please review the test site http://twdev.ets.enron.com/twdb/etfr_unsubcapasp.html and at your earliest convenience let me know if you are satisfied with the format changes.  Patty is looking into when the table changes will be made so we can place into production.
+
+Toby
+
+
+
+Toby
+ 
+ -----Original Message-----
+From: 	Licciardo, Jeanne  
+Sent:	Thursday, October 18, 2001 9:15 PM
+To:	Kuehl, Toby; Lohman, TK; Schoolcraft, Darrell; Betancourt, Ramona ; Watson, Kimberly
+Subject:	FW: url for tw unsubscribed capacity report 
+
+Here is the report in Model office. Please review for completeness and sequence of the new groups that were added. Do not verify the content of the data , this is Model Office data that has not been refreshed from Production. Please let me know your approval to proceed with this move to Production. Please forward to anyone else that needs to review prior to production. Also attached is the updated Groups document.
+
+  << File: cas group name.xls >> 
+[Licciardo, Jeanne]  
+ -----Original Message-----
+From: 	Hermanek, Patty  
+Sent:	Thursday, October 18, 2001 4:26 PM
+To:	Frazier, Perry
+Cc:	Licciardo, Jeanne
+Subject:	url for tw unsubscribed capacity report 
+
+Here's the url for the tw unsubscribed capacity report.  The report now displays 10 groups.
+
+http://twdev.ets.enron.com/twdb/etfr_unsubcapasp.html
+
+If you have questions, please ask.
+
+Thanks.

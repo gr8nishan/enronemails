@@ -1,0 +1,9 @@
+Mallik -
+
+How are we accounting for the consumption risks associated with the fact that we have in most cases no real time meter reading capabilities necessary to accurately forecast and serve load physically.
+
+As I see it, our consumption premiums appear to be very simplistic calculations (100 basis point type calcs on generic rate class profiles)  and do not take into acount the aforementioned metering shortfalls.  This issue is exacerbated when trying to reconcile/prove DSM performance.
+
+I would like to think about and discuss in more detail to ensure appropriate risk capture.  
+
+Rogers

@@ -1,0 +1,19 @@
+
+---------------------- Forwarded by Jeffrey C Gossett/HOU/ECT on 04/18/2001 09:33 AM ---------------------------
+From:	Greg Whiting/ENRON@enronXgate on 04/18/2001 08:49 AM
+To:	Jeffrey C Gossett/HOU/ECT@ECT
+cc:	Jim Little/ENRON@enronXgate, John Valdes/HOU/ECT@ECT 
+Subject:	Flash Liquidation Detail
+
+Jeff,
+
+Can you pass this on to the appropriate people in your group.  Thanks.
+
+
+In order to prepare the FRED files for March 2001 we need to have the flash detail saved to the following directory ASAP:
+
+O:\ERMS\1intra\FRED Liquidations\2001\0301\
+
+If detail is not in the directory by end of day Thursday we will prepare the FRED files accordingly.  Thanks for your help.
+
+							Greg x35399

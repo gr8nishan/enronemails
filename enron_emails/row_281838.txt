@@ -1,0 +1,9 @@
+Company: 002909     Arng: 39229-07571     Eff Date: 2001-06-02
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                    34,780                     0
+Working                      34,780                     0
+Capacity Allocation          34,780                     0
+Confirmed                    33,513  PRR                0

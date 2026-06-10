@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	meet w/ arun &shiva
+
+Date:		8/15/2000
+Time:		9:30 AM - 10:30 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

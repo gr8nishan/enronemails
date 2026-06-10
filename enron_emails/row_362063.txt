@@ -1,0 +1,8 @@
+Nancy,
+
+The following book POWER-SS-R3C-PRC should be made inactive.  The book was for a compound option that was being calculated on a spreadsheet.  The option was not exercised and its value was taken to $0 yesterday, 10/18/01.
+
+Thank you.
+
+Michael Mattox
+x34317

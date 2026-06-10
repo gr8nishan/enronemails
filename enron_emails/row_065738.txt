@@ -1,0 +1,2 @@
+Unit 1004 went down 01/15/02 @ 14:00 hrs. due to PLC Ram data loss. Program was reloaded and the unit came back at 15:03 hrs. Approximately 150mmcf was curtailed for an hour.
+Blackie

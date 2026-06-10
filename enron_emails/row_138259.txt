@@ -1,0 +1,5 @@
+Our Reliability Rating for Q1 2001 (calculated as total up time against total minutes during Q1 2001) is 99.986%
+
+This does not include scheduled downtime - only unscheduled downtime.
+
+Dave

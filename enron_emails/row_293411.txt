@@ -1,0 +1,5 @@
+     In an effort to remove all remaining CQG users from the legacy system, you have been added to the CQG digtal group. You should now be able to access the digital version of CQG. You have not been removed from the legacy CQG, this will not happen until all users have been sucessfully migrated to the digital version. For all Windows 2000 users the application will appear under Business Applications. For Windows NT users the application will appear under Trading. If for any reason you are no longer using CQG please contact me.
+ 
+Royce Faucett
+Market Data 
+713.345.4178

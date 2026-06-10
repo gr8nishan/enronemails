@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: David F. Perrino
+Status last changed by:  Automated Administrator
+Expense Report Name: David Perrino
+Report Total: $2,673.04
+Amount Due Employee: $2,673.04
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Tamara J. Black
+Status last changed by:  Automated Administrator
+Expense Report Name: Film Dev./Oct. Cell Bill
+Report Total: $82.91
+Amount Due Employee: $82.91
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

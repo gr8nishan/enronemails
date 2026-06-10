@@ -1,0 +1,21 @@
+
+
+-----Original Message-----
+From: enron_update@concureworkplace.com
+[mailto:enron_update@concureworkplace.com]
+Sent: Wednesday, September 05, 2001 10:23 AM
+To: Steven Kean
+Subject: <<Concur Expense Document>> - August expense
+
+
+The following expense report is ready for approval:
+
+Employee Name: Kelly L. Kimberly
+Status last changed by:  Automated Administrator
+Expense Report Name: August expense
+Report Total: $9,876.52
+Amount Due Employee: $9,876.52
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

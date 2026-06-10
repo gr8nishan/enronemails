@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Monthly Acct. Mtg - Larry/Team EB4194
+
+Date:		8/28/2000
+Time:		1:00 PM - 2:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

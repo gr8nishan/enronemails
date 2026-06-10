@@ -1,0 +1,28 @@
+As part of the quality assurance testing with the NetCo systems separation from Estate, a test will be performed (TODAY, 4pm) to ensure that the Estate systems are totally separate from dependencies from NetCo.   The intent of the test is to ensure that no hardware dependencies remain between NETCO Production and ESTATE Production. 
+
+
+This test will be conducted by disabling NETCO Production servers only.  NetCo will not be available for testing during this timeframe.
+
+This is does not include EOL or SAP.
+
+Estate systems should not be impacted, and should remain active during the test.  Again, the goal is to identify any estate dependencies on NetCo hardware.  Please report any problems during this timeframe.
+
+What:               Estate Production test with Netco Production hardware offline 
+ 
+Timeframe:      3:00PM Today (01/30), NetCo systems hardware coming down
+                        4:00PM Today (01/30), Estate testing available.  Normal business transactions.
+                      10:00AM Thursday (01/31)  NetCo systems backup for use
+ 
+Request from user community (Estate):
+* For the the user base (of those authorized), to participate by creating the normal transaction data between 4:00pm and 10:00am as above.  
+* We do not want transactions that are destructive to your business, but to follow your normal transactional processing, and to defer if you can to testing during the 4:00pm and 10:00am timeframe.
+For example, if you can test EDI, or a redraft of an invoice, this will assist to ensure it is not using NetCo hardware.
+ 
+Issues during the test, please escalate through your normal channels and please CC Matt Pena and Regan Smith.
+
+Regan Smith 
+Energy Operations Systems 
+Enron Net Works 
+713-853-9291 (wk); 281-850-7551 (cell) 
+
+ 

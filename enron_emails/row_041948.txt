@@ -1,0 +1,13 @@
+
+
+ -----Original Message-----
+From: 	Zipperer, Mike  
+Sent:	Monday, October 29, 2001 9:19 AM
+To:	Schneider, Bryce
+Subject:	Updated NYISO Forecast Comparison Model
+
+I made a couple minor changes, please check and insure that the numbers are valid. I checked them with what's in the database and they match.
+
+Mike
+
+ 

@@ -1,0 +1,15 @@
+The message that you sent was undeliverable to the following:
+	tybettis@pgn.com (user not found)
+	suecowan@pgn.com (user not found)
+	rogerwende@pgn.com (user not found)
+	matthewrichard@pgn.com (user not found)
+	leahoneycutt@pgn.com (user not found)
+
+Possibly truncated original message follows:
+
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=LGANG>
+To: DONNA (E-mail) <donna_garcia@pgn.com>, LEA (E-mail) <leahoneycutt@pgn.com>, Matt (E-mail) <matthewrichard@pgn.com>, Roger (E-mail) <rogerwende@pgn.com>, Sue (E-mail) <suecowan@pgn.com>, Ty (E-mail) <tybettis@pgn.com>
+Date: Friday, March 15, 2002 5:49:47 GMT
+Subject: 

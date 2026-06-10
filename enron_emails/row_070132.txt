@@ -1,0 +1,32 @@
+ 
+ENERGY OPERATIONS
+PRESENTS
+TRADER REPORTS VIEWER
+
+Energy Operations is moving to production with the new Trader Reports Viewer (TRV) website effective July 23, 2001.   
+
+The Viewer's functionality includes:
+
+o	Web based report publishing and viewing for reports and charts
+o	User definable home page with all reports grouped by region for easy access
+o	Capability of directly emailing the publisher of a report with any questions
+o	Comprehensive list of publishers for all reports 
+o	24 x 7 access to the web site 
+o	Report and User level security
+o	Complete audit trail of all user access 
+o	Automatic Email notification to viewers when reports are published
+o	Ability to publish reports with Excel interactivity
+o	All report history is stored in an Oracle database
+
+
+To access the production version of TRV, please click on the following hyperlink:
+
+<http://trv.corp.enron.com/>
+
+** Please note that as of noon today all of the reports in the "old" site, <http://trv.dev.corp.enron.com/> ,  have been copied to the production site's database.  The "trv.dev" site will no longer be published to.
+
+
+Please contact Phillip Love(x37376),  Kam Keiser(x35781), or Hal McKinney(x53707) with any questions.
+
+
+ 

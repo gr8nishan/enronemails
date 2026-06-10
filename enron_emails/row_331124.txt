@@ -1,0 +1,23 @@
+
+The system could not handle sending you the file 'CPR-Desk 2 Desk' that is in the Drop box.
+You can go there directly and see if this will help you.
+
+Russ
+
+----Original Message-----
+From: 	Severson, Russ  
+Sent:	Friday, July 06, 2001 5:33 PM
+To:	Wolfe, Jason
+Cc:	Grant, George
+Subject:	Desk 2 Desk Query
+
+Take a look at this file in O:/Dropbox/Sitara   
+
+[Severson, Russ]  I had to delete the attached file 
+
+You might have to run it though terminal server.
+See if you can use some of the information
+
+Any question, give me a call.
+
+Russ

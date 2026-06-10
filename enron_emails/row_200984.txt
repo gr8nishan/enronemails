@@ -1,0 +1,13 @@
+Hey all... We have set up id's on several new gates and pipelines for Enovate starting April 1, so now we are able to nominate directly from Enovate without going thru Enron North America.    I am trying to be consistent on how we nominate the gas so that when accounting looks at Unify/Sitara and the pipeline/ldc statements everything ties out nicely.   
+
+We had a couple of situations this morning where Peoples (Bob Hayes) and Peoples Energy Services (Jeanette Mendoza) were getting conflicting information as to which Enron entity they should be nominating from.  
+
+For example,   at the beginning of the month we call every counterparty and confirm volumes.  We called Peoples Energy Services and said that Enovate was selling 5,000 to them on deal #695025.  We nominated the gas to Peoples Energy Services for 4/1/01-4/30/01 from Enovate.    When the on call rep at PGLC for the weekend looked at our noms vs. Peoples Energy Services noms,  there was a mismatch due to the upstream counterparty Peoples Energy Services was using.  Therefore Irene had to change Peoples Energy Services nomination.  This was not a huge deal, but it is time consuming and confusing for the ldc reps at PGLC.    Jeanette at Peoples Energy Services called me this morning to say that she had talked to  Paul and that he had told  her that she should be nominating from Enron North America NOT Enovate and that was how they had nominated the gas.    I explained that we had several Enron entities and that Enovate was actually selling the gas to her and that was how we nominated the gas to her on PGLC (this is also how the deals are in both Sitara and Unify).  I also told her that we would make sure and call if that changed and Enron North America sold her gas as well as Enovate.
+
+I was thinking that whenever there is a question on how to nominate your deals  if you would refer your counterparty to either myself or Margie.  Then if we have a question we can go to you.   That way we are in the loop as well and can be proactive in making sure that everyone is nominating from the correct Enron entity and also avoid confusion for everyone in the chain from the supply to the market to the pipe/ldc.  
+
+
+Thanks again!!!  
+
+
+Cora

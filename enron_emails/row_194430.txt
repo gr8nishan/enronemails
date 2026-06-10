@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: John C. Anderson
+Status last changed by: Jill C. Chatterton
+Expense Report Name: Anderson, John  1/31/02
+Report Total: $86.00
+Amount Due Employee: $86.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

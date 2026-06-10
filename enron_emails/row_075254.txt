@@ -1,0 +1,13 @@
+
+
+Start Date: 10/5/01; HourAhead hour: 10;  No ancillary schedules awarded.  No variances detected. 
+
+    LOG MESSAGES:
+
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001100510.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001100510.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001100510.txt is empty.
+ERROR: File O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001100510.txt is empty.
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001100510.txt
+
+Error retrieving HourAhead price data - process continuing...

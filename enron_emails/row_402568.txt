@@ -1,0 +1,56 @@
+FYI...JR
+
+ -----Original Message-----
+From: 	McAuliffe, Bob  
+Sent:	Monday, November 12, 2001 5:54 PM
+To:	Rub, Jenny
+Subject:	FW: Streaming Video Statistics
+
+Jenny,
+
+We had 7,487 total successful connections for Ken Lay's video!
+
+Bob.
+
+ -----Original Message-----
+From: 	Ray, Edward  
+Sent:	Monday, November 12, 2001 5:46 PM
+To:	Clark, Mary; Votaw, Courtney
+Cc:	McAuliffe, Bob; Behney, Chris
+Subject:	Streaming Video Statistics
+
+All,
+
+Here are the statistics from the Ken Lay video we released Friday night. (Stats from 1700 Friday until 1700 today)
+
+City				Connections
+
+Calgary				64
+Chicago				10
+Costa Mesa			23
+Dublin				19
+Houston			3,657
+Hinsdale			12
+London/Europe			949 (There may have been more directly connecting to WebTV)
+New York			2
+New York (Metals)		33
+Omaha				229
+Portland			56
+San Ramon			26
+Toronto				13
+Unknown			2,386 (Unknown city of origin)
+Washington DC			8
+
+
+Total Connections		7,487	
+
+You can view the web server statistics @ http://webtrends.corp.enron.com/specialevent/
+
+FYI - The US vs International sessions will not be accurate in this webtrends
+
+Let me know if you have any further questions.
+
+Edward Ray, MCSE
+Technical Consultant, Web/TS Operations
+Office: (713) 853-6744
+mailto:edward.ray@enron.com

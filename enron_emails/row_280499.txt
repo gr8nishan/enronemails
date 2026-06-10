@@ -1,0 +1,33 @@
+
+---------------------- Forwarded by Cooper Richey/CAL/ECT on 05/01/2001 09:30 AM ---------------------------
+From:	Duong Luu/ENRON@enronXgate on 05/01/2001 08:16 AM CDT
+To:	Cooper Richey/CAL/ECT@ECT
+cc:	Nikolay Kraltchev/ENRON@enronXgate, William Crooks/ENRON@enronXgate 
+Subject:	RE: enpower apps
+
+
+Hello Cooper,
+
+I just granted CRichey, BGreeni & JZuffer access to Day Ahead Hourly Position.
+Currently, Nikolay will enhance this program for SWAP & OPTION. We will notify you
+as soon as it finished.
+
+Thanks,
+dluu
+
+ -----Original Message-----
+From: 	Richey, Cooper  
+Sent:	Thursday, April 26, 2001 6:02 PM
+To:	Luu, Duong
+Subject:	enpower apps
+
+Duong,
+
+just a reminder to enable CRichey and BGreeni to any apps (like day ahead hourly schedule)
+
+also, if you can add swaps to the set of deals that day ahead hourly schedule summarizes, that
+would make it useful here.  
+
+Cooper
+
+

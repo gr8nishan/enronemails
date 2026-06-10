@@ -1,0 +1,11 @@
+An inactive employee, that had you listed as their last supervisor, has invoices that require coding, issue resolution, or approval.  These invoices have been routed to your iPayit inbox because you are listed as the employee's last supervisor.  Please logon to iPayit and take the appropriate action to resolve these invoices.
+
+To launch iPayit, click on the link below:
+http://iPayit.enron.com
+Note:  Your iPayit User ID and Password are your SAP Personnel ID and Password.
+
+First time user?  For iPayit training materials, click on the link below:
+http://sap.enron.com/sap_doclib/user/file_list.asp?cabinet_id=265
+
+Need help?
+Please contact the ISC Call Center at (713) 345-4727.

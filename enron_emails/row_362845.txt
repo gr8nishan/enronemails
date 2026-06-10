@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	In Dallas - Lisa, I left the emergency numbers with my group.  they can forward you the e-mail.
+
+Date:		2/12/2001
+Time:		8:00 AM - 9:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

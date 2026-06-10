@@ -1,0 +1,6 @@
+Check this out. The "Basis Curves" tab has price, interest rate, and basis curve fetch ability. The "GD Curves" tab is currently set up to pull GD settles, but it can pull intra month physical as well. I hope this is what you needed. Thanks.
+
+Scott 
+3-6599
+
+ 

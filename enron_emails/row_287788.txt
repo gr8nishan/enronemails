@@ -1,0 +1,7 @@
+
+	A new version of Preschedule Workspace has been migrated to Stage addressing the 'EDIT' bug of copying workspace.
+
+regards,
+Asem Atta
+x31700
+Enron Net Works

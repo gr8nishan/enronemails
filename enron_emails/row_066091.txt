@@ -1,0 +1,2 @@
+
+All testing was completed.  We were notified by the HotTap Helpdesk there were problems with external TMS customers.  The HotTap support team is working on this issue.  We have confirmed with the ENW Resolution Center that the Exchange servers are up.

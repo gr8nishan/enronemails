@@ -1,0 +1,17 @@
+Attached are the GCP id's set up for the Canadian Gas Books.  These books were received from Brian Gillis in Canada.  
+
+ 
+
+John
+
+ -----Original Message-----
+From: 	Krishnaswamy, Jayant  
+Sent:	Wednesday, February 06, 2002 5:46 PM
+To:	Valdes, John
+Cc:	McKeel, Richard; Stock, Steve; Severson, Russ; Hedstrom, Peggy; Seib, Dianne
+Subject:	Canadian books???
+
+I have heard that the Canadians want to trade tomorrow.
+We would need to create new books for them and set up roles.
+
+Please let us know what has to happen.

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Amy L. Felling Ms.
+Status last changed by:  Automated Administrator
+Expense Report Name: Nov/Dec bills
+Report Total: $180.15
+Amount Due Employee: $180.15
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

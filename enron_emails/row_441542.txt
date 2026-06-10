@@ -1,0 +1,6 @@
+14:49:12 Terminated in error
+14:49:12 		 [8004011D-512-0-0]
+14:49:12 		 The attempt to log on to the Microsoft Exchange Server computer has failed.
+14:49:12 		 Microsoft Exchange Server Information Store
+14:49:12 		 For more information on this failure, click the URL below:
+14:49:12 		 http://www.microsoft.com/support/prodredirect/outlook2000_us.asp?err=8004011d-512-0-0

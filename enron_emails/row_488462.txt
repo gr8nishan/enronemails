@@ -1,0 +1,2 @@
+Here is Staff's first set of data requests to the California Generator  Group.
+ - datarequest 1 to calgen-tranen.wpd 

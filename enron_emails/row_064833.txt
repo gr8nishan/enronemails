@@ -1,0 +1,18 @@
+The New Forward Obligations Report is now in production.
+This report can pull from Scheduling and Term (for desk to desk deals).
+Please let me know if you have any questions.
+
+ -----Original Message-----
+From: 	Pate, Brett  
+Sent:	Wednesday, June 13, 2001 1:17 PM
+To:	Bentley, Corry; Dunton, Heather; Symes, Kate; Semperger, Cara
+Cc:	Martin, Karen
+Subject:	Forward Obligation
+
+FYI, Forward Obligation ver. 3.1.0.40 has been moved to Production.
+
+Thanks,
+
+Brett Pate
+Enpower QA
+713-345-2534

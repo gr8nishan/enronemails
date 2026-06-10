@@ -1,0 +1,1 @@
+You may need to hit the "Refresh Booklist" button on the QueryPage tab in you hedgestrips. A lot of the hedgestrip refer to a East1 book in the QueryPage tab.

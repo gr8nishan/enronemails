@@ -1,0 +1,12 @@
+Here is the turbine long description, as approved by ENA legal.
+
+ 
+
+We also want to include the word "used" in the short description.  
+
+CTG Call Option (product type)  
+Used GT11N1 (description)      
+2 X 77 MW (quantity.... this is assumed to be the quantity of one contract, not the number of options)    
+$35 MM  (strike)             
+30 days (term)                    
+$450 k (premium)

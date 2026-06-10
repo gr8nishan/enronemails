@@ -1,0 +1,35 @@
+See below for PJM West market trial results.
+
+ -----Original Message-----
+From: 	owner-pjm-emc@pjm.com@ENRON <mailto:owner-pjm-emc@pjm.com@ENRON>   On Behalf Of filipov@pjm.com <mailto:filipov@pjm.com>
+Sent:	Thursday, November 29, 2001 10:33 AM
+To:	pjm-emc@pjm.com <mailto:pjm-emc@pjm.com>
+Subject:	pjm-emc FW: PJM West Day Ahead Market Trials - Results
+
+The following message has been posted to the PJM Energy Market Committee
+Mailing List (pjm-emc):
+
+Dear Members,
+
+> Thank you all for participating in the day ahead PJM West Market Trials.
+>
+> The Day Ahead Market results for each of the trial days are available in CSV
+> file format on the PJM Website.  To view and download these files, please go
+> to <http://www.pjm.com/custinfo/west/pjm_west.htm>.
+>
+>
+> Lynn Marie Horning
+> Market Development Dept
+> PJM Interconnection, L.L.C.
+> horning@pjm.com <mailto:horning@pjm.com>
+> Direct:	610-666-4714
+> Fax:	610-666-4282
+>
+
+Opinions expressed in this e-mail are those of the originating sender, not
+those of the PJM Interconnection, L.L.C.
+
+To unsubscribe from this list, send an e-mail to majordomo@majordomo.pjm.com <mailto:majordomo@majordomo.pjm.com>
+containing only the following line in the body of the e-mail:
+
+     unsubscribe pjm-emc

@@ -1,0 +1,8 @@
+Meeting Objective:
+
+We will scope new requirements for position manager to provide functionality for other commodities (gas, coal).  In addition, we will discuss the potential combining of CPM and Curve Manager functionalities.  Please let me know if you have further questions.
+
+Thank you. 
+
+Debra
+X31657

@@ -1,0 +1,10 @@
+System Outage Notification
+Outage Description:
+All SAP systems (including Financial, Human Resources, iBUYit, iPAYit systems) will be shutdown for maintenance purposes. 
+Date & Time of Outage: 
+Outage Commences: December 2, 2001 @ 5:00pm CST
+Outage Ends: December 3, 2001 @ 1:00am CST
+Contacts:
+Contact:	Contact Information:	
+ISC Customer Care 	713-345-4727	
+		

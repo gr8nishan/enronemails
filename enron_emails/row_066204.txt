@@ -1,0 +1,5 @@
+
+
+All testing was completed, but we were notified by the TMS On-Call that they are looking into some problems with TMS.  They will update us as they have more information.   We have confirmed with the ENW Resolution Center that the Exchange servers are up. 
+
+

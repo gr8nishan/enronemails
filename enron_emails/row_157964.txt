@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Doctor appt and tests
+
+Date:		9/15/2000
+Time:		8:00 AM - 10:30 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

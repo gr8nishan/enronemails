@@ -1,0 +1,9 @@
+To add the printers here on 4,
+
+Go to START
+
+Go to RUN
+
+Enter:  \\nahou-psecs01v <file://\\nahou-psecs01v>
+
+ 

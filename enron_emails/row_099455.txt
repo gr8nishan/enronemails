@@ -1,0 +1,25 @@
+Todd,
+
+I assumed that the "new position value" is what will be allocated to the Site Profile Desk, right?
+
+Thanks,
+Kenny H.
+
+
+
+
+
+
+Todd Busby@ENRON
+07/19/2001 08:35 AM
+To:	Chris Stokley/ENRON@enronXgate, Kenny Ha/HOU/EES@EES, Anthony Dayao/HOU/EES@EES, Todd Taylor/HOU/EES@EES, Scott Mills/HOU/EES@EES
+cc:	 
+Subject:	the answer follows...
+
+OK.  I figured it out.  The problem with our analysis yesterday was that we were not capturing the value of the incremental volumes at current curves.  In effect, we have new volumes which need to be valued against the current curves for the first time.  Yesterday, we were valuing the new volumes at prior day curves.  This is WRONG.  The spreadsheet I have attached shows the new rules...
+
+
+ 
+
+T
+

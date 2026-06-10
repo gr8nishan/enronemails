@@ -1,0 +1,7 @@
+
+
+Start Date: 10/16/01; HourAhead hour: 18;  HourAhead schedule download failed. Manual intervention required.
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001101618.txt

@@ -1,0 +1,24 @@
+A recall has been added/changed for Offer No.  33941.  The Recall Method
+associated with the Offer is YR - PERMANENT RECALL, NO REPUT
+The Service Requester for releasing contract 67811 OPT
+is 006824 CALP                                    .
+The Service Requester for assignment contract 71451 OPT
+is 001100 Enron North America Corp.               .
+The recall is for the time period 2002-03-20 through 2002-03-31.
+The Recall Type is PTOT - PERMANENT TOTAL RECALL
+
+
+The following Location Information reflects the recall:
+
+          Location       Loc Type       Recall Qty-Loc MDQ
+
+          833469            D                   0000040000
+          801               R                   0000040000
+
+
+
+
+
+
+
+This document was created by TCO0401  in the DB2P subsystem in TRANS ID SMI0, program ATD4004

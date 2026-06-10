@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Greg Whalley, Enron Wholesale Srvcs - fx ctr
+
+Date:		2/1/2001
+Time:		2:00 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

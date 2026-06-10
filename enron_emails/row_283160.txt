@@ -1,0 +1,2 @@
+ 
+When the prompt comes up asking for a password, click "Read Only".  Thanks!

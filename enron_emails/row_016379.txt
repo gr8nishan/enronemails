@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Therese A. Candella
+Status last changed by:  Automated Administrator
+Expense Report Name: GMAT Expenses
+Report Total: $700.00
+Amount Due Employee: $700.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

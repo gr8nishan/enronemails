@@ -1,0 +1,22 @@
+Please note that the issues we observed on 10/23 when copy and paste values from Excel to Curve Manager has been resolved now.  
+
+In case you didn't realize what the issue was:  we couldn't copy more than 12 prices at a time from Excel to Curve Manager.
+
+Please let Risk know if your curve manager is still not working.
+
+Thanks,
+Fran
+
+
+
+ -----Original Message-----
+From: 	Govindasamy, Sivakumar  
+Sent:	Wednesday, October 24, 2001 3:02 PM
+To:	Chang, Fran; Dunton, Heather; Law, Samantha; Postlethwaite, John
+Cc:	Lee, Norman; Balasundaram, Arun; Ramakotti, Anand
+Subject:	Pasting issue on 6*8 Price Column
+
+We have resolved the pasting issue on 6*8 Price column. Now, user should able to  paste the values. Please re-login to Enpower system. 
+If you have any questions, please call me at x57926.
+
+-Shiva

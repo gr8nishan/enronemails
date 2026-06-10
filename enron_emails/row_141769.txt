@@ -1,0 +1,47 @@
+Scott and Daivd, I sent this to Chance as well. Look at it and let me know if you have any questions.
+
+Thanks 
+Joe
+
+ -----Original Message-----
+From: 	Parks, Joe  
+Sent:	Tuesday, March 26, 2002 8:58 AM
+To:	Rabon, Chance
+Subject:	Give Me call after you look at this.
+
+Chance, take a look at this file it will give you an ideal of what formate we are looking for on a consolidated report. We need the info non-PVed. Also, the oxy Info needs to be seperated.
+Info we need is:
+
+Wholesale Financial                                 
+Price
+Basis
+Nymex Equiv.
+Index
+
+Wholesale Physical 
+Price
+Basis
+Nymex Equiv.
+Index
+
+EES Financial                                 
+Price
+Basis
+Nymex Equiv.
+Index
+
+EES Physical 
+Price
+Basis
+Nymex Equiv.
+Index
+
+
+
+ -----Original Message-----
+From: 	Garza, Maria  
+Sent:	Tuesday, March 26, 2002 8:37 AM
+To:	Parks, Joe
+Subject:	spreadsheet request
+
+ 

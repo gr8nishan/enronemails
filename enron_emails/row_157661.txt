@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Team Leader Mtg. Conference room EB4102
+
+Date:		5/29/2001
+Time:		2:30 PM - 3:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,22 @@
+See new function below:
+
+ -----Original Message-----
+From: 	Govindasamy, Sivakumar  
+Sent:	Monday, September 24, 2001 8:20 AM
+To:	Postlethwaite, John; Dunton, Heather; Law, Samantha; Warner, Nicholas; Chang, Fran; Chen, Hai; Vinson, Donald Wayne
+Cc:	Yang, Zhiyun; Balasundaram, Arun; Lee, Norman; Zheng, Min; Ramakotti, Anand
+Subject:	New Version of Curve and Position Manager (V 2.1.0.14)
+
+Hi All
+
+We have new version of Curve and Position Manager system in Production. To get the new version, please close Enpower Launch pad and region.
+
+Feature added.
+
+Functional Description. - You can set dependencies for Price, Daily Volatility, Monthly Volatility and Weekend Price (Sat, Sun) Curves.
+
+Working Method - The Dependency Screen has a facility to select multiple dependency offsets in one button click. For example, if you want to get Price and Daily Volatility Curve dependencies both at the same time, please select Region, Dependent Region and also select PRICE check box and DAILY VOLATILITY check box then click on Get Dependency List button. You will see the results, If dependencies are already defined for the given condition.
+
+For further queries, Please feel free to call me at X57926.
+
+-Shiva

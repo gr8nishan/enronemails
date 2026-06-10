@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Meet w/Mary Solmonson RE: MATRIX  eb2129
+
+Date:		12/15/2000
+Time:		4:00 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

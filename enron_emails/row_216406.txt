@@ -1,0 +1,21 @@
+Marcus,
+
+Can you review the attached index for Joe Stepenovitch.  He trades Balance of the Day products.  Let me know if you need additional information.
+
+Thanks,
+
+Melba
+ISO NY ZA (BOD) Peak
+ISO NY Z-A
+The Floating Price during a Determination Period shall be the average of the hourly day-ahead prices listed in the Index for electricity delivered during Peak hours on each Delivery Day during the applicable Determination Period.  The Floating Price for each Determination Period shall be calculated utilizing the hourly clearing prices published by the New York Independent System Operator on its official web site currently located at http://mis.nyiso.com/public/P-4Alist.htm, or any successor thereto, under the headings "Time Weighted/Integrated Real Time LBMP"  (the "Index").
+
+ -----Original Message-----
+From: 	Stepenovitch, Joe  
+Sent:	Tuesday, June 05, 2001 11:20 AM
+To:	Lozano, Melba
+Subject:	NY ZONE A
+
+Time Weighted/Integrated Real Time LBMP  Zonal <http://mis.nyiso.com/public/P-4Alist.htm>
+
+
+<Embedded Picture (Metafile)>

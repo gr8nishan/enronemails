@@ -1,0 +1,20 @@
+
+
+				WHO:		Enron
+
+				WHAT:		Happy Hour for John Suarez
+
+				WHEN:		Today at 5pm
+
+				WHERE:	The Front Porch
+						217 Gray St.
+						(713) 571-9571
+
+				WHY:		Today is John's last day at EBS.
+
+
+
+
+
+
+This is NOT an Enron-sponsored event.		

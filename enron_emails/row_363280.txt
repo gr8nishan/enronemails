@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Portland - arrive 7:46 p.m.
+
+Date:		8/2/2000
+Time:		5:32 PM - 9:32 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

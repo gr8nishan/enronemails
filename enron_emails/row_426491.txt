@@ -1,0 +1,15 @@
+
+Return Receipt
+
+    Your      EnronOnline Documents
+    document
+    :
+
+    was       Azam H Aziz/NY/NA/ShS
+    received
+    by:
+
+    at:       12/11/2001 06:31:18 PM
+
+
+

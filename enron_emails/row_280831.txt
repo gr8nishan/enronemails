@@ -1,0 +1,25 @@
+
+
+Cornelia Schratz wrote:
+>
+> Dear all,
+> I want to increase the memory of R (it is to small for my large data set).
+> However I find only instructions for UNIX. Could somebody write me how to
+> increase the memory for R running on WinNT, please?
+
+See the "R for Windows FAQ", section 2.4, or ?Memory:
+
+"(On Windows the --max-mem-size option sets the maximum memory
+allocation: it has a minimum allowed value of 10M. This is intended to
+catch attempts to allocate excessive amounts of memory which may cause
+other processes to run out of resources. The default is the smaller of
+the amount of physical RAM in the machine and 256Mb. See also
+memory.limit.)"
+
+
+Uwe
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+r-help mailing list -- Read http://www.ci.tuwien.ac.at/~hornik/R/R-FAQ.html
+Send "info", "help", or "[un]subscribe"
+(in the "body", not the subject !)  To: r-help-request@stat.math.ethz.ch
+_._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._

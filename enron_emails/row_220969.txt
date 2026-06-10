@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Roderick J. Hayslett
+Status last changed by:  Automated Administrator
+Expense Report Name: Rod Hayslett
+Report Total: $2,407.51
+Amount Due Employee: $2,407.51
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

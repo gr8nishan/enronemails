@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: James D. Steffes
+Status last changed by:  Automated Administrator
+Expense Report Name: JSteffes Cellular Bill 10/19 - 11/18
+Report Total: $176.66
+Amount Due Employee: $176.66
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

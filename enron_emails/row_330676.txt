@@ -1,0 +1,11 @@
+Please verify that you have the following from your start menu and can access the database:
+Menu Option: Unify Gas-Power Stage (it should be close to your Unify2k Gas-Power MSSQL STAGE option)
+Server : SYB OFFSET Gas Stage
+New Password: houston (passwords have been reset)
+
+Please contact Jill Hopson (x5-4839) or myself (x3-9974) by 10:30 a.m., if you have issues.
+
+
+Georgia Ward
+ENW - Development Support - QA
+(713)853-9974

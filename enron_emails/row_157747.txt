@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	A/R & Imbalance Status Alice Johnson & Esther Dasilva
+
+Date:		11/30/2000
+Time:		3:00 PM - 4:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

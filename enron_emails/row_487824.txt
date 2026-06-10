@@ -1,0 +1,3 @@
+The Power Deal Ticket report and the Weekly Gas report have been combined into one file.  The first tab is the Power Deal Ticket information.  The second tab summarizes last week's gas transactions and the third tab lists the gas transaction details.  
+
+ 

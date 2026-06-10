@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: James B. Fallon
+Status last changed by:  Automated Administrator
+Expense Report Name: Jim Fallon AE 11-23-01
+Report Total: $952.40
+Amount Due Employee: $952.40
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

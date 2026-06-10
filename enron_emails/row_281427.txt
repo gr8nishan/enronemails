@@ -1,0 +1,9 @@
+Company: 002909     Arng: 37861-00167     Eff Date: 2001-06-01
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     9,681                 9,400
+Working                       9,681                 9,400
+Capacity Allocation               0                     0  CCD
+Confirmed                         0                     0

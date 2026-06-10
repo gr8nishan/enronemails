@@ -1,0 +1,16 @@
+have you had a chance to outline the requirements?
+---------------------- Forwarded by Preston Ochsner/HOU/EES on 08/01/2001 01:46 PM ---------------------------
+
+Preston Ochsner
+07/24/2001 05:36 PM
+
+
+To:	Chris Stokley/ENRON@enronXgate, Murray P ONeil/ENRON@enronXgate
+cc:	Jeffrey Miller/Enron@EnronXGate 
+Subject:	ERCOT settlements protocol
+
+as promised. 
+
+once you've had time to digest, let me know what you think our IT requirements will be to set up the Access database
+
+ 

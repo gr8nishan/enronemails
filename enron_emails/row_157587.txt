@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Omaha/Des Moines Merger Pam C, Jodie F, Randy B, Jerry W. To meet in your office Ava
+
+Date:		12/20/2000
+Time:		11:00 AM - 12:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

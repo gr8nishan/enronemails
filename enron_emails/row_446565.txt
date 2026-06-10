@@ -1,0 +1,21 @@
+The following servers will be coming down, please see below for more details and scheduled times:
+
+
+-------------------------------------------------------------
+          SYSTEM OUTAGE NOTIFICATION      
+-------------------------------------------------------------
+FOR:   iPayit
+
+Outage Start: (CST) 11/2/2001 at 5:00:00 PM
+
+Outage End: (CST) 11/3/2001 at 5:00:00 PM
+
+Outage Abstract:  System upgrade
+
+Outage Description: System upgrade
+
+Outage Implication: no access during outage
+
+Contact Name:  Tom Price  713 548 6021  or Matthew Childress  713 443 5469
+
+If you have comments or questions, please call us at 713-345-4SAP (4727)

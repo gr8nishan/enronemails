@@ -1,0 +1,26 @@
+
+
+Nicole Mendez
+
+
+
+ -----Original Message-----
+From: 	Manguba, Jimmy  
+Sent:	Friday, February 23, 2001 11:38 AM
+To:	Stokes, Cindy; Ingram, Renee; Mendez, Nicole; Lunz, Lisa; Wackerle, Donna
+Cc:	Aune, Stacey; Armstrong, James; Cernosek, Frank
+Subject:	Please send this file to all your respective users
+
+Win2000 problem (not my fault)
+
+Symptoms: 	1. Sluggish performance in any Microsoft Office product.
+		2. When using the SAVE AS feature ... Users typing is faster than the computer.
+
+Workaround:	Double-click the file attached ... save to disk and execute the file.
+		
+		 
+Status:		Microsoft has confirmed this to be a problem with Enrons network structure.  No ETA.
+
+FYI:		Everytime a file, such as a spreadsheet or document, is open it is stored to a folder on the H:\ drive as a shortcut.  Eventually this folder is overwhelmed with shortcuts and thus causing the problem.  
+
+Please note: 	This is only for EB24 users and friends.

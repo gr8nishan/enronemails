@@ -1,0 +1,41 @@
+Columns A-E are the exact names and their risk type.  Column G-H will be the mappings for the gas daily mappings.
+
+If you can wait until the morning, I will have a more complete list for you.  We have made a few changes.
+
+I will send it ASAP.
+
+Thanks
+
+Kam
+
+ -----Original Message-----
+From: 	Lim, Francis S.  
+Sent:	Monday, January 14, 2002 4:12 PM
+To:	Keiser, Kam
+Subject:	FW: Netco curves
+
+I forgot to attached the excel spreadsheet.
+
+
+ -----Original Message-----
+From: 	Wei, Zhiyong  
+Sent:	Monday, January 14, 2002 4:03 PM
+To:	Lim, Francis S.
+Subject:	FW: Netco curves
+
+
+
+ -----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Thursday, January 10, 2002 10:22 AM
+To:	Wei, Zhiyong
+Subject:	Netco curves
+
+Z,
+
+This is a list of the curves we will be using in Netco.  We may have some additional curves to add to this list but I wanted to get you something to start with.
+
+Thanks
+
+KK
+ << File: Netco Curves.xls >> 

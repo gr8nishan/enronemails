@@ -1,0 +1,14 @@
+The Approval status has changed on the following report:
+
+Status last changed by: Alan Perry
+Expense Report Name: 2001 May
+Report Total: $4,943.17
+Amount Due Employee: $4,943.17
+Amount Approved: $4,943.17
+Amount Paid: $0.00
+Approval Status: Accounting Review
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

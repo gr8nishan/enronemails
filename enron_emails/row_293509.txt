@@ -1,0 +1,11 @@
+East	-100		
+Texas	-800		
+West	160		
+Central	400		
+Fin	0		
+East Power	4750		
+Total	4410		
+			
+Looked over EOL activity, have not been able to sort everything out, however looks as if they traded volume.
+
+Frank

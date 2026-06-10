@@ -1,0 +1,18 @@
+ 
+-----Original Message-----
+From: Sulistio, Franky 
+Sent: Thursday, December 13, 2001 1:13 PM
+To: Gaskill, Chris
+Cc: Dronet, David
+Subject: RE: gas fundy network folders
+
+
+Chris,
+ 
+The followings are the folders that we use in the network drive for all existing applications.
+ 
+O:\Fundy_Ops\          - Gas Fundy documents and webcontent
+O:\GasHarvesting     - Jaguar Data Harvesting folders
+O:\gasplasma            - EOL Realtime configuration file for the Plasma Screen.
+O:\WebContent         - web content for commodity fundamentals site.
+ 

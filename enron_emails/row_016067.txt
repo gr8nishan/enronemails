@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Zimin  . Lu
+Status last changed by:  Automated Administrator
+Expense Report Name: Trip to New Orleans, LA
+Report Total: $104.75
+Amount Due Employee: $104.75
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

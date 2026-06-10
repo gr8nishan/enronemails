@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	PRC---Smoothing - Hyatt Regency IAH Suite 318 (3rd flr) Lunch 11:30 
+
+Date:		7/6/2000
+Time:		8:30 AM - 5:00 PM (Central Standard Time)
+
+Detailed Description:

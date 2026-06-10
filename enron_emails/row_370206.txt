@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Michael T. Olsen
+Status last changed by:  Automated Administrator
+Expense Report Name: Nov Cellular Expense
+Report Total: $59.30
+Amount Due Employee: $59.30
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

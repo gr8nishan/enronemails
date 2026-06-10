@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Kevin P. Hannon
+Status last changed by:  Automated Administrator
+Expense Report Name: New York and London Trips
+Report Total: $15,986.78
+Amount Due Employee: $15,986.78
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

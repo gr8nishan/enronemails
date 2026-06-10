@@ -1,0 +1,40 @@
+<html>
+
+<head>
+<title>5.85% Fixed Rate</title>
+</head>
+
+<body>
+
+<table border="1" width="68%" bordercolor="#008000" bordercolorlight="#000080"
+bordercolordark="#0000FF">
+  <tr>
+    <td width="100%"><p align="center"><font face="Arial Black" color="#FF0000"><big><big><big>5.85%
+      Fixed Rate</big></big></big></font></p>
+    <p align="center"><font face="Arial Black" color="#008040"><img
+    src="http://www.domainstop.org/mort/invest/manmoney.jpg" width="120" height="180"
+    alt="1-log.jpg"></font>
+    <font face="Arial" color="#000080">
+    <br>
+    </font>
+      <p align="center"><b><font face="arial" size="6" color="#FF0000">Rates
+      Have Fallen Again!!!</font></b></p>
+      <p align="center"><b><font face="arial" size="5" color="#0000FF">DO NOT
+      MISS OUT!!</font></b></p>
+      <p align="center"><b><font size="4" face="arial" color="#000080">LET BANKS
+      COMPETE FOR YOUR BUSINESS!!!</font></b></p>
+      <p align="center"><b><font size="4" face="arial" color="#000080">ALL
+      CREDIT WELCOME</font></p>
+      </b>
+    <p align="center"><font face="Arial" color="#000080">
+    <strong><a href="http://www.networkpride.net/mort-a/" target="_blank">CLICK HERE FOR MORE INFO</a>
+    </strong></font>
+    <p align="center">&nbsp;</td>
+  </tr>
+</table>
+
+<p>&nbsp;</p>
+</body>
+</html>
+
+

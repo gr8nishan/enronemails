@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Harry J. Kingerski Mr
+Status last changed by:  Automated Administrator
+Expense Report Name: HK102501
+Report Total: $880.95
+Amount Due Employee: $880.95
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

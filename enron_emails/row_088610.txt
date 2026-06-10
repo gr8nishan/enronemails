@@ -1,0 +1,7 @@
+Please copy the attached exe to C:\Program Files\SO2Report\.
+This will fix the problem with the headers and footers.
+
+ 
+
+Thanks
+Wade

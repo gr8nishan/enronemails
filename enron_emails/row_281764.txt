@@ -1,0 +1,10 @@
+Company: 002909     Arng: 63115-00057     Eff Date: 2001-10-30    0003
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     6,745                 6,549
+Working                       6,745                 6,549
+Capacity Allocation           5,145                 4,996  CCD
+Confirmed                     5,145                 4,996
+

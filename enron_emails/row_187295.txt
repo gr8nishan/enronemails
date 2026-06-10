@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: OU recruiting 9/27/01
+Report Total: $303.21
+Amount Due Employee: $303.21
+Amount Approved: $303.21
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: Processed
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

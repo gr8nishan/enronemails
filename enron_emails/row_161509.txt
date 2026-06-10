@@ -1,0 +1,5 @@
+SHIPPER:		WTG Gas Marketing, Inc.
+CONTRACT:		27420
+TERM:			02/01/01 thru 11/30/01
+REC. PT/VOLUME:	POI 58647 (Panhandle Pool) 1,932 Dth/d
+DEL. PT/VOLUME:	POI 16540 (West Tx Gas/TW Winkler West Texas) 1,932 Dth/d

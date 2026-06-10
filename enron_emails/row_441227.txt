@@ -1,0 +1,31 @@
+Rick. Can you pass to Jim. I have had return messages for him all week.
+---------------------- Forwarded by Jose Bestard/ENRON_DEVELOPMENT on 09/06/2001 07:07 PM ---------------------------
+
+Delivery Failure Report
+Your document:	Canovas and Maurer	
+was not delivered to:	James Steffes/Enron@EnronXGate	
+because:	Invalid/unknown recipient [MAPI Reason Code: 1, MAPI Diagnostic Code 1]	
+
+
+What should you do?
+You can resend the undeliverable document to the recipients listed above by choosing the Resend button or the Resend command on the Actions menu.  
+Once you have resent the document you may delete this Delivery Failure Report.
+If resending the document is not successful you will receive a new failure report
+Unless you receive other Delivery Failure Reports, the document was successfully delivered to all other recipients.
+
+
+NAHOU-MSCNX02-LME-NOTES/NA/ENRON, NAHOU-LNINT01/Enron, ENE-NS03/Enron, EI-NHUB01/ENRON_DEVELOPMENT, EI-NMAIL02/ENRON_DEVELOPMENT
+
+________________________
+
+
+To:	James Steffes/Enron@EnronXGate
+cc:	
+From:	Jose Bestard/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT
+Date:	09/06/2001 12:55:17 PM
+Subject:	Canovas and Maurer
+
+Jim. Print to discuss with Canovas and Maurer
+  
+
+Jose

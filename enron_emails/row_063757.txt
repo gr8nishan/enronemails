@@ -1,0 +1,13 @@
+Dear all:
+
+Please note that a new west tot file has been created by IT (and tested out by Risk) per Sean Crandall's request.  Specifically, starting from today, you will be able to view transmission positions seperately from other positions.  
+
+How? - In each of the position tab in "West tot belden2" file, you will see "CatCd" as a choice in the selection bar for the pivot table.  Select  "TRANS" and your desk/book, then all the transmission delta positions will be pulled into the position table.  
+
+Where? - The file "West tot belden2" is saved in M:\power2\Cuve\New_sys\Data.
+
+While we are releasing all our transmission deals in the evaluation/PortCalc, hope this new feature will be helpful.  Please continue to give us your feedback.
+
+Thanks,
+Fran 
+503.464.7973

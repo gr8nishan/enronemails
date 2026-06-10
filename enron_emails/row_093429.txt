@@ -1,0 +1,15 @@
+
+Return Receipt
+                                                                           
+    Your      broker quotes                                                
+    document                                                               
+    :                                                                      
+                                                                           
+    was       Mark Allan Smith/US/ABAS/PwC                                 
+    received                                                               
+    by:                                                                    
+                                                                           
+    at:       01/16/2002 10:32:14 AM CST                                   
+                                                                           
+
+

@@ -1,0 +1,6 @@
+Presto 	(2300)
+Texas 	800
+West 	870
+East	2400
+Central 	(400)
+Arnold 	Bot, couldn't comment market moving

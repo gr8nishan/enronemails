@@ -1,0 +1,5 @@
+Their is a new version of the financial reports database.  
+
+It is at: o:/erms/1intra/financialsdb
+
+Their is only one version now.

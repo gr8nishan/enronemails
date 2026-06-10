@@ -1,0 +1,5 @@
+Inventory summaries for both MGL and MGMCC as of May 31, 2000 have been 
+posted in S\Mg\Capital
+
+MGL Inventory.xls
+MGMCC Inventory.xls

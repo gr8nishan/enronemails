@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Future State discussion EB4102 Lunch will be provided attendees:  J. White, L. Blair, R. Dietz, S.January, S. Nacey
+
+Date:		1/19/2001
+Time:		12:00 PM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

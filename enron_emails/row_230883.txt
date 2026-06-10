@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: MEH 9.07.01 - Brazil & Miscellaneous
+Report Total: $6,760.15
+Amount Due Employee: $6,760.15
+Amount Approved: $6,760.15
+Amount Paid: $6,760.15
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

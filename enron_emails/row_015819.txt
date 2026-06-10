@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Robert R. Lee
+Status last changed by:  Automated Administrator
+Expense Report Name: Bob Lee 6-5-01
+Report Total: $39.00
+Amount Due Employee: $39.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

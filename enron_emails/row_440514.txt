@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Paul J. Kaufman
+Status last changed by:  Automated Administrator
+Expense Report Name: PJK112101
+Report Total: $3,192.43
+Amount Due Employee: $3,192.43
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

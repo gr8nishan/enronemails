@@ -1,0 +1,68 @@
+
+
+Start Date: 12/15/01; HourAhead hour: 24;  No ancillary schedules awarded.  Variances detected.
+Variances detected in Energy Import/Export schedule. 
+Variances detected in Load schedule. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001121524.txt
+
+---- Energy Import/Export Schedule ----
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  SC_ID: ECTstCA
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  TIE_POINT: PVERDE_5_DEVERS
+  INTERCHG_ID: ENRJ_CISO_5001
+  ENGY_TYPE: FIRM
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  SC_ID: ECTstCA
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  TIE_POINT: MALIN_5_RNDMTN
+  INTERCHG_ID: ENRJ_CISO_3001
+  ENGY_TYPE: FIRM
+
+
+
+---- Load Schedule ----
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  LOAD_ID: PGE4
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  SC_ID: ENRJ
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  LOAD_ID: SCE1
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  SC_ID: ENRJ
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  LOAD_ID: PGE1
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  SC_ID: ENRJ
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  LOAD_ID: PGE2
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  SC_ID: ENRJ
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  LOAD_ID: PGE3
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  SC_ID: ENRJ
++++ Hour 24 - bad data from ISO.
+  TRANS_TYPE: FINAL
+  LOAD_ID: SDG1
+  MKT_TYPE: 2
+  TRANS_DATE: 12/15/01
+  SC_ID: ENRJ
+

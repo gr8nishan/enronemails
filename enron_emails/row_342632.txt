@@ -1,0 +1,22 @@
+this person does not report to me.
+
+ -----Original Message-----
+From: 	ARSystem <ARSystem@mailman.enron.com>@ENRON [mailto:IMCEANOTES-ARSystem+20+3CARSystem+40mailman+2Eenron+2Ecom+3E+40ENRON@ENRON.com] 
+Sent:	Tuesday, July 03, 2001 5:26 PM
+To:	Mckay, Jonathan
+Subject:	Your Approval is Overdue: Access Request for fabian.taylor@enron.com
+
+This request has been pending your approval for  3 days.  Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000043773&Page=Approval to review and act upon this request.
+
+
+
+
+
+Request ID          : 000000000043773
+Request Create Date : 6/29/01 3:33:30 PM
+Requested For       : fabian.taylor@enron.com
+Resource Name       : EOL Canada Backoffice Product Data Manager
+Resource Type       : Applications
+
+
+

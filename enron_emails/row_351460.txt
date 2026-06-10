@@ -1,0 +1,18 @@
+
+TTotten@nyiso.com writes to the NYISO_TECH_EXCHANGE Discussion List:
+
+The NYISO isn't reserving any hours in the August 18, 2001
+Real-Time Market. The following hours are reserved per
+ECA20010608B to verify prices:
+
+HQ:   0-1, 7, 13-15, 22, and 23
+NE:   0-1, 7, 13 and 23
+OH:   0-1, 7, 13 and 23
+PJM:  0-1, 7, 13 and 23
+
+Prices in the August 19, 2001 Day-Ahead Market are correct.
+
+This e-mail information is a copy of the official posting which can be
+found at the following address on our website:
+http://mis.nyiso.com/public/htm/OperMessages/CurrentOperMessages.htm#mm
+

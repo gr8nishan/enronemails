@@ -1,0 +1,25 @@
+FLOOD WARNING TEST TEST TEST
+NATIONAL WEATHER SERVICE ANCHORAGE AK
+10 AM ADT TUE MAY 08 2001
+
+FLOOD WARNING TRANSMISSION TEST
+
+AKRFC
+NNNN
+
+[ANCFLWANC/989345394]
+
+EDIS-05-08-01 1109 PDT
+
+
+---------------------------------------------------------
+To update or terminate your subscription to this email service
+visit our webpage at http://www.incident.com/edismail.html.
+
+EDIS is operated by the Governor's Office of Emergency Services,
+State of California. This email relay is offered by incident.com
+as a public service. Because of the complexity of this system and
+its dependence on other systems, we cannot be responsible for
+delays or failures in transmission.
+---------------------------------------------------------
+

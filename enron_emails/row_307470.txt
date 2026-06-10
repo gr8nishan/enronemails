@@ -1,0 +1,9 @@
+Today's figures are as follows:
+
+	Transactions		=	5,866
+	Counterparties		=	302
+	# of Users Transacting	=	1,156
+
+This compares to 5,405 on October 2, which was a Tuesday.  All expected counterparties were transacting at normal levels.
+
+Eric

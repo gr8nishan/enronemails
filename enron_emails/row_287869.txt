@@ -1,0 +1,16 @@
+Corry,
+
+Asem is out today.  I have Vish looking into it.
+
+Will
+
+ -----Original Message-----
+From: 	Bentley, Corry  
+Sent:	Wednesday, September 12, 2001 10:00 AM
+To:	Atta, Asem
+Cc:	Smith, Will; Semperger, Cara
+Subject:	
+
+Will,
+In the test today for PSW, PSC all of the same issues/problems we discussed before aer present except for one.  The "west" confirmations DID NOT show up in the query with the "east" deals.  That helps a great deal on the Confirmation side.
+CB

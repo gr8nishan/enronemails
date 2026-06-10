@@ -1,0 +1,34 @@
+Casey:
+
+	I made the migration request for both Estate and Netco.
+
+Regards,
+Bill x53492
+
+ -----Original Message-----
+From: 	Evans, Casey  
+Sent:	Tuesday, January 08, 2002 8:46 AM
+To:	Lee, Norman; Crooks, William
+Cc:	Nommensen, Dave; White, Stacey W.; Postlethwaite, John
+Subject:	RE: Decommissioning of EnPower Stage  ( pwrtestp) Database.
+
+We need to ensure that the Fin Liq application in stage is moved to production before stage is shut down!!
+
+Thanks!
+Casey
+
+ -----Original Message-----
+From: 	Lee, Norman  
+Sent:	Monday, January  7, 2002 2:22 PM
+To:	White, Stacey W.; Evans, Casey; Postlethwaite, John; Reeves, Kathy
+Cc:	Nommensen, Dave; Luu, Duong; Crooks, William; Yang, Zhiyun; Balasundaram, Arun; Govindasamy, Sivakumar; Zheng, Min
+Subject:	Decommissioning of EnPower Stage  ( pwrtestp) Database.
+
+Dear All,
+
+	We are going to forever shutdown ( destroy) the EnPower Stage ( pwrtestp ) database in the near future, and would like to confirm if there is anything that should be saved or copied to another database. Please let us know.
+
+	Thanks,
+
+
+Norman.

@@ -1,0 +1,21 @@
+
+
+
+
+Dear MARY,
+
+
+Your enrollment status has been changed from 'Wait Listed' to 
+'Enrolled' for the following course:
+
+
+Course Title    : Basics of Risk Management
+Course Code     : RISK100-111501
+Course Type     : Instructor Led Course
+
+
+Starting Date   : Nov 15, 2001 8:00 AM
+Ending Date     : Nov 16, 2001 12:00 PM
+
+
+Thank you.

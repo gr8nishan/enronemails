@@ -1,0 +1,12 @@
+Also forgot to tell y'all one more thing.
+
+When u put in the systm load nos from the MDEA fax into OATI or from Services into OATI, please input them as negative numbers.
+eg.: a system load of 28 for 1500hrs goes into OATI as "-28"
+
+If not done the two will never match.
+
+Thanx and hv fun.
+
+
+Punit.
+

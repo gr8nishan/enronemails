@@ -1,0 +1,7 @@
+All:
+
+Several of our automated data acquisition and analysis systems have been interrupted since last Friday afternoon due to the "Code Red" worm that's been attacking federal web servers. Apparently aimed initially at White House servers, the worm quickly found its way to other federal servers and has now shut down all web service in the army.mil domain, including the Corp of Engineers, which furnishes much of our hydro data. Other internet sources have also been interrupted.
+
+We're working on alternative data sources and transfer methods, but web site content will likely be spotty for the balance of the week. Also, we're retaining the Mt Hood conference room for this afternoon, but we won't have a structured presentation.
+
+Tim

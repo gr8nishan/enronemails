@@ -1,0 +1,6 @@
+All,
+The problem mapping to the P:  and other drives in your Terminal Server Sessions has been resolved.  To attach to this drive, please log out and back onto Terminal Server.
+ 
+Regards
+ 
+Dave Steiner

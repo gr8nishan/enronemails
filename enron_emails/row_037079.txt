@@ -1,0 +1,6 @@
+
+Please review my intended calculation method -- I figured for every 5 minute scan that was over 1000 that they were flowing at that steady rate for 5 minutes.  
+
+I only applied the $10 penalty to the 5 minute volumes that were over the specified rate.
+
+ 

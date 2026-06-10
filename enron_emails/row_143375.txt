@@ -1,0 +1,14 @@
+The cutover of the SCADA system and associated databases from St. Rose to Hayes Road was completed last night. According to ChevronTexaco, the control system and databases are functioning properly. However, the direct connection to our pipeline data is not available this morning. ChevronTexaco is investigating, and I will provide an update when the problem is resolved.
+ 
+Thanks,
+ 
+
+Bert Stipelcovich<?xml:namespace prefix = o ns = "urn:schemas-microsoft-com:office:office" />
+
+Manager, Information Systems
+
+Bridgeline Holdings, L.P.
+
+832.851.2880 Office     713.516.2230 Cell 
+
+ 

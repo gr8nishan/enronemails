@@ -1,0 +1,30 @@
+If you have not already done so, please send instructions to users (or IT support) to update machines in Portland.
+
+Thanks,
+Stacey		
+
+ -----Original Message-----
+From: 	Zheng, Min  
+Sent:	Saturday, January 12, 2002 3:06 PM
+To:	White, Stacey W.; Evans, Casey; Vinson, Donald Wayne; Lewis,  Jon Paul; Dahlke, Andrea; Carter, Tim; Chapman, Tom; Estrada, Israel
+Cc:	Lee, Norman
+Subject:	Database change and Excel applications
+Importance:	High
+
+Dear all,
+
+Current Power Oracle production database has been retired. All Excel applications that directly involve with power database for "New ESTATE Alias" have been modified. Also, most of all PCs setting have been updated. Donnie's PCs setting will be updated on Monday.
+
+All those Excel applications infortrmation are in attached.
+
+Please let us know if there is any problem or need more information.
+
+Thanks!
+
+Min Zheng
+
+
+ << File: LatestEastApplicationForNewESTATEAlias.xls >> 
+
+
+ 

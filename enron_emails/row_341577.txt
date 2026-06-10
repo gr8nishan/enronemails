@@ -1,0 +1,10 @@
+
+Is there a standard process for each TDSP on how CR's should handle notifying a TDSP if they are aware that a premise address needs to be changed? 
+Couple of examples below. 
+A customer is notified by the post office that the post office is changing their premise address and they call their CR to notify them in order to recieve their bill correctly. 
+CR receives information from return mail processing, etc, that a premise address should be changed.   
+The 814_20 is for communications from the TDSP to Ercot to the CR, but does not provide for communication back the other way.  Should the customer be directed to the TDSP phone centers or what is the best means to communicate these change requests?   
+Shelley McKain
+AEP Retail Operations
+Retail Business Consultant
+(918) 493-9515  Fax (918)594-3328

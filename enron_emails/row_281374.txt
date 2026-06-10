@@ -1,0 +1,43 @@
+Company: 000236     Arng: 37147-01919     Eff Date: 2001-11-21
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                        79                    79
+Working                          79                    79
+Capacity Allocation               0  CCR                0
+Confirmed                         0                     0
+
+
+Company: 000236     Arng: 37147-01919     Eff Date: 2001-11-22
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                        79                    79
+Working                          79                    79
+Capacity Allocation               0  CCR                0
+Confirmed                         0                     0
+
+
+Company: 000236     Arng: 37147-01960     Eff Date: 2001-11-21
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                       550                   550
+Working                         550                   550
+Capacity Allocation               0  CCR                0
+Confirmed                         0                     0
+
+
+Company: 000236     Arng: 37147-01960     Eff Date: 2001-11-22
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                       550                   550
+Working                         550                   550
+Capacity Allocation               0  CCR                0
+Confirmed                         0                     0
+

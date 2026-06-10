@@ -1,0 +1,23 @@
+All,
+
+FYI - please note the following TAGG/ERMS environments and to which instance of Oracle they are pointing to:
+
+
+TAGG Test is pointing to egsdevel (egsdevel is an Oracle 8i instance)  
+(TAGG Test launches as follows:  Start | Programs | Development Applications | Test Applications | TAGG )
+
+
+TAGG Stage is pointing to egstest (egstest is currently the existing Oracle 7.3 instance)
+(TAGG Stage launches as follows:  Start | Programs | Development Applications | Stage Applications | TAGG )
+
+
+TAGG Prod is pointing to the the current production database, ERMT, which is currently on Oracle 7.3
+(TAGG Production launches as follows:  Start | Programs | Business Applications | TAGG)
+
+
+
+Thanks & regards,
+
+Karima Husain
+Project Manager, TAGG/ERMS
+(713) 345-7252

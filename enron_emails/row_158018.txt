@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Rachel/Sharon - Meet with customer Julie Smit Exxon
+
+Date:		5/7/2001
+Time:		12:00 PM - 1:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

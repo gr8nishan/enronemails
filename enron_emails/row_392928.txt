@@ -1,0 +1,31 @@
+The name police... O 
+
+-----Original Message----- 
+From: Cheung, Cecilia 
+Sent: Thu 1/24/2002 3:57 PM 
+To: Engel, Tom; Winfree, O'Neal D.; Kenne, Dawn C.; Severson, Russ; Brackett, Debbie R.; Wallumrod, Ellen; Spears, Christopher; Price, Wade R.; Hayden, Frank; Dahlke, Andrea; Saleem, Aftab; Swaim, Michael; Lim, Christine; Krishnaswamy, Jayant; Hunter, Larry Joe; Stevens, Mechelle; Smith, Regan M.; Bowen, Bob 
+Cc: Denny, Jennifer; Sweitzer, Tara; Meredith, Kevin; Lozano, Melba 
+Subject: RE: EOL test trades
+
+
+
+Dawn already notified us the other day about this but nobody confirmed me what to use at that time.  I'll change the Tagg bridge program to read OLT instead of EOL today.
+
+Cecilia 
+
+
+ -----Original Message----- 
+From:   Engel, Tom  
+Sent:   Thursday, January 24, 2002 3:53 PM 
+To:     Winfree, O'Neal D.; Kenne, Dawn C.; Severson, Russ; Brackett, Debbie R.; Wallumrod, Ellen; Spears, Christopher; Price, Wade R.; Hayden, Frank; Dahlke, Andrea; Saleem, Aftab; Swaim, Michael; Cheung, Cecilia; Lim, Christine; Krishnaswamy, Jayant; Hunter, Larry Joe; Stevens, Mechelle; Smith, Regan M.; Bowen, Bob
+
+Cc:     Denny, Jennifer; Sweitzer, Tara; Meredith, Kevin; Lozano, Melba 
+Subject:        RE: EOL test trades 
+
+
+We need to stop calling the UBS online trades EOL.  We also need to change the downstream systems - especially the auto confirms to something other than EOL for the transaction ID - or anything else.  I spoke to Dave Forster about this and he suggested we use OLT (on-line-trade) and OLT transaction number.   
+
+Unfortunately the new website for trading does not have an exciting name (www.ubswenergy.com) - so unlike EnronOnline - it does not stand out.  
+
+I realize it may take some time to change everywhere in all the systems it says "Enron" - but as you know, we definitely need to do it wherever the customers are involved.
+

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	REMINDER
+
+Description:
+	Get badge for Portland office
+
+Date:		8/3/2000
+Time:		8:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,22 @@
+
+
+Start Date: 2/3/02; DayAhead market;  No ancillary schedules awarded.  No variances detected. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2002020316.txt
+
+---- SC Trades Schedule ----
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: ENRJ
+  MKT_TYPE: 1
+  TRANS_DATE: 2/3/02
+  TRADING_SC: SEL1
+  PNT_OF_INTRC: SP15
+  SCHED_TYPE: ENGY
+  PURCH_SALE: 1
+  DEAL_NO: 1
+

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	lunch w/ kristin & jenny
+
+Date:		1/31/2001
+Time:		11:30 AM - 12:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

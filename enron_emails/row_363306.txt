@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Staff meeting over lunch EB3271
+
+Date:		10/3/2000
+Time:		11:30 AM - 12:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

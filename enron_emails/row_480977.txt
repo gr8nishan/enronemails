@@ -1,0 +1,14 @@
+The Approval status has changed on the following report:
+
+Status last changed by: Kimberly S. Watson
+Expense Report Name: Expense060501
+Report Total: $3,603.05
+Amount Due Employee: $3,603.05
+Amount Approved: $3,603.05
+Amount Paid: $0.00
+Approval Status: Accounting Review
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: Jeff Shankman
+Report Total: $1,060.61
+Amount Due Employee: $1,060.61
+Amount Approved: $1,060.61
+Amount Paid: $2,121.22
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

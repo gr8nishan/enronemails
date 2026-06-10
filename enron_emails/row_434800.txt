@@ -1,0 +1,25 @@
+Please consider the shortname changes, sent out earlier today, to be for information purposes only.  The changes have already been made on the GCP side and ERMS IT, and nothing further is required.  I apologize for any confusion this may have caused.
+
+
+
+The following name overlay was completed in GCP today:
+
+CP ID			FROM					TO
+
+55727			Midcoast Marketing, Inc.			Enbridge Marketing (U.S.) Inc.
+
+
+For more detail, click below, then click FETCH to view
+
+http://nahou-dmagn01p/ena/livelink.exe?func=ll.login&username=GCPGuest&password=&nextURL=%2fena%2flivelink.exe?func=ll%26objId=11965334objAction=browse&sort=name
+
+Shortname changes will be coordinated with ERMS IT, Friday October 19.
+
+Records will be inactivated on November 1.
+
+
+
+Cheryl Johnson
+Enron Net Works
+Global Data Management
+713.853.3103

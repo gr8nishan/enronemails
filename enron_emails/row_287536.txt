@@ -1,0 +1,6 @@
+Corry / Cara,
+
+I forgot to mention that the new version uses a different file format.  Any files you saved with the old version will not work with the new.
+
+Regards,
+Will

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Frank  . Hayden
+Status last changed by: Maria M. Gil
+Expense Report Name: Jan2002cellphone
+Report Total: $113.61
+Amount Due Employee: $113.61
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

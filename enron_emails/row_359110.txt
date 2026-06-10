@@ -1,0 +1,13 @@
+Your message
+
+  To:      Gas Daily (E-mail)
+  Subject: FW:
+  Sent:    Mon, 22 Oct 2001 16:19:44 -0500
+
+was delivered to the following recipient(s):
+
+Mailbox - Gas Daily on Mon, 22 Oct 2001 16:17:59 -0500
+    MSEXCH:MSExchangeMTA:HOUSTON:GAGE
+
+
+ - C.DTF 

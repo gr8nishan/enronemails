@@ -1,0 +1,15 @@
+Everything's back except:
+
+ PROCESSING
+
+TW/27745	WGR		6/02-5/17		10,000/d	Bloomfield to Thoreau	Routing 10/30
+
+TENDERED
+
+TW/27420	WTG		11/01			1,580/d	Increase MDQ			Tendered 10/31
+
+TW/27641	PPL		6/02 or In Service	20,000/d	Switch RP volumes		Tendered 10/26
+
+TW/27641	PPL		6/02			20,000/d	Switch RP volumes		Tendered 10/26
+
+TW/27649	PPL		6/02 or In Service	7,500/d	Switch RP volumes		Tendered 10/26

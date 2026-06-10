@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Market Service Meetings w/ Julia at the 43rd (Wedge)
+
+Date:		10/3/2000
+Time:		8:30 AM - 3:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

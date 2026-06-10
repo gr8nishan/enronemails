@@ -1,0 +1,21 @@
+
+
+The following Late/Pending nom has been rejected:
+
+Company: 000236    Arng: 37147-05700    Eff Date: 2001-10-18
+
+                          Nominated
+           Location        Quantity
+
+Receipt    A06                6,434
+Delivery   P1037147           6,434
+
+REJECTED REASON: POOL OUT OF BALANCE
+
+
+
+
+
+
+
+This document was created by TCO0060  in the DB2P subsystem in TRANS ID SMI0, program TJ90018

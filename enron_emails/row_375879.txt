@@ -1,0 +1,10 @@
+After our meeting today the change has been approved and will be put into production no earlier than November 9, 2001 and no later than November 19.  Again, this change will in no way restrict trading activity.  It's function is to limit the number of unintentional errors when entering a trade (due to back dating a trade).  The warning screen that exists will now appear when a date is entered on a deal that is prior to today's date.
+
+Thank you for your assistance.  Please call with any questions.
+
+Monica Clay
+Enron Net Works, LLC
+1400 Smith Street
+Houston, Texas 77002
+713-345-7227
+1-800-97-ENRON

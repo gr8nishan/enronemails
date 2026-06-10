@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Jennifer M. Thome
+Status last changed by:  Automated Administrator
+Expense Report Name: Jennifer Thome
+Report Total: $35.77
+Amount Due Employee: $35.77
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,10 @@
+The fundamentals website, though not active, we be housed at http://fundamentals.netco.enron.com until a new domain
+is determined.
+
+If you need to update content, please do not update via o:\webcontent, use the new share
+ \\houdfs\houston\common\webcontent
+
+
+Thanks,
+
+Dave

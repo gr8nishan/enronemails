@@ -1,0 +1,7 @@
+Attached is you digital certificate.
+
+The following is the new portal site.https://portal.ercot.com
+
+Download the certificate to your PC and double click on it to start the certificate wizard.
+
+ 

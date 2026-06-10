@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Richard B. Buy
+Status last changed by:  Automated Administrator
+Expense Report Name: Richard B. Buy
+Report Total: $119.82
+Amount Due Employee: $119.82
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

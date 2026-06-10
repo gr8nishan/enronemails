@@ -1,0 +1,42 @@
+
+Hello everyone, 
+
+We are trying to setup proper access to one of the excel sheet we build for Vol Smile. Please provide us your NT Login Id and "_pc" Database Id. Once we have it, we will setup the access appropriately.
+
+Let me ( x5-3361) or Margie Nguyen (x 5-3706) know if you have any questions.
+
+Thanks
+Sanjeev
+
+ -----Original Message-----
+From: 	Nguyen, Margie  
+Sent:	Monday, April 16, 2001 11:00 AM
+To:	Gupta, Sanjeev
+Cc:	Wong, Jeremy
+Subject:	FW: Vol Smil Authorization
+
+
+
+ -----Original Message-----
+From: 	Griffith, John  
+Sent:	Monday, April 16, 2001 10:51 AM
+To:	Nguyen, Margie
+Cc:	Quigley, Dutch; Maggi, Mike
+Subject:	Re: Vol Smil Authorization
+
+Read and Write
+	
+	John Griffith (myself)
+	Mike Maggi
+
+Read Only
+
+	John Arnold
+	Larry May	
+	Dutch Quiqley
+	John McKay
+	John Disturnal
+
+Let me know where the file resides also.  Thanks.
+
+John

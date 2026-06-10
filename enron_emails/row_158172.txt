@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Follow-up Mtg. Scheduling Equality conference room 49C2
+
+Date:		11/29/2000
+Time:		1:30 PM - 3:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

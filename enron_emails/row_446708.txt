@@ -1,0 +1,1 @@
+Public Const ODBCstring As String = "Driver={Microsoft ODBC for ORACLE};Server=eolprod;UID=gasplasma;PWD=gasplasma;"

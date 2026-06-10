@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	meet w/ Sally
+
+Date:		8/8/2000
+Time:		8:00 AM - 8:15 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

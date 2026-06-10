@@ -1,0 +1,22 @@
+The following name overlays were completed in GCP today:
+
+
+CP ID			From					To
+36518			HS Resources, Inc.			Kerr-McGee Rocky Mountain Corporation
+76789			USGT/Aquila, L.P.			Aquila Dallas Marketing, L.P.
+51940			XPLOR Corporation			Venus Exploration, Inc.
+
+
+For more detail, click below, then click FETCH to view
+
+http://nahou-dmagn01p/ena/livelink.exe?func=ll.login&username=GCPGuest&password=&nextURL=%2fena%2flivelink.exe?func=ll%26objId=11965334objAction=browse&sort=name
+
+Shortname changes will be coordinated with ERMS IT, Friday October 12.
+
+Records will be inactivated on November 1.
+
+
+Cheryl Johnson
+Enron Net Works
+Global Data Management
+713.853.3103

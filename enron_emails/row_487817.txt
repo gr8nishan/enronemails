@@ -1,0 +1,4 @@
+Columns have been added to the weekly report listing Consumption Premiums, Consultant Fees, etc. for power transactions.
+The information for the Weekly Gas Summary is not available from the gas desk.  Partial MTD detailed informtion was available and is provided on the MTD tab.
+
+ 

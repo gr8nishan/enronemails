@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Order 637 - Posting require. (Toby) 4102
+
+Date:		7/7/2000
+Time:		9:00 AM - 10:30 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

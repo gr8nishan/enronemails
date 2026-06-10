@@ -1,0 +1,7 @@
+All,
+Thanks to Dave Robeson for pointing out that I had not noted change control
+203 as "Approved"  this change control was approved and will be added to
+the redlines by Dave Odle.  I have updated my minutes to reflect the
+approval.
+Thanks,
+Kyle

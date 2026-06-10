@@ -1,0 +1,7 @@
+
+
+ No ancillary schedules awarded.  No variances detected. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> H:\DA0116 Final_GEN.txt

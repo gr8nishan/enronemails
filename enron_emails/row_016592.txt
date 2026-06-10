@@ -1,0 +1,5 @@
+9:30:24 Synchronizing Mailbox 'Kaminski, Vince J'
+9:30:24 Synchronizing Hierarchy
+9:30:25 	   73 folder(s) added to offline store
+9:30:25 	   4 folder(s) updated in offline store
+9:30:25 Done

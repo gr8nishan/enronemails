@@ -1,0 +1,126 @@
+A couple of points to clarify - You'll still have Notes available with your 
+old mail retained.  You'll be able to look at messages and open attachments, 
+but you will not be able to move messages into or out of folders, nor forward 
+any messages.  Also, you'll still be able to access Notes databases, 
+including Project Tracking and RCRs.  Project Tracking is being converted to 
+a web-based database, and as we get closer to implementation I'll distribute 
+further information.
+
+We've learned that the San Francisco, Portland and DC offices are being 
+converted separately.  Please contact your office manager for details.
+
+Thanks!
+----- Forwarded by Elizabeth Linnell/NA/Enron on 06/22/2001 01:46 PM -----
+
+	Joseph Alamo
+	06/22/2001 12:42 PM
+		
+		 To: Elizabeth Linnell/NA/Enron
+		 cc: 
+		 Subject: Re: Outlook Migration and E-Mail retention schedule
+
+
+hey, Elizabeth, sorry but I'm not clear how this affects utilizing our RCR 
+database/info....? 
+Will we still have access to Lotus Notes for awhile longer in order to use 
+that database, or .......?
+
+Clarify, please!
+Thanks,
+Joseph
+
+
+From: Elizabeth Linnell on 06/22/2001 11:01 AM CDT
+To: Alan Comnes/Enron@EnronXGate, Aleck Dadson/TOR/ECT@ECT, Allison 
+Navin/Corp/Enron@ENRON, Amr Ibrahim/ENRON_DEVELOPMENT@ENRON_DEVELOPMENt, 
+Barbara A Hueter/NA/Enron@Enron, Bernadette Hawkins/Corp/Enron@ENRON, 
+Bevin.hunter@enron.com, Bill Moore/NA/Enron@Enron, Carin 
+Nersesian/NA/Enron@Enron, Carmen Perez/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, 
+Carolyn Cooney/Corp/Enron@ENRON, Charles Yeung/HOU/ECT@ECT, Chauncey 
+Hood/NA/Enron@ENRON, Chris Long/Corp/Enron@ENRON, Christi L 
+Nicolay/HOU/ECT@ECT, Dan Staines/HOU/ECT@ECT, Daniel 
+Allegretti/NA/Enron@Enron, Dave Mangskau/Corp/Enron@ENRON, Dave 
+Perrino/SF/ECT@ECT, Donald Lassere/NA/Enron@Enron, Donna 
+Fulton/Corp/Enron@ENRON, Elizabeth Linnell/NA/Enron@Enron, Eric 
+Benson/NA/Enron@ENRON, Frank Rishe/NA/Enron@Enron, Geriann 
+Warner/NA/Enron@Enron, Germain Palmer/Corp/Enron@ENRON, Ginger 
+Dernehl/NA/Enron@Enron, Gloria Ogenyi/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, 
+Harry Kingerski/NA/Enron@Enron, Howard Fromer/NA/Enron@Enron, James D 
+Steffes/NA/Enron@Enron, Janel Guerrero/Corp/Enron@Enron, Janine 
+Migden/NA/Enron@Enron, Jean R Dressler/NA/Enron@Enron, Jean 
+Ryall/NA/Enron@ENRON, Jeff Dasovich/NA/Enron@Enron, Joe Allen/NA/Enron@Enron, 
+Joe Connor/NA/Enron@Enron, Joe Hartsoe/Corp/Enron@ENRON, John 
+Shelk/NA/Enron@Enron, Joseph Alamo/NA/Enron@Enron, Kathleen 
+Sullivan/NA/Enron@ENRON, Kathy Mongeon/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, 
+Kerry Stroup/NA/Enron@Enron, Kirsten Bellas/NA/Enron@Enron, Lara 
+Leibman/NA/Enron@Enron, Larry Decker/NA/Enron@Enron, Laurie 
+Knight/NA/Enron@Enron, Leslie Lawner/NA/Enron@Enron, Linda J 
+Noske/HOU/ECT@ECT, Linda Robertson/NA/Enron@ENRON, Lindsay 
+Meade/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Lisa Yoho/NA/Enron@Enron, Lora 
+Sullivan/Corp/Enron@ENRON, Lysa Akin/Enron@EnronXGate, Marchris 
+Robinson/NA/Enron@Enron, Margaret Huson/ENRON@enronXgate, Maria 
+Arefieva/Enron@EnronXGate, Maureen McVicker/NA/Enron@Enron, Melinda 
+Pharms/HOU/ECT@ECT, Mike Roan/ENRON@enronXgate, Mona L 
+Petrochko/NA/Enron@Enron, Nancy Hetrick/NA/Enron@Enron, Pat 
+Shortridge/Corp/Enron@Enron, Patrick Keene/NA/Enron@Enron, Paul 
+Kaufman/Enron@EnronXGate, Rebecca W Cantrell/HOU/ECT@ECT, Richard 
+Ingersoll/HOU/ECT@ECT, Richard Shapiro/NA/Enron@Enron, Robert 
+Frank/NA/Enron@Enron, Robert Hemstock/CAL/ECT@ECT, Robert 
+Neustaedter/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Ron McNamara/NA/Enron@Enron, 
+Roy Boston/HOU/EES@EES, Rubena Buerger/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, 
+Sandra McCubbin/NA/Enron@Enron, Sarah Novosel/Corp/Enron@ENRON, Scott 
+Bolton/Enron Communications@Enron Communications, Stella 
+Chan/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Stephen D Burns/Corp/Enron@ENRON, 
+Steve Montovano/NA/Enron@Enron, Steve Walton/HOU/ECT@ECT, Steven J 
+Kean/NA/Enron@Enron, Sue Nord/NA/Enron@Enron, Susan J Mara/NA/Enron@ENRON, 
+Susan M Landwehr/NA/Enron@Enron, Susan Scott/enron@enronXgate, Terri 
+Miller/NA/Enron@Enron, Thane Twiggs/Enron@EnronXGate, Tom 
+Briggs/NA/Enron@Enron, Tom Chapman/HOU/ECT@ECT, Tom Hoatson/NA/Enron@Enron, 
+Vinio Floris/Corp/Enron@Enron
+cc:  
+
+Subject: Outlook Migration and E-Mail retention schedule
+
+My apologies, I meant to send this to everyone on Wednesday.  Obviously my 
+"cut and paste" talents need some work!
+
+One update - Employees in Houston will be converted the week of 7/9.
+----- Forwarded by Elizabeth Linnell/NA/Enron on 06/22/2001 11:00 AM -----
+
+	Elizabeth Linnell
+	06/20/2001 05:34 PM
+		 
+		 To: Alan Comnes/Enron@EnronXGate, Laura Glenn/OTS/Enron@ENRON, Jody 
+Underwood/NA/Enron@Enron
+		 cc: 
+		 Subject: Outlook Migration and E-Mail retention schedule
+
+Laura and Jody - Please distribute this message to your groups.
+
+Outlook Migration:
+For those people who have not yet been converted, the Outlook migration for 
+Public Affairs will be taking place in the next two weeks.; Earlene O,Connell 
+will forward all the necessary information that you will need to make the 
+conversion go as smoothly as possible.; 
+;
+For the Houston employees, we will begin scheduling starting on Monday, June 
+25th.; ;Actual conversions will begin on Wednesday, June 27th.
+;
+For the remote offices, excluding Portland and Washington, you will not be 
+required to send in your computers.; A cd with the executable file will be 
+coming to you in the mail by Monday, June 25th.; You will need to make an 
+appointment with the Migration Team.; The names and numbers will be provided 
+with the cd.; Earlene O,Connell is available at 713-853-7870 for questions 
+and comments or any trouble that you may experience.
+;
+This migration is not to be compared to the migration to Windows 2000.; It is 
+short and very efficient.; The learning curve on Outlook is also short.; 
+Outlook affords us with many more options than Notes and I expect once the 
+conversion is finished, you will be satisfied.
+
+Mail Retention:
+The Public Affairs group mail retention issue is still in progress.  We'll 
+communicate further information to you once we have it.
+
+
+

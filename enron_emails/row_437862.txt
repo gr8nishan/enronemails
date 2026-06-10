@@ -1,0 +1,20 @@
+Thanks.
+
+ -----Original Message-----
+From: 	Pimenov, Vladi  
+Sent:	Monday, January 28, 2002 4:51 PM
+To:	Quigley, Dutch; Griffith, John
+Subject:	New curve fetch file
+
+
+Due to the change of servers and moving of all ERMS  databases to the new locations old curve fetch files are not working properly.
+
+I got our IT guys to fix the file you gave me. Everything looks OK now.
+
+I got the new file attached.
+
+Let me know if you have any questions.
+
+Vladi
+
+ << File: Curve Fetch-multi day.xls >> 

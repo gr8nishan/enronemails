@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Mark E. Koenig
+Status last changed by:  Automated Administrator
+Expense Report Name: Miscellaneous IR Expenses & Boston trip
+Report Total: $11,416.12
+Amount Due Employee: $11,402.06
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

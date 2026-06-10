@@ -1,0 +1,1 @@
+The final files are loaded, & rules processing is complete.  Please proceed with topside close.  We will send the final tax entries to the G/L at 3:00.

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Vasant  . Shanbhogue
+Status last changed by:  Automated Administrator
+Expense Report Name: IACCGH Oil & Gas Conference
+Report Total: $49.00
+Amount Due Employee: $49.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

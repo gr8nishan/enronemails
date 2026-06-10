@@ -1,0 +1,36 @@
+Hi Everyone,
+
+In GCP, we show Novartis Crop Protection, Inc. as the former name, on the Available Counterparty List.   If you click on Novartis, from that list,  it takes you to the new name, Syngenta Crop Protection, Inc., which is the correct name, as Jay indicates.  Did I miss something?
+
+Cheryl x33103
+
+
+
+
+ 	Samuel Schott @ ECT 04/30/2001 04:00 PM 	
+
+To:	Cheryl Johnson/Corp/Enron@Enron
+cc:	Jason Williams/Enron@EnronXGate, Bernice Rodriguez/HOU/ECT@ECT 
+
+Subject:	Syngenta Crop Protection - Novartis Crop Protection _ Attn. Global SAP
+
+FYI...
+---------------------- Forwarded by Samuel Schott/HOU/ECT on 04/30/2001 03:58 PM ---------------------------
+From:	Jason R Williams/ENRON@enronXgate on 04/30/2001 03:38 PM
+To:	Bernice Rodriguez/HOU/ECT@ECT, Samuel Schott/HOU/ECT@ECT
+cc:	 
+Subject:	Syngenta Crop Protection  -  Novartis Crop Protection
+
+Bernice & Samuel -
+
+In our system, we are showing Novartis Crop Protection, Inc. as the new name of Syngenta Crop Protection, Inc.  This is backwards.  Syngenta Crop Protection, Inc. is the new name.
+
+Please change in Global Counterparty.
+
+
+Thanks,
+
+Jay
+
+
+

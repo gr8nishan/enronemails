@@ -1,0 +1,15 @@
+
+ICE Physical Gas Volumes from May 7th to May 11th have been restated. Please replace previously reported volumes with the following:
+
+DATE	        ICE Phy Gas Volume
+05/07/2001 =   93,077,500 MMBtus
+05/08/2001 = 129,925,000 MMBtus
+05/09/2001 = 208,852,500 MMBtus
+05/10/2001 =   99,510,000 MMBtus
+05/11/2001 = 216,390,000 MMBtus
+
+
+
+Matt Motsinger
+EnronOnline
+713-853-5221

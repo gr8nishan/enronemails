@@ -1,0 +1,27 @@
+ED&F MAN (PER HALF TURN)
+floor rate: $1.25
+clearing rate: .90
+X-Pit rate: No  Extra Charge
+
+PARIBAS
+floor rate: $1.25
+clearing rate:  .85
+X-Pit rate: No Extra charge
+
+FIMAT
+floor rate: $1.25
+clearing rate: .50
+X-Pit rate: No extra charge
+
+CARR:
+floor rate: $1.25
+clearing rate: .50
+X-Pit rate: No extra charge
+
+ABN AMRO:
+floor rate: $1.25
+clearing rate: .69
+X-Pit rate:
+
+
+

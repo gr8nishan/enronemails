@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Lance Cunningham
+Status last changed by:  Automated Administrator
+Expense Report Name: LCunningham-C@H Exp.6-5-01
+Report Total: $1,493.85
+Amount Due Employee: $1,493.85
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

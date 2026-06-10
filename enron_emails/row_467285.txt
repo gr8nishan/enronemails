@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Christopher F. Calger
+Status last changed by:  Automated Administrator
+Expense Report Name: 12.26.01
+Report Total: $2,313.88
+Amount Due Employee: $2,313.88
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,12 @@
+nope.  maybe ask greg or sebastien.
+
+ -----Original Message-----
+From: 	Poon Tip, Colin  
+Sent:	Thursday, November 22, 2001 8:49 AM
+To:	Richey, Cooper
+Subject:	log file
+
+Hey coop...........what is this? WS_FTP.LOG
+I found it in the XNAX/Security folder, and noticed that it was screwing things up..............did you drop it there?
+
+ciao

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Jerry W. Graves MR.
+Status last changed by: Steven J. January
+Expense Report Name: Links Meetin
+Report Total: $425.01
+Amount Due Employee: $425.01
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,18 @@
+For Tuesday:
+
+EPE lending agreement goes on. We're short 25 mw under STWBOM, 25 mw under STSW, on peak at Palo Verde. Day-ahead price is $51. Please  make purchases under the appropriate desk (i.e. STWBOM if you are filling our short; STSW if you are filling theirs) and reduce EPE purchases to $4 price. Sell back to EPE at $0 to complete the buy-resale. Deals are.....
+
+728702 - STWBOM buys EPE
+	 25 mw @ $51
+
+728737 - STWBOM sells STSW
+	 25 mw @ $51
+
+728740 - STSW buys EPE
+	 25 mw @ $51
+
+Please let me know if you have any questions. 
+
+Thanks,
+Kate
+503-819-2181

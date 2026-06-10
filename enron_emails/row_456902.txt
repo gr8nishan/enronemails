@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by: Mark A. Frevert
+Expense Report Name: November 01
+Report Total: $7,131.10
+Amount Due Employee: $7,131.10
+Amount Approved: $7,131.10
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: In Progress
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

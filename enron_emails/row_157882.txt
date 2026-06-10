@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Mediation Hearing - Mickey Leland Federal Bldg.1919 Smith, 7th Floor
+
+Date:		12/15/2000
+Time:		9:00 AM - 2:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

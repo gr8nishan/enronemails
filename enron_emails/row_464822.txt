@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Tammie Schoppe
+Status last changed by:  Automated Administrator
+Expense Report Name: TS053001
+Report Total: $1,335.48
+Amount Due Employee: $1,335.48
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

@@ -1,0 +1,16 @@
+James,
+
+Please change the prices in Sitara for December 2001 as follows:
+
+Deal No.	POI	Price
+
+643945		23059	$2.21055
+
+1057660	25412	$2.35241
+1057660	96251	$2.35241
+1057660	810160	$2.35241
+1057660	23059	$2.35241
+1057660	62137	$2.35241
+
+Thanks,
+Max

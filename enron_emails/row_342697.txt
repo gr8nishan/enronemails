@@ -1,0 +1,15 @@
+Everybody should have access to the curve file location;
+
+O:/ERMS/Erms_Adm/UBS/UBS Curves/East/EastBasis/0202/EastBasis0211 - Sandra
+
+O:/ERMS/Erms_Adm/UBS/UBS Curves/East/MktEastBasisIndexY/0202/Mktbasis1102 - Jon
+
+O:/ERMS/Erms_Adm/UBS/UBS Curves/East/EastIndexY/0202/EastIndexY - ????
+
+O:/ERMS/Erms_Adm/UBS/UBS Curves/East/EastIntra/0202/EastIntraGDP - Chuck
+
+
+You may need to log off and back on if you have not done so since 12:00. Please make sure that any links that you have set up are still there. Thanks and I hope all went well today.
+
+Scott
+3-6599

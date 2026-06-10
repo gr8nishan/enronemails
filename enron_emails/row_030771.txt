@@ -1,0 +1,11 @@
+The PRELIMINARY DPR reflects violations for EOL Crude Trading in the following amounts:
+
+Net Open Position
+	Limit:			2.0 Mil Bbls WTI
+	Maturity Gap Risk:	(3.0) Mil Bbls WTI
+
+Daily Loss
+	Limit:			$3.0 Mil
+	Loss: 			$3.3 Mil
+
+ 

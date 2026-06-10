@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Windows-Project GEM (Corry, Mitch, ed, Lloyd, Leslie, Kim, thresa, george, madhup)  Eb3125b
+
+Date:		11/30/2000
+Time:		10:00 AM - 11:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

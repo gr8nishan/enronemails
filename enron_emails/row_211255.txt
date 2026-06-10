@@ -1,0 +1,5 @@
+Hi,
+   New CPR Reader to ignore CPR deals ending on Next Trading day have been moved to test & parallel.
+
+Nayan Dattani
+x - 57163

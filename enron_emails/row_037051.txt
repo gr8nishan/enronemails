@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Bradley M. Holmes
+Status last changed by:  Automated Administrator
+Expense Report Name: 12/21/01
+Report Total: $112.98
+Amount Due Employee: $112.98
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

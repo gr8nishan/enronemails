@@ -1,0 +1,17 @@
+Please logout and log back in - you will have to remark curves
+
+ -----Original Message-----
+From: 	Dunton, Heather  
+Sent:	Monday, October 01, 2001 10:26 AM
+To:	Salisbury, Holden; Fischer, Mark; Crandall, Sean; Scholtes, Diana; Mallory, Chris; Driscoll, Michael M.; Motley, Matt; Swerzbin, Mike; Badeer, Robert; Belden, Tim
+Cc:	Balasundaram, Arun
+Subject:	Curves 10/1
+
+Arun is going to have to bring down the Curve Manager due to these issues:
+No 10/31/01 or 11/1/01, due to this ST is having to mark 12/1/01.
+Arun is going to fix these issues: he will have to bring it down and then back up.
+In about 20min (10:45) please log out and login -> then check to see what needs to be remarked.
+
+
+Thanks,
+Heather

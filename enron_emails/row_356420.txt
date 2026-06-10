@@ -1,0 +1,11 @@
+Sony DVP-NC600 
+
+This is the model number for the DVD player -- 
+
+it has the following outputs
+
+Digital Optical Output (1)
+Digital Coaxial Output (1)
+Composite Video Outputs (2)
+S-Video Outputs (1)
+Component Video Outputs (1)

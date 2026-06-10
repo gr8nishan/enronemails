@@ -1,0 +1,23 @@
+The following wires have been received and the coding is needed so that the cash can be applied:
+
+Company	Date		Amount		Wire To			From
+
+0413		10/01/01	$3,207,024.00		Noref Ins			Louisiana Pacific
+
+0530		10/05/01	$491,477.58		Enron Cap Mgmt LTD		ECM LP
+
+0413		10/09/01	$57,940.62		ENA				Advanced Mobile Power
+
+0530		10/12/01	$1,000,000.00		Reversal DK Utl		
+
+0530		10/12/01	$2,250,000.00		Bond Desk			Bank of Montreal
+
+0413		10/15/01	$2,119,537.00		ENA				E-Next Generation - Jody Pierce
+
+0530		10/17/01	$61,612.50		Reversal Legal Title Ins		
+
+If you know the coding for these wires, please send it to me.
+
+Thanks.
+
+Jerry	

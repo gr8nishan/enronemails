@@ -1,0 +1,64 @@
+Below you will find a schedule for performance testing that is scheduled for Tuesday June 5, 2001 from 12:00 - 2:00.  IT floor support will show up about 20 minutes prior to your groups start time.
+
+Please read and if you have any questions contact me.
+
+Thanks-
+Georgia
+x3-9974
+
+Unify Gas Performance Testing
+User Test - Schedule/Script
+
+
+June 5, 2001	Begin 12:00 p.m.		End 2:00 p.m. (CST)
+
+Menu Option: Unify2k (Gas)
+Server: Unify2k Gas Production
+Data: May 29, 2001
+Gas Day: TBD
+
+Logistics  	(12:00 - 2:00 CST)
+
+	I.T. Team
+	Sitara Bridge Process	-	Begins @ 11:30 for gas flow on May 19th 
+	EDI -				Begins @ 12:15 Diane Niestrath will execute 
+all phases of EDI to generate system load.  Nominations, Quick Response, and Notifications files from 01/30/01 between 10:00 and 12:00 will be processed.  Scheduled Quantities will not be processed since it is not executed between 10:00 and 12:00 during bid-week.
+	
+	User Team
+	Login				12:00 (CST)
+	
+	Send EDI 		(users can send EDI Nominations, but will not be able to 
+use the Quick Response Report, or the Schedule Quantity Log - see EDI above)
+
+	Test Scripts will be distributed by the IT floor support team prior to the start of the test.
+	
+Volume Management 	(12:20 - 2:00 CST)
+
+I.T. Team
+	POPS Revenue Bridge -	Begins @ 12:20
+	
+	User Team
+	Login			12:20 (CST)
+
+Test Scripts will be distributed by the IT floor support team prior to the start of the test.
+
+
+
+Settlements 	(1:00 - 2:00 CST)
+
+	I.T. Team
+	LoadRunner -			The I.T. Team will evaluate the system load 
+between 1:00 and 1:30.  If less than 100 users are logged in or the system load is determined to be low, LoadRunner scripts will begin executing at 1:30 in order to generate additional system load.
+
+User Team
+Login				1:00 (CST)
+
+Test Scripts will be distributed by the IT floor support team prior to the start of the test.
+
+
+
+
+
+Georgia Ward
+ENW - Development Support - QA
+(713)853-9974

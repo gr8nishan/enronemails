@@ -1,0 +1,7 @@
+Errol,
+
+There is an EOL trade that you changed the volume from 2,500/day to 5,000/day.  In EOL, the trade data reads 2,500/day.  Is there a reason for that change?
+
+Thanks,
+
+Patrick

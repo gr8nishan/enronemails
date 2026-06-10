@@ -1,0 +1,10 @@
+Dear All,
+
+	At 7:00PM Houston time, we are planning to shutdown the Estate environments ( Curve Manager, Oracle Databases, etc.) to facilitate a full IT test for the UBS systems. 
+
+	If you have any concerns, or cannot finish today's work before 7:00PM, please let us know ASAP.
+
+	Thanks,
+
+
+Norman.

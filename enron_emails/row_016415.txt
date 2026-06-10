@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Pinnamaneni V. Krishnarao
+Status last changed by:  Automated Administrator
+Expense Report Name: Miscellaneous Expenses
+Report Total: $225.65
+Amount Due Employee: $225.65
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

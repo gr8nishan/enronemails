@@ -1,0 +1,5 @@
+.textmain {  font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: normal; color: #000000; text-decoration: none} .textmainCopy { font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: normal; color: #000000; text-decoration: none ; font-weight: bold} .textmainCopy2 { font-family: Arial, Helvetica, sans-serif; font-size: 18px; line-height: normal; color: #003399; text-decoration: none ; font-weight: bold } 
+
+	[IMAGE]	[IMAGE] 	[IMAGE] 	
+			   [IMAGE]    [IMAGE]      [IMAGE]  [IMAGE]  [IMAGE]   [IMAGE] [IMAGE]    	
+[IMAGE]  [IMAGE] [IMAGE]   			[IMAGE]	

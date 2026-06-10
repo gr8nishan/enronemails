@@ -1,0 +1,16 @@
+System Outage Notification
+Outage Description:
+Apollo Production PR1 will be unavailable for system maintenance.
+Date & Time of Outage: 
+Outage Commences: June 16, 2002 @ 9:00 am CST
+Outage Ends: June 16, 2002 @ 1:00pm CST
+Outage Abstract:  Apollo Production will be unavailable for system maintenance.
+
+Outage Implication: No access during outage.
+
+
+
+Contacts:
+Contact:	Contact Information:	
+ISC Customer Care 	713-345-4727	
+Kenny Shih	800-307-9118	

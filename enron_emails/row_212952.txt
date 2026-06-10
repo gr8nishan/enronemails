@@ -1,0 +1,17 @@
+
+FYI
+
+ -----Original Message-----
+From: 	Manguba, Jimmy  
+Sent:	Tuesday, October 23, 2001 9:23 AM
+To:	Stokes, Cindy; Ingram, Renee; Mendez, Nicole; Ellis, Kelly; Taylor, Grace; Naiser, Denise; Williams, Wilma
+Subject:	FYI: Email Retention Policy
+
+Messaging has started enforcing the email retention policy -- it will run on a nightly basis.   Here's a reminder of the policy:
+
+30 day retention for Inbox, Sent Items and Deleted Items
+365 day retention for all other folders
+
+Jimmy Manguba
+Enron Desktop Support
+x3.9944

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	birthday lunch for Kim @ Churrasco's
+
+Date:		8/29/2000
+Time:		11:30 AM - 1:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

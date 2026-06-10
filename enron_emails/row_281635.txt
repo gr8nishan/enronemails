@@ -1,0 +1,21 @@
+
+
+The following Late/Pending nom has been rejected:
+
+Company: 000236    Arng: 67133-00034    Eff Date: 2001-10-28
+
+                          Nominated
+           Location        Quantity
+
+Receipt    P1037147           2,204
+Delivery   30VN               2,143
+
+REJECTED REASON: PIPELINE CAPACITY CONSTRAINT AT RECEIPT LOCATION
+
+
+
+
+
+
+
+This document was created by TCO0933  in the DB2P subsystem in TRANS ID SMI0, program TJ90018

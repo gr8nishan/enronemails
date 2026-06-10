@@ -1,0 +1,12 @@
+All photos associated with the Red Rock Expansion that are sent to Houston should be saved and archived in a central location on the (P:) Drive.  Folders have been set up for each station and some vendors.  When saving new station photos, create a subfolder within the appropriate station folder.  This subfolder should be labeled with a date (month, date, year) and any relevant wording.  If you have new vendor photos, save in the same manner.  
+
+The path is as follows:
+
+P: Drive
+	'E&C' Folder
+		'Project Data' Folder
+			'014630_Red_Rock_Expansion' Folder
+				'Project Engineering'Folder
+					'Pictures Digital'
+						Vendor or Station Folder
+							Create New Subfolder and insert pictures

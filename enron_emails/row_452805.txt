@@ -1,0 +1,52 @@
+Here is the proposed NW template for data from FERC.  It poses huge problems
+for Enron if left unchanged.  For example, it only allows data to be
+submitted for sales not purchases.  Since many entities that we purchased
+from were not at the hearing and will not be submitting data, we will have
+no way to claim offsets.  We have an opportunity to comment on this template
+before the court rules on it on 8/9.
+
+Thanks
+Gary
+
+-----Original Message-----
+From: Shelby Kelley [mailto:skelley@bracepatt.com]
+Sent: Friday, August 03, 2001 3:23 PM
+To: gfergus@brobeck.com
+Subject: FERC Template
+
+
+Gary,
+
+Attached please find the template in .pdf format.
+
+Regards,
+Shelby Kelley
+
+Shelby J. Kelley, Esq.
+Bracewell & Patterson, L.L.P.
+2000 K Street, NW  Suite 500
+Washington, DC 20006-1872
+(202) 828-5859
+skelley@bracepatt.com
+
+CONFIDENTIALITY NOTE:
+This email message is intended solely for the individual or individuals
+named above.  It may contain confidential attorney-client privileged
+information and/or attorney work product.  If the reader of this message is
+not the intended recipient, you are requested not to read, copy or
+distribute it or any of the information it contains.  Please delete it
+immediately and notify the sender by return email or by telephone.  Thank
+you.
+
+
+
+=======================================================
+This email message is for the sole use of the intended recipient(s) and may contain confidential and privileged information. Any unauthorized review, use, disclosure or distribution is prohibited. If you are not the intended recipient, please contact the sender by reply email and destroy all copies of the original message.
+
+To reply to our email administrator directly, send an email to postmaster@brobeck.com
+BROBECK PHLEGER & HARRISON LLP
+http://www.brobeck.com
+
+
+
+ - template.pdf 

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	System Status (conference in with Houston)  Houston time 1:00
+
+Date:		11/8/2000
+Time:		11:30 AM - 12:30 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

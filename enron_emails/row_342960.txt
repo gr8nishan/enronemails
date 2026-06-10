@@ -1,0 +1,4 @@
+Found ChristmasCard5.exe matching =*.exe file filter.
+The file is currently Removed.  The message, "Happy Holidays From Ed Bullinger & Lori Saitz", was
+sent from ed bullinger  and was discovered in SMTP Messages\Inbound
+located at Henwood Energy/First Administrative Group/MAIL01.

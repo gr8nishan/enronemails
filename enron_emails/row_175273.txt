@@ -1,0 +1,38 @@
+FYI - not sure if you got this or not.
+
+cMe
+
+-----Original Message-----
+From: CRCommunications [mailto:CRCommunications@caiso.com]
+Sent: Wednesday, April 24, 2002 8:31 AM
+To: ISO Market Participants
+Subject: CAISO NOTIFICATION - SI Unavailable Thursday April 25, 2002
+
+
+		** URGENT NOTIFICATION:  SI Servers  UNAVAILABLE, Tomorrow,
+April 25th, 2002 (14:20 to 14:50 pst) as we will Fallback to our server in
+Alhambra.  It is anticipated that we will be running on our backup server
+until Monday, April 29th.  You will be notified of any changes.  
+		***VERY IMPORTANT*** PLEASE NOTIFY ALL PERSONNEL OF THE
+CHANGE TO THE SI SERVER TO ACCESS.
+
+			Please submit all Hour Ahead schedules for April
+25th,  HE  1800 and 1900 and Supplemental Energy schedules for, 1700 and
+1800 prior to 1400.
+
+				Once the fallback is complete and the SI
+system is available, Please clear your memory and disk caches (Edit,
+Preferences, Advanced, Cache) & close all Netscape windows (including
+messages).  Restart Netscape and point your browsers to our Backup server by
+utilizing the following URL: https://alhibk1b/iso.  
+
+		Please contact Benik DerGevorgian (916) 351-2277
+bdgevorgian@caiso.com or Michael Glatz (916) 608-5727 mglatz@caiso.com if
+you have any questions or concerns.
+
+
+		Thank you,
+ISO Market Operations
+
+Client Relations Communications.0621
+					CRCommunications@caiso.com

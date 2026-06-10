@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Dave Nutter/Conference Call - 7 AM Nom Cycle Issue/conference room 4194
+
+Date:		10/10/2000
+Time:		10:00 AM - 11:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

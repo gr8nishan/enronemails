@@ -1,0 +1,4 @@
+FYI -
+
+The cash management database is located at O:\Fin_Ops\Finrpt\Merchant Finance 
+Projects\Cash Application Manager.mdb

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Rebecca  . Young
+Status last changed by:  Automated Administrator
+Expense Report Name: Cell Phone
+Report Total: $100.00
+Amount Due Employee: $100.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,8 @@
+
+The objective of this meeting is to share the design and lessons learned in the ERCOT systems solution.  Emphasis will be placed on the Loadestar implementation.  In addition, the secondary objective will be to share with EES IT the end to end process to implement an EES deal in the ERCOT market.  
+
+Preliminary agenda is enclosed.
+
+Lunch will be provided.  
+ 
+Debra  

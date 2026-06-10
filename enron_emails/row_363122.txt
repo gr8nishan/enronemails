@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	INVITATION
+
+Description:
+	Dentist Appointment
+
+Date:		6/26/2001
+Time:		10:45 AM - 12:00 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

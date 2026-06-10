@@ -1,0 +1,25 @@
+I used to get an e-mail every day with the component var.   I would like to start receiving this again.
+
+ -----Original Message-----
+From: 	Hayden, Frank  
+Sent:	Friday, July 13, 2001 9:28 AM
+To:	Belden, Tim; Presto, Kevin M.; Zufferli, John
+Cc:	Vinson, Donald Wayne; Postlethwaite, John
+Subject:	
+
+FYI, aggregate power VAR is $42MM, vs. limit of 50
+
+I've attached cVAR to isolate largest risk drivers.  Let me know if you want more granular detail.
+
+Frank
+
+
+ 
+ 
+ 
+ 
+
+<Embedded Picture (Metafile)>
+<Embedded Picture (Metafile)>
+<Embedded Picture (Metafile)>
+<Embedded Picture (Metafile)>

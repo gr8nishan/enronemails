@@ -1,0 +1,13 @@
+
+The following TBS stations are in history or not scanning. This is do to the RTU's are Bristol units and the batteries are low. The Waterloo Field Team has a project submitted to install solar panels to keep the batteries charged. They are currently recording flow rates with chart recorders.
+
+
+Clarence IA
+Mechanicsville
+Mount Vernon, Iowa
+Dysart IA
+Central City, Iowa TBS
+Vinton, Iowa TBS #1
+
+Contact Person: Mark Rollins (Waterloo Field Team)
+Houston SCADA support: Don Montgomery

@@ -1,0 +1,16 @@
+Tara and Matt,
+
+
+Following is list of error message for west pl 5/16/2001 - 5/17/2001 as of this morning --
+
+
+
+Pipeline Name		Msg_Received_DTM		Msg_Desc			Status
+----------------------		------------------------------------	--------------------------		-----------------------------------
+N/A			N/A				N/A				N/A
+
+
+
+
+
+Eddie

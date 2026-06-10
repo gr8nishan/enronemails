@@ -1,0 +1,9 @@
+
+
+ -----Original Message-----
+From: 	Anderson, John  
+Sent:	Wednesday, January 23, 2002 3:25 PM
+To:	DL-Portland Real Time Shift
+Subject:	The "Real" URL for El Paso Scrape
+
+http://172.17.172.22/elpaso/!current.txt

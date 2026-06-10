@@ -1,0 +1,7 @@
+		Normal Temp		Actual Temp		Load North
+Fri		28			26			2.8 Bcf
+Sat		28			9			3.4 Bcf
+Sun		29			19			3.1 Bcf
+Mon		29	Forecast	27			3.0 Bcf
+
+SOL days Sat & Sun

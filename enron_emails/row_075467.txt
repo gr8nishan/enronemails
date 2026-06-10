@@ -1,0 +1,78 @@
+
+
+Start Date: 10/14/01; HourAhead hour: 20;  No ancillary schedules awarded.  Variances detected.
+Variances detected in Generation schedule. 
+Variances detected in Energy Import/Export schedule. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001101420.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- Generation Schedule ----
+$$$ Variance found in table tblGEN_SCHEDULE.
+     Details: (Hour: 20 / Preferred:   0.01 / Final:   0.00)
+  TRANS_TYPE: FINAL
+  SC_ID: SierraPowe
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  UNIT_ID: VESTAL_6_WDFIRE
+
+
+
+---- Energy Import/Export Schedule ----
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 20 / Preferred:   0.00 / Final:   0.01)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  TIE_POINT: FCORNR_5_PSUEDO
+  INTERCHG_ID: EPMI_CISO_GOLD
+  ENGY_TYPE: WHEEL
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 20 / Preferred:   0.00 / Final:   2.96)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  TIE_POINT: SYLMAR_2_NOB
+  INTERCHG_ID: EPMI_CISO_RED
+  ENGY_TYPE: WHEEL
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 20 / Preferred:   0.00 / Final:   2.95)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  TIE_POINT: MEAD_2_WALC
+  INTERCHG_ID: EPMI_CISO_RED
+  ENGY_TYPE: WHEEL
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 20 / Preferred:   0.00 / Final:   0.01)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  TIE_POINT: MALIN_5_RNDMTN
+  INTERCHG_ID: EPMI_CISO_YELLOW
+  ENGY_TYPE: WHEEL
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 20 / Preferred:   0.00 / Final:   0.01)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  TIE_POINT: PVERDE_5_DEVERS
+  INTERCHG_ID: EPMI_CISO_BLUE
+  ENGY_TYPE: WHEEL
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 20 / Preferred:   0.00 / Final:   0.01)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  TIE_POINT: PVERDE_5_DEVERS
+  INTERCHG_ID: EPMI_CISO_GREEN
+  ENGY_TYPE: WHEEL
+

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	DEMARC Mtg  (Have to attend) - 48C1
+
+Date:		7/27/2000
+Time:		8:30 AM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

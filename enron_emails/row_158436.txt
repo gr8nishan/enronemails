@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	FYI Meeting with Laura and others to discuss OBA issue 42C2
+
+Date:		9/27/2000
+Time:		1:00 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Albert  . Hernandez
+Status last changed by:  Automated Administrator
+Expense Report Name: SGA Conference
+Report Total: $609.45
+Amount Due Employee: $609.45
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

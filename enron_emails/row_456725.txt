@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Wincenty J. Kaminski
+Status last changed by:  Automated Administrator
+Expense Report Name: WJK-11-26-01
+Report Total: $147.76
+Amount Due Employee: $147.76
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

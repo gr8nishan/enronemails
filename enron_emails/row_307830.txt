@@ -1,0 +1,13 @@
+Today's Numbers...
+
+Trans = 3884
+Users = 676
+Counterparty = 185
+
+
+Versus yesterday's numbers of...
+
+Trans = 3598
+Users = 727
+Counterparty = 200
+   

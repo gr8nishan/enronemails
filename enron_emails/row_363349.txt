@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Check in @ Horseshoe Bay
+
+Date:		10/6/2000
+Time:		4:00 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

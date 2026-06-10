@@ -1,0 +1,7 @@
+Here are today's numbers...
+
+Number of Transactions = 6,319
+Users Transacting = 1,207
+Counterparties Transacting = 302
+
+Eric

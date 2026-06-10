@@ -1,0 +1,17 @@
+>>>>> "Curtis" == Curtis Poe <cp@onsitetech.com> writes:
+
+
+Curtis>   Same details as the last meeting (which are on
+Curtis> http://portland.pm.org/, which I keep putting off updating)
+
+When you enter "emacs index.html", you can type "backspace" "h" to
+get help on how to use it.  Or try pico... it's even easier.
+
+:-)
+
+--
+Randal L. Schwartz - Stonehenge Consulting Services, Inc. - +1 503 777 0095
+<merlyn@stonehenge.com> <URL:http://www.stonehenge.com/merlyn/>
+Perl/Unix/security consulting, Technical writing, Comedy, etc. etc.
+See PerlTraining.Stonehenge.com for onsite and open-enrollment Perl training!
+TIMTOWTDI

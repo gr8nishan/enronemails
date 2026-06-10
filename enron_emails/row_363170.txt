@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	2000 Employee Appreciation Party Jillians
+
+Date:		9/21/2000
+Time:		3:30 PM - 8:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

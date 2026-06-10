@@ -1,0 +1,27 @@
+John,
+
+Per your phone message, below are all of the Revenue Management capital project work orders:
+
+SAP Description		Co.	WO #		Description
+Mktg Dashboard Ph I		NNG	c.006216.01	Marketing Dashboard Phase I - Closed	
+Mktg Dashboard Ph I		TW	c.006243.01	Marketing Dashboard Phase I - Closed
+Transp Rsk Mgmt Book		NNG	c.006227.01	Capacity Books - Closed
+Transp Rsk Mgmt Book		TW	c.006253.01	Capacity Books - Closed
+P/L Profile Dtl Dsgn		NNG	c.006215.01	Pipeline Profile Proof-of-Concept - Closed
+P/L Profile Dtl Dsgn		TW	c.006242.01	Pipeline Profile Proof-of-Concept - Closed
+
+RM - Dashboard Ph II		NNG	c.000753.01	
+RM - Dashboard Ph II		TW	c.000752.01
+RM - Pipeline Profile		NNG	c.000852.01
+RM - Pipeline Profile		TW	c.000850.01
+RM - Risk Mgmt System		NNG	c.000851.01
+RM - Risk Mgmt System		TW	c.000848.01
+RM - Science			NNG	c.000979.01
+
+If you need anything else give me a call.
+
+Thanks,
+
+Mark
+3-3186
+	

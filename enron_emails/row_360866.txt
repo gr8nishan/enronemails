@@ -1,0 +1,49 @@
+It looks good for me.  There are a couple of applications I do not have access to.  Let me know what method you would like me to take in requesting access.
+
+Stacey
+
+ -----Original Message-----
+From: 	Luu, Duong  
+Sent:	Thursday, January 17, 2002 9:29 AM
+To:	Allen, Thresa A.; Brackett, Debbie R.; Theriot, Kim S.; White, Stacey W.; Bentley, Corry; Semperger, Cara; Marryott, Michael; Amador, Susan
+Cc:	Poston, David; Nat, Steve; Will, Lloyd; Bailey, Debra
+Subject:	EnPower NETCO production - TESTING
+
+All,
+
+Please feel free to test enpower NETCO production and we will truncate deal data later.
+If you found problems or comments, please let us know asap.
+
+
+Windows 2000 Shortcut for enpower NETCO production
+ << OLE Object: PBrush >> 
+
+EnPower Launchpad for NETCO production
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+EnPower Report Launcher for Contract Settlements Group
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+EnPower Report Launcher for Credit Group
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+EnPower Report Launcher for Deal Clearing Group
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+EnPower Report Launcher for Risk Group
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+EnPower Report Launcher for Scheduling Group
+ << OLE Object: Picture (Device Independent Bitmap) >> 
+
+EnPower Launchpad File Menu
+ << OLE Object: PBrush >> 
+
+EnPower Launchpad Tools Menu
+ << OLE Object: PBrush >> 
+
+EnPower Launchpad Downloads Menu
+ << OLE Object: PBrush >> 
+
+Regards,
+dluu

@@ -1,0 +1,21 @@
+
+
+The following Late/Pending nom has been rejected:
+
+Company: 000236    Arng: 39149-00034    Eff Date: 2001-06-01
+
+                          Nominated
+           Location        Quantity
+
+Receipt    637095               561
+Delivery   A05                  561
+
+REJECTED REASON: POOL OUT OF BALANCE
+
+
+
+
+
+
+
+This document was created by TCO2114  in the DB2P subsystem in TRANS ID TJLA, program TJ90018

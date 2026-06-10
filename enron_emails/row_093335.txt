@@ -1,0 +1,14 @@
+FYI      This is the problem we had with IM-Performance
+
+ -----Original Message-----
+From: 	Krishnaswamy, Jayant  
+Sent:	Tuesday, January 15, 2002 1:37 PM
+To:	Hare, Bill D.
+Cc:	Chitradurga, Sundar; Severson, Russ
+Subject:	Duplicate names
+
+We have a "bug" in Sitara when multiple global counterparty rows (Sitara portfolios and Tagg books) have the same COUNTERPARTY_LEGAL_NM.
+We are currently not doing any code enhancement.
+Until we get over this hump, we would appreciate your assistance in ensuring that duplicat names are avoided.
+
+Thanks

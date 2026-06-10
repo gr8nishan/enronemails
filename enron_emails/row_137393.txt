@@ -1,0 +1,28 @@
+I have formatted the volume numbers in the past to show the commas, but I forgot to do that yesterday. Thanks for pointing that out to me. I will make sure to format them in the future and I will send it out to the usual mailing list starting tonight.
+Regards
+jr
+
+
+
+From:	Andy Zipper/ENRON@enronXgate on 02/27/2001 08:20 AM
+To:	Justin Rostant/HOU/ECT@ECT
+cc:	 
+Subject:	RE: Trade Count and Volumes for Feb 26, 2001
+
+Justin, can we get the comma separator for the total qty column ? Looks good though. If we can do that I would like to put this into production for usual mailing list.
+
+ -----Original Message-----
+From: 	Rostant, Justin  
+Sent:	Monday, February 26, 2001 5:50 PM
+To:	Zipper, Andy; Bridges, Michael
+Subject:	Trade Count and Volumes for Feb 26, 2001
+
+
+ 
+
+
+
+
+
+
+<Embedded Picture (Metafile)>

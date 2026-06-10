@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: David  . Portz
+Status last changed by:  Automated Administrator
+Expense Report Name: David Portz
+Report Total: $156.77
+Amount Due Employee: $156.77
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

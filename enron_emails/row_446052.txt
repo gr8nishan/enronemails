@@ -1,0 +1,32 @@
+thanks
+
+
+ -----Original Message-----
+From: 	Hyde, Chris  
+Sent:	Thursday, October 11, 2001 10:12 AM
+To:	Smith, Matt
+Subject:	RE: sql
+
+O:\Fundy_Ops\IT\Applications\SQL 2000 Enterprise\x86\setup\setupsql.exe
+
+
+Remember, you want to install the "Client Tools" only...
+
+Chris
+
+P.S. - the license key you need is in O:\Fundy_Ops\IT\Applications\SQL 2000 Enterprise\Serial key.txt
+
+
+ -----Original Message-----
+From: 	Smith, Matt  
+Sent:	Thursday, October 11, 2001 10:04 AM
+To:	Hyde, Chris
+Subject:	sql
+
+Chris,
+
+I need to reinstall SQL on my machine.  Can you send me the link to the setup file in the IT directory.  I can't remember where it is.
+
+Thanks.
+
+Mat

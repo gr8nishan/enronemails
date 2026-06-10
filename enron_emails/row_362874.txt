@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	meet w/ shona & vlad re: risk reporting  eb3270
+
+Date:		10/27/2000
+Time:		4:30 PM - 5:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

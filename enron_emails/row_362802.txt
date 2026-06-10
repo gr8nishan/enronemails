@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	MKM Demo - thomas's desk eb3784b
+
+Date:		7/13/2000
+Time:		3:30 PM - 4:00 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

@@ -1,0 +1,34 @@
+thanks
+
+ -----Original Message-----
+From: 	Wiebe, Chris  
+Sent:	Thursday, November 22, 2001 10:15 AM
+To:	Richey, Cooper
+Subject:	RE: prod roll
+
+This is done. :)
+
+Chris Wiebe 
+Staff, Data Technologies 
+Enron Canada Corp. 
+Phone: (403) 974-6929 
+Cell: (403) 650-7224 
+Pager: (403) 212-9989 
+Pager email: chriswiebe@epagenet.net 
+Email: Chris.Wiebe@Enron.com 
+
+
+ -----Original Message-----
+From: 	Richey, Cooper  
+Sent:	Thursday, November 22, 2001 10:13 AM
+To:	Wiebe, Chris
+Subject:	prod roll
+
+Chris, 
+
+can you roll this when you get a chance?
+
+thx,
+cooper
+
+ << File: sp_ab_getpricedata_settlement.sql >> 

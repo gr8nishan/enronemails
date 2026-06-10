@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Larry/Monthly Acct. Mtg. in conference room 4194
+
+Date:		11/27/2000
+Time:		1:00 PM - 2:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

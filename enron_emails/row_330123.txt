@@ -1,0 +1,38 @@
+Congratulations! This eBay item has successfully ended.
+
+Item name:              Star Wars CCG Flagship Executor Mint DS2
+Item number:            1624283790
+Final price:            $9.50
+End date:               Aug-12-01 14:53:03 PDT
+Number of bids:         3
+Seller User ID:         slave-one
+Seller email:           slaveone@home.com
+High-bidder User ID:    jason.wolfe@enron.com
+High-bidder email:      jason.wolfe@enron.com
+
+
+
+To view this item for up to 90 days, click here:
+http://cgi.ebay.com/aw-cgi/eBayISAPI.dll?ViewItem&item=1624283790&ed=997653183
+
+Here's what to do next:
+
+
+
+- The bidder and seller should contact each other within three business days to complete the sale.  Winning bidders should send payment directly to the seller.
+If you need help, click here: http://cgi3.ebay.com/aw-cgi/eBayISAPI.dll?MemberSearchShow
+
+
+
+- Once you complete the transaction, please leave feedback at: http://cgi2.ebay.com/aw-cgi/eBayISAPI.dll?LeaveFeedbackShow&item=1624283790
+
+*******************************************************************************
+*******************************************************************************
+
+
+
+
+
+
+Copyright 1995-2001 eBay Inc. All Rights Reserved. Designated
+trademarks and brands are the property of their respective owners.

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Leave for Portland - flight 5:35
+
+Date:		11/7/2000
+Time:		4:00 PM - 10:05 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

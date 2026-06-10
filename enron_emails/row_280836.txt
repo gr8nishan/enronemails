@@ -1,0 +1,29 @@
+Hello, R users:
+
+When I use help.start() function and the browser (Netscape) opens, and
+I use the Search Engenie & Keywords, it doesn't work.
+And some times show me this message:
+
+Search Results
+No matches for "resgression" have been found!
+
+
+Thank you for your help
+
+Kenneth Cabrera
+
+$platform  "i386-pc-mingw32"
+$arch        "x86"
+$os           "Win32"
+$system    "x86, Win32"
+$status      ""
+$major      "1"
+$minor      "4.1"
+$year        "2002"
+$month     "01"
+$day         "30"
+$language "R"
+
+
+
+ - krcabrer.vcf 

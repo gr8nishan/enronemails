@@ -1,0 +1,10 @@
+Company: 002909     Arng: 70198-00011     Eff Date: 2001-10-28
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                    11,131                10,808
+Working                      11,131                10,808
+Capacity Allocation               0                     0  CCD
+Confirmed                         0                     0
+

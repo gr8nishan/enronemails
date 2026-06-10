@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Fly to Portland
+
+Date:		1/8/2001
+Time:		5:30 PM - 9:35 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

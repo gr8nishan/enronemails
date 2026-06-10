@@ -1,0 +1,41 @@
+This should be mapped to Omicron 3
+PL
+
+
+ -----Original Message-----
+From: 	Basu, Nilay  
+Sent:	Wednesday, October 17, 2001 11:10 AM
+To:	Khanna, Bharat; Love, Phillip M.
+Subject:	RE: Mahmassani VaR........
+
+
+ Bharat ;
+
+ Please map IF-NGPL/OK-NW .. I got following error from error log.
+
+ 
+
+[Book: ARUBA-TP-PHY1        ] Can't Find Vol_group mapping for 2452199,IF-NGPL/OK-NW
+
+
+Nilay
+
+
+ -----Original Message-----
+From: 	Khanna, Bharat  
+Sent:	Wednesday, October 17, 2001 10:17 AM
+To:	Love, Phillip M.; Basu, Nilay
+Subject:	RE: Mahmassani VaR........
+
+Her Portfolios are given Below Nilay..............
+
+Phillip is sending you the books....
+
+Bharat
+
+
+
+
+
+
+ << OLE Object: Picture (Metafile) >> 

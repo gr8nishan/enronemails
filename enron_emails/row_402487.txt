@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Robert Hall
+Status last changed by:  Automated Administrator
+Expense Report Name: Bob M. Hall
+Report Total: $2,795.14
+Amount Due Employee: $2,795.14
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

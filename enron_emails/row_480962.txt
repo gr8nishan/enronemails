@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: Expense Report 101201
+Report Total: $2,491.84
+Amount Due Employee: $2,491.84
+Amount Approved: $2,491.84
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: Processed
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

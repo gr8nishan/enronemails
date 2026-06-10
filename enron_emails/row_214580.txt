@@ -1,0 +1,21 @@
+
+--------- Inline attachment follows ---------
+
+From:  </O=ENRON/OU=NA/CN=RECIPIENTS/CN=TGEACCO>
+To: Sommers, Jeffrey E. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=JSOMMER>, Stevens, Kirk </O=ENRON/OU=NA/CN=RECIPIENTS/CN=GWADDR/CN=HQ3.EM4.KIRK STEVENS>, Giles, Valerie </O=ENRON/OU=NA/CN=RECIPIENTS/CN=GWADDR/CN=HQ3.EM4.VALERIE GILES>, Lindholm, Tod A. </O=ENRON/OU=NA/CN=RECIPIENTS/CN=TLINDHO>, Anderson, Michael </O=ENRON/OU=NA/CN=RECIPIENTS/CN=NOTESADDR/CN=8ED97797-486C42F8-862567D8-481BDA>, Meers, Thomas </O=ENRON/OU=NA/CN=RECIPIENTS/CN=TMEERS>, Copeland, Erin </O=ENRON/OU=NA/CN=RECIPIENTS/CN=ECOPELA>, Dodson, Keith </O=ENRON/OU=NA/CN=RECIPIENTS/CN=KDODSON>
+CC: Hayslett, Rod </O=ENRON/OU=NA/CN=RECIPIENTS/CN=RHAYSLE>
+Date: Thursday, October 18, 2001 4:48:13 GMT
+Subject: 
+
+Rod and I are meeting with Stan Monday afternoon, October 22, to talk about the 4th Quarter.  I have listed below the latest IBIT impact to Enron for the 4th Quarter that I have.  Please let me know if there are any changes and provide any variance explanations if necessary.  
+
+PGG  $28.0
+EREC $53.2
+Azurix  ($24.2) including Marlin
+Clean fuels ($21.1)
+EGAS  ($14.1)
+EEOS ($26.6)
+
+Thanks
+
+Tracy

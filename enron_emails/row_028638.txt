@@ -1,0 +1,14 @@
+Dutch,
+
+Please give me a call @ 212.589.6260, so we can discuss the attached
+spreadsheet.  It includes your futures position, option delta, and overall
+delta broken down by month (NYMEX-NG).
+
+
+ <<enron delta breakdown.xls>>
+
+Thank you,
+
+Stephen
+
+ - enron delta breakdown.xls 

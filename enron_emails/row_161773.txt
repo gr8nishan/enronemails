@@ -1,0 +1,18 @@
+All, 
+
+The Cube is being processed now. I'll alert Adam and Justin when 
+it's completed.
+
+At this moment the exact cause is unknown. However the error 
+appears to have been an authenication error of the cube getting to 
+the FDYPIPELINEPROD database.  
+
+Changing the authenication from that provided by CORP domain to
+the database admin account and password solved the problem.
+
+I'll notify you all of the solution as soon as we determine what caused
+the failure.  In the meantime any reports rerun after the cube finishes procesing
+should have the most recent data.
+
+Thanks, 
+Kim

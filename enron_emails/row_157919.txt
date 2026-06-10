@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Order No. 637 Customer Mtg. Conference room 7C1
+
+Date:		11/27/2000
+Time:		1:30 PM - 2:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,24 @@
+Maria,
+
+Try these...
+
+GDP-ELPO/SANJUA
+GDP-ELPO/PERM2
+GDP-SOCAL
+
+I'm still working on those other curves.
+
+Mat
+
+
+
+ -----Original Message-----
+From: 	Van houten, Maria  
+Sent:	Wednesday, September 26, 2001 10:58 AM
+To:	Smith, Matt
+Subject:	Daily gas prices
+
+Hi Matt,
+I need to pull some daily gas settlement prices from the Oracle database in Houston.  I'm looking for El-Paso San Juan, El-Paso Permian and Topock.  Do you know the codes those for those points?  
+Thanks,
+Maria

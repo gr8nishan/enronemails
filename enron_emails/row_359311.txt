@@ -1,0 +1,11 @@
+
+Return Receipt
+
+ Your
+ document:
+
+ was received Mailbox - Gas Daily/HOUSTON/Resource Data International@platts
+ by:
+
+ at:          01:23:01 PM MST Today
+

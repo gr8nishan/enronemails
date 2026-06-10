@@ -1,0 +1,20 @@
+You may now access the Hours database.
+
+Thanks,
+Roxanne
+
+ -----Original Message-----
+From: 	Saldana, Roxanne  
+Sent:	Wednesday, June 06, 2001 8:07 AM
+To:	Saldana, Roxanne; Eiben, Michael; Cook, Diane H.; Giron, Darron C.; Love, Phillip M.; Keiser, Kam; Saladino, Jane S.; McLaughlin Jr., Errol; Wynne, Rita; White, Stacey; Murphy, Melissa Ann; Ratnala, Melissa K.; Allen, Thresa A.; Farmer, Daren J.; Baumbach, David; Flynn, Irene; Moorer, Torrey; Abel, Chris; Dudley, Cheryl; Lombardi, Kelly; Lambert, Karen; Valdes, John; Hunter, Larry Joe; Thorne, Mark D.; Bryan, Linda S.; Ayala, Susie; Boals, Adrial; Carrizales, Blanca; Miroballi, Angelo; Coleman, Tandra
+Cc:	Gossett, Jeffrey C.; Baxter, Bryce; Kelly, Katherine L.; Theriot, Kim; Thomas, Sheri; Gilley, Carolyn; Superty, Robert; Olinger, Kimberly S.; Bussell l, Kathryn; Snow, Karen; Terry, Edward; Wilson, Shona; Greif, Donna; Smith, George; Lamadrid, Victor; Kelly, Katherine L.; Scribner, James; Nicholie, Suzanne
+Subject:	RE: OPM Hours Survey - May 2001
+
+If anyone is currently in the hours database, please close out of Access completely.  It has been corrupted and it needs to be replaced.  I will let you know when this has been completed.
+Thanks,
+Roxanne
+
+
+
+
+

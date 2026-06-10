@@ -1,0 +1,44 @@
+This is the memo crafted by Andrew Parsons that was sent to the traders last week regarding their back-up spots on the 30th floor of ECN during the remainder of the construction in ECS.  You and Greg were copied on the original send of this memo.  --Sally 
+
+ -----Original Message-----
+From: 	Beck, Sally  
+Sent:	Friday, October  5, 2001 4:04 PM
+To:	Davis, Dana; Benson, Robert; Quenet, Joe; Broderick, Paul J.; Gupta, Gautam; Thomas, Paul; Stepenovitch, Joe; Campbell, Larry; Makkai, Peter; Phillips, William; Rogers, Benjamin; Sturm, Fletcher J.; Ballato, Russell; Simpson, Erik; Lorenz, Matt; Baughman Jr., Don; Kinser, John; Errigo, Joe; Valdes, Maria; Carson, Mike; Hernandez, Juan; Garcia, Miguel; Laurent, Dean; Podurgiel, Laura; Gilbert-smith, Doug; King, Jeff; Forney, John M.; Schiavone, Paul; Saibi, Eric; Arora, Harry; Stalford, Robert; Wang, Steve; Gualy, Jaime; Chen, Hai; Will, Lloyd; May, Tom; Miller, Jeffrey; Coulter, Kayne; Dean, Clint; Gilbert, Gerald; Burnett, Lisa; Choate, Jason; Lotz, Gretchen; Hansen, Patrick; Rust, Bill; Bentley, Corry; Day, Smith L.; White, Stacey W.; Allen, Thresa A.; Evans, Casey; Vinson, Donald Wayne; Dahlke, Andrea; Carter, Tim; Chapman, Tom; Franklin, Warrick; Mattox, Michael; Estrada, Israel; Stevens, Martha; Le, Trang; Rivera, Patricia; Fayett, Juana; Durham, Kim; Grace, Rebecca M.; Black, Tamara Jae; Shoemake, Lisa; Hennessy, Sonia; Guerra, Claudia; Kinsey, Lisa; Wesneske, Brian; Pendergrass, Cora; Haynes, Daniel; Brady, Kevin; Lenart, Kirk; Straight, Margie; Schrab, Mark L.; Gilmore, Tammy; Dempsey, Wes; Hall, Bob M; Superty, Robert; Ordway, Chris; Sanchez, Christina; Prudenti, Dan; Collins, Joann; Homco, Meredith; Ramirez, Robert; Dinari, Sabra L.; Carter, Tamara; Lamadrid, Victor; Olsen, Michael; Muzzy, Charles T.; Smith, George; Villarreal, Jesse; Trofholz, Lisa; Lisk, Daniel; Adams, Jacqueline P.; Sutherland, Jan; Groenewold, Shannon; Mendel, Shelly; Brewer, Stacey J.; Christiansen, Suzanne; Evans, Ted; Spiegelhauer, Walter; Chavez, Alejandra; Kulic, Sladana-Anna; Bike, Anne; Mills, Bruce; McLaughlin Jr., Errol; Royed, Jeff; Gossett, Jeffrey C.; Taylor, Joey; Keiser, Kam; Heu, Mog; Jones, Monte; Winfree, O'Neal D.; Love, Phillip M.; Palmer, B. Scott; Lavorato, John; Kitchen, Louise; Lewis, Andrew H.; Storey, Geoff; Shively, Hunter S.; Williams, Jason (Trading); Cuilla, Martin; Mims, Patrice L.; Donohoe, Tom; Mckay, Brad; Keavey, Peter F.; Brawner, Sandra F.; Hendrickson, Scott; Neal, Scott; Zipper, Andy; Quigley, Dutch; Arnold, John; Griffith, John; May, Larry; Maggi, Mike; Lagrasta, Fred; Farmer, Daren J.; Baumbach, David; Bass, Eric; Schwieger, Jim; Parks, Joe; Martin, Thomas A.; Ermis, Frank; Reitmeyer, Jay; Holst, Keith; Gay, Randall L.; Allen, Phillip K.; Saldana, Alex; Jackson, Brandee; Rangel, Ina; Hogan, Irena D.; Bates, Kimberly; Choate, Heather; Swinney, John; Sharma, Shifali; Prejean, Frank; Bennett, Joel; Harding, Jason; Glover, Sheila; Carrington, Clara; Casimir, Reno; Hall, D. Todd; Thomas, Sheri; Reck, Daniel; Arnold, Matthew; Kravas, Christopher; Ashman, John; Beckstead, Jason; Arendes, Mike; Perun, Mike; Carey, Brad; Olitsky, Sandy; Landry, Valerie; Auzenne, Chevondra; Mcclellan, George; Pennix, Chad; Massey II, John; Pazos, Juan; Mcgowan, Kevin; Hochschild, Lenny; Sonesson, Martin; Wharton, Marc; Groves, Eric; Whitehead, Jonathan; Robinson, Ted; Economou, Frank; Gagliardi, Larry; De La Ossa, Mario; Goughary, Jim; Berry, Philip; Mulholland, Sarah; Wilson, John; Danaher, Patrick; Fuller, Robert; Jackson, Lee; Hicks, W. Wade; Story, S. Craig; Bogucki, Robert; Vitali, Lisa; Metry, Adam; Elliott, Steven M.; Weaver, Vickie J.; Engberg, Alan; Nowlan Jr., John L.; LeBroc, Christian; Tellez, Tomas; White, Bill; Loosley, David; South, Chad; Gasper, Michael J.; Norman, Ina; O'toole, Audry; Rambin, Valarie; Posway, James; Tawney, Mark; Piekielniak, Elsa; Vu, Steven; Ramachandran, Sandeep; Gil, Eduardo; Nguyen, Michael; Ribeiro, Claudio; Dinh Le, Huy; Crane, Bob; Tamm, Mike; Comeaux, Clinton; Conner, Andrew R.; Daniel, John; Deadwyler, Erik; Epstein, Jay; Richard, Robert; Hermans, Greg; O'Donnell, Kevin; Keenan, Sean; Mao, Shari; Ihrig, Chad; Wilder, Wesley; Asterman, Tim; Haney, Lori; Morris, Stella L.; Newton, Jerry; Zacouras, Nick
+Cc:	Piper, Greg; Pickering, Mark; Parsons, Andrew; Harrington, Stephen R.; Bucknell, Martin; Rub, Jenny
+Subject:	Enron Center South (ECS) Move Back-up Plan
+
+
+
+
+A backup seat and a backup computer have been assigned to you.  Please read this communication in detail.
+
+
+Purpose:  Net Works has developed a backup plan for possible work stoppages after moving to the new building.  A wider business continuity plan will be rolled out next year.
+
+Location:  Large areas of the 30th and 31st floors of the current building, Enron Center North, will be set aside for recovery purposes.  Your name has been put on the list and you will be notified once the seat assignments are finalized.  Locations will also be posted at the entryways on the 30th and 31st floors.
+
+Timing.  Through November, backup seats assignments will be announced as each trading group moves to the new building.  The backup seats will be available at least to January 1st.
+
+Testing.  Test times to try the backup PC and to familiarize yourself with your backup location will be announced by the IT team as the locations are finished.
+
+Telephones.   Only regular phones will be available.  For those with speed dial phones, the IT team will download the numbers and leave them on a piece of paper at your seat assignment.  Because the numbers change frequently, we ask that you rely on keeping track of the numbers yourself and use the number lists as a last resort.
+ 
+Other supplies.  The IT team is not responsible for non-technical or special needs.  If you rely on hard copy forms, address books, etc, you will need to be sure to leave appropriate supplies when you test the computer, or bring supplies along if you are asked to move to your backup seat.
+
+Limited Access.  The backup floor is not meant as a backup day-to-day work environment.  To keep the equipment functioning and secure, we plan to limit access except for test times and if we need to invoke the plan because of a work stoppage.  
+
+Escalation Procedures.  The plan will be  as follows:  
+
+I.	During regular business hours
+
+A.  Announcement.  You will be notified via the PA system if you need to move to the backup location.  
+
+-OR-
+
+B.  No Announcement.  If an obvious problem like a fire or power shutdown occurs, for example, all personnel with a seat assignment will be expected to make their way to their backup seat without notification.
+
+
+II.	After hours
+
+For after hours issues, greeters will announce the move to the backup location as people arrive to work.  E-mails and voice mails will also be distributed.
+

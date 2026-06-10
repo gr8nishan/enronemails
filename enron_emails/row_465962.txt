@@ -1,0 +1,12 @@
+We have been asked to reclassify the Merchant Assets on the DPR.  Currently, these assets are shown below the total trading line of the DPR, because, as per the risk policy, they should not be considered when assessing trading activities against the trading limits.
+
+By the end of this week, we plan to show the merchant assets P&L for each group separately under the appropriate business, and then reverse the P&L at the bottom of the DPR to arrive at total trading P&L. Currently, there are no plans to allocate Merchant Asset VAR or positions separate business units.  In order to show total Merchant Asset P&L, positions and VAR the Merchant Asset summary currently at the bottom of the DPR will be retained.
+
+I am attaching a sample version of the changes discussed above.  Please call me at X39123 if you have any questions or concerns about these changes.
+
+Thank you,
+
+Shona Wilson
+Director, Global Risk Operations.
+
+ 

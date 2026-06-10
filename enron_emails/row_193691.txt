@@ -1,0 +1,13 @@
+I have already asked Paul about this, but I wanted to send this as kind of a reminder.
+David Porter from Real Time would like the following files restored from Tape Backup:
+
+P:\RealTime\Increment\Windows2000\AugTradingPorter.xls
+P:\ReslTime\Increment\Windows2000\AugServicesPorter.xls
+
+Thanks in advance.
+
+Michael Tully
+Application Support, Portland
+(503)464-7790 Desk
+(503)807-7862
+michael.tully@enron.com

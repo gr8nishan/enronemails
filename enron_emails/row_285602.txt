@@ -1,0 +1,9 @@
+IN
+
+ -----Original Message-----
+From: 	O'Rourke, Ryan  
+Sent:	Wednesday, November 07, 2001 9:45 AM
+To:	Grigsby, Mike
+Subject:	O:/ECT_Trading...
+
+Would you prefer, or not, that the price sheet and the position report that I run be in the ECT_Trading folder?

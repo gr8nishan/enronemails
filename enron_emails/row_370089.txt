@@ -1,0 +1,28 @@
+
+
+
+We agree
+
+
+
+
+
+"Eileen Ponton" <kponton@duke-energy.com> on 05/02/2001 10:56:36 AM
+
+To:   David Avila/LSP/ENSERCH/US@TU, Charlie Stone/Texas Utilities@TU, Melissa
+      Jones/Texas Utilities@TU, HPL.SCHEDULING@ENRON.COM, LIZ.BELLAMY@ENRON.COM
+cc:
+Subject:  noms/actual vols for May 1st
+
+
+
+nom       mcf       mmbtu
+47,500         43,506         44,681
+
+Nom:
+9:00 to 14:00  30,000 (5 hours)
+14:00 - 4:00   60,000 (10 hours)
+4:00 to 9:00   40,000 (5hours)
+
+
+

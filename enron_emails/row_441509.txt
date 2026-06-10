@@ -1,0 +1,22 @@
+
+--------------------------
+Rick S.
+
+
+-----Original Message-----
+From: enron_update@concureworkplace.com <enron_update@concureworkplace.com>
+To: Shapiro, Richard <Richard.Shapiro@ENRON.com>
+Sent: Tue Nov 20 13:51:35 2001
+Subject: <<Concur Expense Document>> - November, 2001
+
+The following expense report is ready for approval:
+
+Employee Name: Linda  . Robertson
+Status last changed by:  Automated Administrator
+Expense Report Name: November, 2001
+Report Total: $2,279.96
+Amount Due Employee: $2,279.96
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

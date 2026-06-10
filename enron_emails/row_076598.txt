@@ -1,0 +1,80 @@
+If they are all in the coal group and we get all of the coal curves and transport curves, then the answer is yes.
+
+ -----Original Message-----
+From: 	Imai, Rika  
+Sent:	Wednesday, August 08, 2001 7:08 PM
+To:	Presto, Kevin M.
+Cc:	Allen, Diana; Kaniss, Jason
+Subject:	FW: Permissions for Power curves
+
+
+Kevin,
+
+Please let me know if all the following people should have access to the power curves.  Hopefully this should resolve any outstanding issues with the power information.
+
+frank prejean - risk manger
+matthew condon - risk analyst
+jay yu - risk analyst
+jay cho - risk analyst
+jay vandenberg - risk analyst
+chad pennix - coal trader
+john massey - coal trader
+kevin mcgowan - vp coal trading
+
+
+ -----Original Message-----
+From: 	Allen, Diana  
+Sent:	Wednesday, August 08, 2001 11:08 AM
+To:	Imai, Rika
+Cc:	Prejean, Frank; Condon, Matthew; Yu, Jay; Cho, Jae; Vandenberg, Jay; Pennix, Chad; Massey II, John; Mcgowan, Kevin; Jahnke, John
+Subject:	FW: Permissions for Power curves
+
+Rika,
+
+The following list of people have requested permissions to view our Power Forward curves.
+
+Please forward this email as your approval to our DBA, Andy Jahnke,  (email: john.jahnke@enron.com <mailto:john.jahnke@enron.com> ) and he will take care of granting the necessary permissions.
+
+Permissions needed:
+Database:  tdsprod
+Schema:  pds
+Tables (Read only permissions)
+	Power_forward_prices
+	Regions
+
+Thanks,
+
+Diana
+
+ -----Original Message-----
+From: 	Condon, Matthew  
+Sent:	Wednesday, August 08, 2001 10:47 AM
+To:	Allen, Diana
+Subject:	RE: Permissions for Power curves
+
+frank prejean - risk manger
+matthew condon - risk analyst
+jay yu - risk analyst
+jay cho - risk analyst
+jay vandenberg - risk analyst
+chad pennix - coal trader
+john massey - coal trader
+kevin mcgowan - vp coal trading
+ 
+ -----Original Message-----
+From: 	Allen, Diana  
+Sent:	Wednesday, August 08, 2001 10:27 AM
+To:	Condon, Matthew
+Cc:	Imai, Rika
+Subject:	Permissions for Power curves
+
+Matt,
+
+If your group does not yet have permissions for our power forward curves tables, I will email our DBA and make the request.
+
+I need to know the names of the people that need permissions.  If you want IT development, than include your IT person as well.
+
+Thanks,
+
+Diana
+X35356

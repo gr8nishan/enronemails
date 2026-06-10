@@ -1,0 +1,14 @@
+All,
+
+In conjunction with the on-going TAGG/ERMS database migration to Oracle 8i, we are also converting our ERMS Reports to Oracle 6i Reports.
+
+In regard to the Reports screen in ERMS launched from runm, where ERMS reports like the TopPage, Forwards and Options Detail are printed from, could you please provide us a list of reports that you also print to "FILE", that is, instead of printing the report to a printer, you print the report to a file.
+
+Please forward this to anyone in your group who is also using ERMS Reports.
+
+If you have any questions or concerns, please do not hesitate to contact either myself, Francis Lim (x35906), or Jeremy Wong (x30573).
+
+Thanks & regards,
+
+Karima Husain
+x57252

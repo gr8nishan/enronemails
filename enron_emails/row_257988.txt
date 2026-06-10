@@ -1,0 +1,4 @@
+"ANNGTC" folder has been created in \\gthou-dv01\common\Marketing\ <file://\\gthou-dv01\common\Marketing\> with full access for users listed below. 
+Changes will take effect after reboot. 
+Nancy Bagot and Pat Shortridge are not ETS users, so I have sent a request to CORP-IRM to add them to the appropriate security group that I created for this folder. I will notify you once they get added to the group. 
+Thanks!

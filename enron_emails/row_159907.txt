@@ -1,0 +1,5 @@
+The Keystone capacity at 500 psig suction pressure & 800 psig discharge pressure
+ Summer:	95 mmcf/d
+ Winter	100 mmcf/d
+
+Mansoor

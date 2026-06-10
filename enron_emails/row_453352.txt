@@ -1,0 +1,17 @@
+11:30:57 Synchronizing Mailbox 'Sanders, Richard B.'
+11:30:57 Synchronizing Hierarchy
+11:30:57 Synchronizing Favorites
+11:30:57 Synchronizing Folder 'Inbox'
+11:30:58 	   1 item(s) added to offline folder
+11:30:58 Synchronizing Folder 'Outbox'
+11:30:58 Synchronizing Folder 'Sent Items'
+11:30:59 Synchronizing Folder 'Calendar'
+11:30:59 Synchronizing Folder 'Contacts'
+11:30:59 	   1 view(s)/form(s) updated in offline folder
+11:30:59 Synchronizing Folder 'Drafts'
+11:30:59 Synchronizing Folder 'Journal'
+11:30:59 Synchronizing Folder 'Notes'
+11:30:59 Synchronizing Folder 'Tasks'
+11:31:00 Synchronizing Views
+11:31:00 Synchronizing Forms
+11:31:00 Done

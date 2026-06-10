@@ -1,0 +1,11 @@
+Hi Phillip,
+Below are Souads delta positions.  The highlighted curves have no mappings associated with them.  This means that no VaR is being picked up on them.  Let me know where they need to mapped and I will get it done.  This should fix the problem we are having with her VaR.
+
+Basically her hedges are not being captured.....
+
+Bharat
+
+
+ 
+
+<Embedded Picture (Metafile)>

@@ -1,0 +1,21 @@
+Changing Your HotTapRAS Password
+If you'd like to change your HotTapRAS password (to match your Win2000 password for example), complete the following:
+Launch your HotTapRAS application from the desktop (GVA, TMS, TRS, TAS, etc)
+When prompted, login with your current password.
+Once the application starts, press the CTRL AND F1 button simultaneously and the following box will appear.
+ 
+	Select the Change Password option.
+ 
+	Enter your old password in the Old Password box and put the new password in both the New Password box and the Confirm New Password box.  Select OK.  The password is now changed. 
+If you have further questions, feel free to contact the Help Desk.  Thanks! 
+
+:______
+  Tyler A Theobald
+      ETS Omaha IT
+      402-398-7247
+Help Desk: 402-398-7454
+__________________________________________________________________________
+
+
+<Embedded Picture (Metafile)>
+<Embedded Picture (Metafile)>

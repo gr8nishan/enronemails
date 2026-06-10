@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Don C. Baughman Jr
+Status last changed by:  Automated Administrator
+Expense Report Name: Hourly Monthly Mtg.
+Report Total: $342.09
+Amount Due Employee: $342.09
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

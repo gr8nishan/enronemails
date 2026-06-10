@@ -1,0 +1,3 @@
+Check out the following link for a good free source of Nymex HH NG quotes and charts.
+
+http://www.futuresource.com/quotes/quotes.asp?symbols=NG&options=NGU01&type=optfut,optindex&fmt=o

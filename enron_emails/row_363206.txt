@@ -1,0 +1,12 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Car in shop
+
+Date:		12/6/2000
+Time:		8:00 AM - 8:00 AM (Central Standard Time)
+Not for public viewing
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

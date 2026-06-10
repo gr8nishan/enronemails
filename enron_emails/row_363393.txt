@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Monthly Power Testing Mtg. w/ Arthur Anderson - Jennifer Stevenson, Jennifer Muse, Linda Norman (Conf. Rm.3127 -Jennifer Staton 5-3762)
+
+Date:		12/12/2000
+Time:		3:30 PM - 4:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

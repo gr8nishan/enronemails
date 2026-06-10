@@ -1,0 +1,13 @@
+CSU transfer from LT-SW to ST-WR for July 01:
+
+Deal  666306
+Amount: $956,939
+LT-SW will be paying ST-WR for the position transferred. 
+
+Deal  573463 (LT-SW sell to CSU) zeroed out July '01 strip
+Deal  576470 (ST-WR sell to CSU) added July '01 strips
+
+
+
+Let me know if you have any questions,
+Heather

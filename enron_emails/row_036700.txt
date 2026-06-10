@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Richard A. Dietz Mr.
+Status last changed by: Alma S. Green
+Expense Report Name: RD3802
+Report Total: $1,217.48
+Amount Due Employee: $1,217.48
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

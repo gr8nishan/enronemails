@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Zachary D. Costello
+Status last changed by:  Automated Administrator
+Expense Report Name: ZC
+Report Total: $65.40
+Amount Due Employee: $65.40
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

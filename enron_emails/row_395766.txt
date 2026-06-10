@@ -1,0 +1,6 @@
+For Earth_Sat and Weather Bank:
+ - What are teh business arangements. How much $$$. How is it alocated.
+ - Get historical Billing.
+ - Go directly in to Database. 
+Assigned to: CN=Geir Solberg/OU=PDX/O=ECT
+Updated by: CN=Geir Solberg/OU=PDX/O=ECT

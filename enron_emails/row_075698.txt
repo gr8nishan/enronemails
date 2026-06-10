@@ -1,0 +1,59 @@
+
+
+Start Date: 10/13/01; HourAhead hour: 9;  No ancillary schedules awarded.  Variances detected.
+Variances detected in Energy Import/Export schedule. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001101309.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- Energy Import/Export Schedule ----
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 9 / Preferred:   0.00 / Final:   0.01)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/13/01
+  TIE_POINT: SYLMAR_2_NOB
+  INTERCHG_ID: EPMI_CISO_RED
+  ENGY_TYPE: WHEEL
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/13/01
+  TIE_POINT: MALIN_5_RNDMTN
+  INTERCHG_ID: EPMI_CISO_YELLOW
+  ENGY_TYPE: WHEEL
+*** Final schedule not found for preferred schedule.
+     Details:
+
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/13/01
+  TIE_POINT: PVERDE_5_DEVERS
+  INTERCHG_ID: EPMI_CISO_YELLOW
+  ENGY_TYPE: WHEEL
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 9 / Preferred:   0.00 / Final:  75.00)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/13/01
+  TIE_POINT: MALIN_5_RNDMTN
+  INTERCHG_ID: EPMI_CISO_YELLOW2
+  ENGY_TYPE: WHEEL
+$$$ Variance found in table tblINTCHG_IMPEXP.
+     Details: (Hour: 9 / Preferred:   0.00 / Final:  74.99)
+  TRANS_TYPE: FINAL
+  SC_ID: ECTRT
+  MKT_TYPE: 2
+  TRANS_DATE: 10/13/01
+  TIE_POINT: PVERDE_5_DEVERS
+  INTERCHG_ID: EPMI_CISO_YELLOW2
+  ENGY_TYPE: WHEEL
+

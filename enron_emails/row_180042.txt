@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Jennifer J. Fraser
+Status last changed by:  Automated Administrator
+Expense Report Name: JF091301
+Report Total: $37,608.64
+Amount Due Employee: $37,608.64
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

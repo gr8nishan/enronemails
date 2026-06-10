@@ -1,0 +1,22 @@
+Tara and Matt,
+
+
+Following is the list of error message for west pl 4/26/2001 - 4/27/2001 as of this morning ----
+
+
+Pipeline Name				Msg_Received_DTM		Msg_Desc							Status
+---------------------------------------		------------------------------------	-----------------------------------------------------------				-------------------------------------
+N/A					N/A				N/A								N/A
+
+
+
+
+
+
+Status of Questar web site --
+
+transform code for Questar has been modified, tested and put back to production yesterady, that fixed problem caused by change web page format on Questar site.
+		
+
+
+Eddie

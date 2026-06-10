@@ -1,0 +1,52 @@
+Over the last few months, we have been discussing our standard E-mail 
+platform with you, our customer.  Your feedback from the various 
+demonstrations, surveys and Technology Showcases validated that E-mail is a 
+vital part of your ability to communicate effectively.  However, your 
+feedback also indicated that you need your E-mail client to have additional 
+functionality and increased integration with other applications you use.  
+Therefore, to meet the demands of our fast-paced business, Enron Net Works is 
+standardizing our E-mail platform by deploying Microsoft Outlook 2000 to all 
+the Business Units we currently support for messaging.  (Project plans for 
+EBS, EES and Azurix are still being finalized and will be communicated 
+separately.)
+
+This conversion from Lotus Notes to Outlook 2000 will improve your ability to 
+communicate and provide a more consistent look and feel across the standard 
+office applications you use on a daily basis.  We are excited about this 
+opportunity to provide a more robust, full function solution for your 
+messaging needs.   To provide you with additional details about the 
+conversion from Lotus Notes to Outlook 2000, we are including a list of 
+frequently asked questions about this project.
+
+How does this project affect me?
+Your current Lotus Notes E-mail system will be converted to Microsoft Outlook 
+2000.
+
+What is Microsoft Outlook 2000?
+Outlook 2000 is the messaging client you will use to read your E-mail, update 
+your calendar and personal address book, record to do lists, etc.
+
+Why are we switching to Outlook 2000?
+Outlook 2000 integrates more effectively with our new operating system, 
+Windows 2000, and the Microsoft products that Enron currently uses. With 
+Outlook 2000, we can provide you with a more robust mail platform including 
+the following new features:
+
+Instant Messaging ) Ability to send person-to-person, immediate, pop-up 
+messages.
+Improved Palm/CE Synchronization ) Allows for simpler and quicker updates of 
+your hand held device from multiple places.
+Conferencing Server ) Ability to conduct video conferences from your desktop.
+Web Access ) Ability to retrieve your Enron E-mail via a browser.
+Fax Integration ) Ability to send/receive faxes from your E-mail Inbox.
+Voice Mail Integration ) Ability to have your voice mail delivered to your 
+E-mail Inbox for retrieval.
+
+When will the Outlook 2000 rollout start and when will I get it?
+The pilot will begin in late October with the production rollout beginning in 
+late November.  We are finalizing our Business Unit rollout schedule.  
+Additional information will be provided to all business units as it becomes 
+available.  Project updates will be posted on the Project section of the IT 
+Central web site at http://itcentral.enron.com.  Additionally, you may send 
+questions to Outlook.2000@enron.com, and a member of the project team will be 
+happy to address these individually.

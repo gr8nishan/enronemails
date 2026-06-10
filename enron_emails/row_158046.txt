@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Non Grid AM Process Meeting - Jan, John, Jerry M, Mike Bryan  conference room 4194
+
+Date:		9/6/2000
+Time:		10:00 AM - 11:00 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

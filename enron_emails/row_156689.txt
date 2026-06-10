@@ -1,0 +1,1 @@
+The fix for remedy ticket ETS200000031431 has been migrated to model office and is ready for testing. The Nom volumes were doubled for contracts that Nomed in cycle 0 and cycle 1. 

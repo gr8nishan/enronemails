@@ -1,0 +1,11 @@
+	TASK ASSIGNMENT
+
+
+Task Priority:		1
+Task Due On:		10/4/1999
+Task Start Date:	10/4/1999
+
+For Earth_Sat and Weather Bank:
+	- What are teh business arangements. How much $$$. How is it alocated.
+	- Get historical Billing.
+	- Go directly in to Database. 

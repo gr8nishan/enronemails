@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by: Kim D. Brocken
+Expense Report Name: Customer Outing - Crawfish Boil Party
+Report Total: $820.44
+Amount Due Employee: $820.44
+Amount Approved: $820.44
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: In Progress
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

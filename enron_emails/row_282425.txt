@@ -1,0 +1,32 @@
+Company: 002909     Arng: 58654-00062     Eff Date: 2001-11-08
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     6,179                 6,000
+Working                       6,179                 6,000
+Capacity Allocation           5,590                 5,428  CCD
+Confirmed                     5,590                 5,428
+
+
+Company: 002909     Arng: 63115-00074     Eff Date: 2001-11-08
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                    19,980                19,400
+Working                      19,980                19,400
+Capacity Allocation          18,073                17,549  CCD
+Confirmed                    18,073                17,549
+
+
+Company: 002909     Arng: 70198-00010     Eff Date: 2001-11-08
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                    25,001                24,275
+Working                      25,001                24,275
+Capacity Allocation          22,615                21,959  CCD
+Confirmed                    22,615                21,959
+

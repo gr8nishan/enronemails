@@ -1,0 +1,31 @@
+Dear Daren:
+
+Thank you for ordering from Footlocker.com
+?	Order Number:    1206478.00
+?	Customer Number: 2481611
+?	Your order will ship within approximately 24 hours upon credit card company approval.
+
+Your order detail:
+--------------------------------------------------------------------------------------
+Order# 1206478.00	Received on:  July 18, 2001
+
+Shipping to:
+
+	Daren Farmer
+	2747 Meadow Tree
+	Spring
+	TX, 77388
+	281-288-8251
+
+Qty	Price		Product No.	Description
+---------------------------------------
+1	$29.99	39362101	Nike Men's Air Team Unite(10.5 | White/Black)
+
+
+Subtotal:	$29.99
+Tax:		$2.68
+Shipping:	$6.99
+Discounts:	($0.00)
+Credits:	($0.00)
+---------------------------------------
+Total:	$39.66

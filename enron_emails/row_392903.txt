@@ -1,0 +1,31 @@
+Max - Complete. 
+Note: At POI 62137 the dates are from 12/01 - 12/12???  Is this okay?
+Let me know -  thanks
+James Hungerford 
+713.345.4117 
+james.hungerford@enron.com 
+
+
+ -----Original Message-----
+From: 	Doner, Max  
+Sent:	Friday, January 11, 2002 4:32 PM
+To:	Hungerford, James
+Cc:	Love, Phillip M.
+Subject:	Sitara price changes for December 2001
+
+James,
+
+Please change the prices in Sitara for December 2001 as follows:
+
+Deal No.	POI	Price
+
+643945		23059	$2.21055   xx 
+
+1057660	25412	$2.35241 xx 
+1057660	96251	$2.35241 xx 
+1057660	810160	$2.35241 xx 
+1057660	23059	$2.35241 xx 
+1057660	62137	$2.35241 xx Flow is only from 12/01 - 12/12??? Is this Okay???
+
+Thanks,
+Max

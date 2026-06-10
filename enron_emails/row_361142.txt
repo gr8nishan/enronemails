@@ -1,0 +1,6 @@
+Casey,
+
+Because all of the desks in NetCo are brand new, you will need create all of the default desk records for each trader in EOL Admin.  Otherwise none of the new deals will bridge.
+
+Regards,
+Will

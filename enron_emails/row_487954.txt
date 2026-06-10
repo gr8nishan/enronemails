@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Thane T. Twiggs
+Status last changed by:  Automated Administrator
+Expense Report Name: Thane Twiggs 9/21/01-10/10/01
+Report Total: $1,620.00
+Amount Due Employee: $1,620.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

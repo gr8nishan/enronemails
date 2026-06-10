@@ -1,0 +1,13 @@
+Summary of Activity....
+
+Buyer		PO#	POI		Dekatherm 	 Rate/Dth 	 Rate_Type	 Invoice Amount 
+Astra Power	27502	500621		7,216 	 	$0.0500 	Total		 $432.96 
+USGT		27268	500617		20,000 	 	$0.0800 	Total	 	$1,600.00 
+USGT		27268	500617  	25,000 	 	$0.0800 	Total		$2,000.00 
+USGT		27268	500617		18,000 	 	$0.0600 	Total	 	$1,080.00 
+USGT		27268	500617		20,000 	 	$0.0500 	Total	 	$1,600.00 
+USGT		27268	500622		10,800 	 	$0.0800 	Total	 	$864.00 
+USGT		27268	500622		38,531 	 	$0.0900 	Total		$3,467.79 
+USGT		27268	500622		6,879 	 	$0.0500 	Total	 	$343.95 
+Richardson	27249	500622		25,000 	 	$0.0200 	Daily	 	$850.00 
+TOTALS				171,426 				 	$12,238.70 

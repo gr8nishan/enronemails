@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Sara  . Shackleton
+Status last changed by:  Automated Administrator
+Expense Report Name: Sara Shackleton
+Report Total: $370.42
+Amount Due Employee: $370.42
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

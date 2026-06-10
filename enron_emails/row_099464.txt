@@ -1,0 +1,23 @@
+We also need to add a Physical/Financial flag.
+
+ -----Original Message-----
+From: 	Cross, Edith  
+Sent:	Thursday, June 21, 2001 2:44 PM
+To:	Zimmerman, Dayne; Bresnan, Neil; Stokley, Chris; Lee, Kenneth; Ha, Kenny; Yeargain, Scott; Kiatsupaibul, Seksan; Narongwanich, Wichai; Green, Shane; Young, Ress
+Subject:	Pass through items
+
+Here is a tentative list of pass through items that Chris Stokley and I came up with.  Please let Chris or me know if you have any other suggestions.  Thanks!
+
+Edith
+
+
+Pass through pricing:
+
+T&D
+ICAP
+Ancillary's (need 4 columns for future expansion)
+Congestion
+Line Losses
+Green (this is for renewable requirements)
+5 or so extra columns just in case we think of anything else
+

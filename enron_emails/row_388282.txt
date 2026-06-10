@@ -1,0 +1,21 @@
+
+
+
+
+Dear MONIKA,
+
+
+Your enrollment status has been changed from 'Enrolled' to 
+'Removed from course' for the following course:
+
+
+Course Title    : Applied Risk Management Principles
+Course Code     : ARMP-113001
+Course Type     : Instructor Led Course
+
+
+Starting Date   : Nov 30, 2001 8:00 AM
+Ending Date     : Nov 30, 2001 12:00 PM
+
+
+Thank you.

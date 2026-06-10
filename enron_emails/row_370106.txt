@@ -1,0 +1,30 @@
+
+
+
+We Agree
+
+
+
+
+"Eileen Ponton" <kponton@duke-energy.com> on 04/10/2001 11:50:01 AM
+
+To:   David Avila/LSP/ENSERCH/US@TU, Charlie Stone/Texas Utilities@TU, Melissa
+      Jones/Texas Utilities@TU, HPL.SCHEDULING@ENRON.COM, LIZ.BELLAMY@ENRON.COM
+cc:
+Subject:  NOMS / ACTUAL FLOW FOR 4/09/01
+
+
+
+60,000 RATE FOR 14 HOURS (9:00 am to 23:00)
+
+40,000 RATE FOR 10 HOURS  (23:00 to 9:00 am)
+
+
+NOM       MCF       MMBTU
+51,667         47,673         48,960
+
+
+BTU = 1.027
+
+
+

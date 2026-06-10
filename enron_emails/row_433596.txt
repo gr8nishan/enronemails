@@ -1,0 +1,24 @@
+FYI
+ Jim Derrick
+
+
+-----Original Message-----
+From: enron_update@concureworkplace.com@ENRON [NOTES:enron_update@concureworkplace.com@ENRON]
+To: James Derrick Jr. <jderric@enron.com>
+Sent: Thu Oct 11 01:23:02 2001
+Subject: <<Concur Expense Document>> - Trip to Washington
+
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: Trip to Washington
+Report Total: $1,430.80
+Amount Due Employee: $1,430.80
+Amount Approved: $1,430.80
+Amount Paid: $1,430.80
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

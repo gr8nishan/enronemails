@@ -1,0 +1,35 @@
+
+
+ -----Original Message-----
+From: 	Allen, Diana  
+Sent:	Tuesday, January 15, 2002 8:44 AM
+To:	Black, Tamara Jae
+Subject:	FW: Netco TDSP production database 
+
+TJ.
+
+Would you please let everyone know that our TDS database will go down Thursday afternoon, and will be available Friday morning.
+
+Thanks,
+
+Diana
+
+ -----Original Message-----
+From: 	Invedy, Tantra  
+Sent:	Monday, January 14, 2002 1:52 PM
+To:	Allen, Diana; Poston, David
+Cc:	Nat, Steve; Luu, Duong; DL-Oracle DBA
+Subject:	Netco TDSP production database 
+
+All,
+
+Here is the schedule for TDS databases on Netco: (as confirmed by Diana Allen)
+
+TDSP	:	Will be a copy from esttdsp as of Thursday, January 17 2002 at 4:00pm (the day before Netco goes live on Friday)
+TDST	:	Will be a copy from tds8itst. As requested, whenever the Netco production migration is completed, this will be refreshed from tape as of prior Dec 19 2001. 
+TDSD	:	Will be a copy from tds8idev. I have moved this database into a netco server.  As soon as Clement pushed the tnsnames.ora change, you will be able to connect to TDSD
+
+
+Please let me know if you have question or modification.
+
+Tantra.

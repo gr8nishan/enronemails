@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Proposed Agenda Meeting for Oct 5-6 (Winter Operations Meeting in Kansas City) in conference Room EB4102
+
+Date:		8/16/2000
+Time:		11:00 AM - 12:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

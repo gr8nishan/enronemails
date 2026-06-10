@@ -1,0 +1,3 @@
+I added a column to the ENA spreadsheet Shelley requested (as per Sheila's request).  The column shows from whom ENA permanently acquired the firm entitlement capacity.  It is called "Perm. Acq. from" and is located right after the firm entitlement columns.  nb
+
+ 

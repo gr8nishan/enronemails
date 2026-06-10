@@ -1,0 +1,22 @@
+FYI
+
+ -----Original Message-----
+From: 	eserver@enron.com@ENRON [mailto:IMCEANOTES-eserver+40enron+2Ecom+40ENRON@ENRON.com] 
+Sent:	Wednesday, April 11, 2001 11:52 AM
+To:	jderric@enron.com
+Subject:	<<Concur Expense Document>> - Coronado Club
+
+The Approval status has changed on the following report:
+
+Status last changed by:  Automated Administrator
+Expense Report Name: Coronado Club
+Report Total: $111.40
+Amount Due Employee: $111.40
+Amount Approved: $111.40
+Amount Paid: $0.00
+Approval Status: Pending
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

@@ -1,0 +1,7 @@
+All requested changes to points in the production PLE system must be sent to the PLE group by a TW business user (Facility Planning/Gas Control for physical points, Marketing for non-physical) via email in order for us to make the changes.  We cannot make changes to points based on testing defects. 
+
+If you have any questions please let me know.
+
+Thanks
+
+Linda

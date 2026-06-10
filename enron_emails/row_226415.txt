@@ -1,0 +1,23 @@
+
+
+Return-Path: <Dumouchel.Luc@hydro.qc.ca>
+Received: from asd8f6bd.hydro.qc.ca (gb8.hydro.qc.ca [199.22.61.2])	by mail.industrialinfo.com (42/8.11.0) with ESMTP id fACDc4M29712	for <gelliott@industrialinfo.com>; Mon, 12 Nov 2001 07:38:04 -0600
+Received: from msxsmtp03.vpi.hydro.qc.ca (msxsmtp03.vpi.hydro.qc.ca [199.22.5.214])	by asd8f6bd.hydro.qc.ca (8.11.0/8.11.0) with ESMTP id fACDZM101967	for <gelliott@industrialinfo.com>; Mon, 12 Nov 2001 08:35:22 -0500 (EST)
+Received: by msxsmtp03.vpi.hydro.qc.ca with Internet Mail Service (5.5.2653.19)	id <S2T5CNR5>; Mon, 12 Nov 2001 08:35:21 -0500
+Message-ID: <A771F55919EBD311BCD400508B139A6626C51A@msxsrvmtl3.vpi.hydro.qc.ca>
+From: Dumouchel.Luc@hydro.qc.ca
+To: gelliott@industrialinfo.com
+Cc: Viau.Denis@hydro.qc.ca
+Subject: Millstone 3
+Date: Mon, 12 Nov 2001 08:35:20 -0500
+MIME-Version: 1.0
+X-Mailer: Internet Mail Service (5.5.2653.19)
+Content-Type: multipart/alternative;	boundary="----_=_NextPart_001_01C16B7E.DF891980"
+X-Mozilla-Status2: 00000000
+
+
+Greg, 
+Would you please inform us about the status of Millstone 3. 
+Luc 
+Hourly trader 
+HQUS 

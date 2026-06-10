@@ -1,0 +1,10 @@
+The following points could potentially have flows to/from NGPL:
+
+
+
+Poi           Name
+
+6828         NGPL Gray
+6838         NGPL Eddy
+52862       NGPL Winkler
+6839         NGPL Hansford

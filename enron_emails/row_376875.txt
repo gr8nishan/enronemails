@@ -1,0 +1,22 @@
+fysicalll (sp?), weapon y???  what are yall talking about, stop confusing me!!!!!!!!
+
+ -----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Wednesday, January 30, 2002 12:52 PM
+To:	Winfree, O'Neal D.; Love, Phillip M.; Giron, Darron C.; Palmer, B. Scott; McLaughlin Jr., Errol
+Subject:	RE: Heads up
+
+Also, all physical weapon-X tabs are linking to an old east book.  I didn't touch that tab yet, we don't know if we're using weapon-X or sasqwatch.
+
+KK
+
+
+ -----Original Message-----
+From: 	Winfree, O'Neal D.  
+Sent:	Wednesday, January 30, 2002 11:53 AM
+To:	Keiser, Kam; Love, Phillip M.; Giron, Darron C.; Palmer, B. Scott; McLaughlin Jr., Errol
+Subject:	Heads up
+
+Hey Gang,
+
+Just a heads up, but you may need to edit your Copy Physical Macro in your P&L's that are saved in the Netco/Regions folder... The changes were simply renaming sheets in the Macro... O 

@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: MEH Misc. 07.09.01
+Report Total: $961.23
+Amount Due Employee: $916.25
+Amount Approved: $916.25
+Amount Paid: $916.25
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,2 @@
+I have added a swing on Mobil Oil and moved the Sale number over to the Swing 
+column for Equistar.

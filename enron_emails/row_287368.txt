@@ -1,0 +1,35 @@
+Mike Tully is going to work on this with you today.
+
+ -----Original Message-----
+From: 	Venkataswami, Vishwanatha  
+Sent:	Thursday, November 15, 2001 3:38 PM
+To:	Semperger, Cara
+Subject:	RE: DONALD ROBINSON DOES NOT HAVE PATH CONFIRMATION
+
+Please log on to this web site
+http://eapps.enron.com/login.asp
+
+Thanks,
+Vish
+x 53209
+
+
+ -----Original Message-----
+From: 	Semperger, Cara  
+Sent:	Thursday, November 15, 2001 05:31 PM
+To:	Venkataswami, Vishwanatha; Crooks, William
+Cc:	Robinson, Donald
+Subject:	DONALD ROBINSON DOES NOT HAVE PATH CONFIRMATION
+
+His attempts to get path confirmation he gets this error
+
+
+
+ACCESS VIOLATION AT ADDRESS 005096E9 IN MODULE "PATH CONFIRM.EXE" READ OF ADDRESS 00000000.
+
+
+He needs access asap.
+
+Thanks,
+
+Cara

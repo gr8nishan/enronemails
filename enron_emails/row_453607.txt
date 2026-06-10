@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Andrew  . Edison
+Status last changed by:  Automated Administrator
+Expense Report Name: AME: NYC Trip
+Report Total: $98.20
+Amount Due Employee: $98.20
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

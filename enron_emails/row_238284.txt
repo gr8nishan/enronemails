@@ -1,0 +1,14 @@
+Your message
+
+  To:      ddunkelberger@oneok.com
+  Cc:      Williams, Jason R (Credit)
+  Subject: Master Netting Agreement
+  Sent:    Mon, 26 Nov 2001 16:55:19 -0600
+
+was delivered to the following recipient(s):
+
+Dunkelberger, Don on Mon, 26 Nov 2001 16:57:39 -0600
+    MSEXCH:MSExchangeMTA:ONEOK:SRVMAIL2OKE
+
+
+ - C.DTF 

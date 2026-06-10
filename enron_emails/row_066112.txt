@@ -1,0 +1,6 @@
+
+Two new flow direction controls have been added to the system for Station 5.  Flow East Control and Flow West Control.   There is also a new Flow direction discrete.
+
+Thanks,
+
+Angela

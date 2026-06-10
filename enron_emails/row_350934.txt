@@ -1,0 +1,30 @@
+You recently requested a new Security Key for your Yahoo! account.
+We have issued you a temporary One-Time Security Key you can use.
+
+Your One-Time Security Key is        cMNDl6vd
+
+IMPORTANT -- THIS ONE-TIME SECURITY KEY IS ONLY VALID FOR ONE USE.
+YOU MUST CHANGE IT IMMEDIATELY. PLEASE FOLLOW THE INSTRUCTIONS      
+BELOW TO RE-ACTIVATE YOUR SECURE ACCOUNT ON YAHOO!
+                      
+1. Go to 
+
+https://edit.secure.yahoo.com/config/secure_verify?.o=cMNDl6vd
+
+2. If you are not signed in to Yahoo!, you will
+   need to enter your Yahoo! ID and Password.
+
+3. Your One-Time Security Key should be prefilled. If not, 
+   enter cMNDl6vd
+
+4. Choose a new Security Key and re-type it so that you
+   can use it for all future secure logins.
+
+FOR YOUR SECURITY AND PRIVACY, PLEASE DO THIS IMMEDIATELY.
+
+
+Thank you for using Yahoo!
+
+Yahoo! Member Services
+
+[]

@@ -1,0 +1,20 @@
+Company: 002909     Arng: 39229-09137     Eff Date: 2001-06-05
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                         0                    62
+Working                           0                    62
+Capacity Allocation               0                    62
+Confirmed                         0                    24  CBL
+
+
+Company: 002909     Arng: 39229-09977     Eff Date: 2001-06-05
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                         0                   217
+Working                           0                   217
+Capacity Allocation               0                   217
+Confirmed                         0                     0  CBL

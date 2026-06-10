@@ -1,0 +1,13 @@
+  	Alice Weekley/ENRON_DEVELOPMENT wants to reschedule a meeting.  
+
+On 		02/26/2001 10:30:00 AM CST 
+For 		1 hour 30 minutes  
+With: 		Joni Moeller/ENRON_DEVELOPMENT (Chairperson)  
+		Alice Weekley/ENRON_DEVELOPMENT (Invited)  
+		Ned E Crady/ENRON_DEVELOPMENT (Invited)  
+		Kenneth Krasny/ENRON_DEVELOPMENT (Invited)  
+		Teb Lokey/FGT/Enron (Invited)  
+		Robert Kilmer/FGT/Enron (Invited)  
+		Margaret Doucette/ENRON_DEVELOPMENT (Invited)  
+
+Rescheduled Meeting:  Tarrif Game PlanDate:       Monday, February 26, 2001Time:       10:30 - 12:00pmLocation: 3AC-18C3  

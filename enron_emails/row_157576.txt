@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Mike Bryant-out of office/working from home.
+
+Date:		1/16/2001
+Time:		5:00 PM - 6:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

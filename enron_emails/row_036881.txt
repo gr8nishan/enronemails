@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Grace L. Blair
+Status last changed by:  Automated Administrator
+Expense Report Name: Travel Expense
+Report Total: $777.56
+Amount Due Employee: $777.56
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

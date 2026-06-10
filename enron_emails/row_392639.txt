@@ -1,0 +1,24 @@
+We have a new version of TAGG Deal Capture Application under TAGG-Stage. Following enhancements made in this version.
+
+1. A new flag has been added in the deal capture screen that will allow a particular deal record to be identified as a component of a multi-legged deal. 
+?	Requested by : TAGG Deal Clearing ( Ron Nolte x 3-7569 )
+?	Reason : TAGG Deal Clearing has a process that sends confirmation related information to Commodity Logic. However, there are some TAGG deals that are made up of different legs. In these cases Commodity Logic does not want to get any of the legs associated with multi-leg deals. Please note that creating more than one leg for a deal does not mean that it is a multi legged deal.
+
+
+
+2. Allow entry of negative price values  in fixed price column of Deal Capture Application for Swaps/Forward/Options only.
+	
+?	Requested by : Victor Guggenheim
+?	Reason : Negative Price Curve for Freight has been loaded into the system without any problem, but user interface(TAGG Deal Capture) does not accept negative values. 
+
+
+The new version is planned to be migrated to production for July 6 or 7, 2001
+
+
+If you encounter any problems, please let me know.
+
+Thunderball, EOL bridge and TAGG Server, and TDS system support personnel, please verify if you are okay with change #1. If you have any questions, you can contact me (x5-3816) or Oscar (X5-3361)
+
+Regards,
+Sanjeev
+X5-3816

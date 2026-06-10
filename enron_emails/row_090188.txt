@@ -1,0 +1,16 @@
+This message is to confirm that an order has been placed with PA Discount InkJet (050130).
+
+If you suspect that this order has been placed fraudulently, please contact PA Discount InkJet (050130) at discount-ink@prodigy.net. Please include the body of this message in any correspondence to PA Discount InkJet (050130) regarding this order.
+
+Please do not reply to this message. This is simply a courtesy confirmation for your records and security.
+
+Order information is as follows:
+
+ Total Amount: $43.90
+         Name: Mark Taylor
+      Address: 1322 Rutland St
+               Houston, Texas 77008
+       E-Mail: mark.taylor@enron.com
+Approval Code: AUTH/TKT  001527
+  Invoice No.: PA3681
+  Placed From: 192.152.140.9

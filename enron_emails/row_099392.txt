@@ -1,0 +1,12 @@
+I don't think RPS has that information in it.  I could be wrong.  Todd Taylor would know.  
+
+ -----Original Message-----
+From: 	Fisher, Steven  
+Sent:	Monday, September 10, 2001 9:43 AM
+To:	Albrecht, Kristin; Stokley, Chris
+Subject:	RPS Dump
+
+I was reviewing the data dump request from Scott to Todd Taylor and wondered if this was sufficient for the settlement side of this project.  We have only requested usage for 2001 and I would believe that we would need usage information for 97 to 00.  Are we getting this from another source?  Should we stop the current request and modify or can we add this to the database with the next RPS dump request?  Any thoughts would be appreciated.
+
+Steve
+x58240

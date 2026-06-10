@@ -1,0 +1,14 @@
+[IMAGE]
+Attached is another revision to the EIA-411 reporting forms. Revisions include:
+ 
+- For purchases and sales sheets, several people had requested a place to put the name of the other party. A column has been added to allow for that input.
+- The reports have been revised to calculate the net capacity at a company level (previously, the sales and purchases calculation was to be done at the final review)
+ 
+There are no major changes to the data input worksheets. If you've already started updating the previous revision, it isn't necessary to re-enter your data into this worksheet.
+ 
+ 
+-Teresa Glaze
+-tglaze@serc1.org
+ 
+ - image001.gif 
+ - EIA411 Reporting Forms Revised 01 30 02.xls 

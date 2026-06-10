@@ -1,0 +1,6 @@
+
+All testing was completed, but we encountered problems accessing www.nbp.enron.com.  We've notified the Hot Tap team and they are investigating.  We were able to access www.nbpl.enron.com internally, but they had problems accessing it from outside the Enron environment.  We will update you as soon as we have more information.
+
+We have confirmed with the ENW Resolution Center that the Exchange servers are up. 
+
+

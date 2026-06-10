@@ -1,0 +1,13 @@
+Folks:
+
+I placed the following two PowerPoint files in O:\EOL\Originations\Presentaions\PowerPoint Presentations-Internal\Demo
+
+ TransitionSlides - Benzene 2001-05-29.ppt
+ Market Manager Functionality 2001-05-29BH.ppt
+
+The first file is the PowerPoint used in the demo this morning. The second is a brief description of the differnces in functionality between the Stack Manager, and the Market Manager (Stack Manager Lite).
+
+Feel free to contact me with any questions.
+
+Cheers,
+Brad 

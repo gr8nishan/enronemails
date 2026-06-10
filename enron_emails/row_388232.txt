@@ -1,0 +1,18 @@
+The following servers will be off line on: 10/18/2001 5:00 to 6:00 AM for the SP2 upgrade, IIS hot fix, and WINS update. 
+Change Control #CH2241-E has been submitted.
+nahou-wwmkm01t 
+nahou-wwhrs01d
+nahou-wwhrs01t 
+nahou-wwrem01d 
+nahou-wwrem01t 
+nahou-wwrem02d 
+nahou-wwrem03d 
+nahou-wwgen01d 
+nahou-wwgen01t 
+nahou-wwgen02d 
+nahou-wwgen03d 
+nahou-wwgen04d
+
+Thank you
+Web Operations
+(Please do not reply to this message.  If you have any concerns please address them @ http://webops.corp.enron.com)

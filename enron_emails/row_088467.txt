@@ -1,0 +1,7 @@
+Shawnee (TVA) 8 looks like a good unit to model.
+
+-	Nat
+
+PS: If you're interested in modeling one of the other nine units just unhide the cells for their data.
+
+ 

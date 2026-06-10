@@ -1,0 +1,38 @@
+FYI
+---------------------- Forwarded by Leslie Reeves/HOU/ECT on 05/09/2001 04:27 PM ---------------------------
+From:	Brian Ripley/ENRON@enronXgate on 05/09/2001 03:43 PM
+To:	Peter Abrell/ENRON@enronXgate, Charles Ballmer/ENRON@enronXgate, Jeannine Bardsley/ENRON@enronXgate, Benoit Bertrand/ENRON@enronXgate, Samuel Blaylock/ENRON@enronXgate, Corinna Bolender/ENRON@enronXgate, Lori Boudreaux/ENRON@enronXgate, Richard Brockhan/ENRON@enronXgate, Cynthia Clark/ENRON@enronXgate, Holly Collins/ENRON@enronXgate, Mike Croucher/ENRON@enronXgate, Michael Cuccia/ENRON@enronXgate, Natasha Davis/ENRON@enronXgate, Carla DiCastro/ENRON@enronXgate, Romeo D'Souza/ENRON@enronXgate, Tony Dugger/ENRON@enronXgate, Ali Elhamdi/ENRON@enronXgate, Ross Engledow/ENRON@enronXgate, Paul Equale/ENRON@enronXgate, Hoong P Foon/ENRON@enronXgate, Rebecca Ford/HOU/ECT@ECT, Jace Gardner/ENRON@enronXgate, Rona Garner/ENRON@enronXgate, Robert Guadagnoli/ENRON@enronXgate, Matt Hammons/ENRON@enronXgate, Kenneth M Harmon/ENRON@enronXgate, Jonathan Heinlen/ENRON@enronXgate, Rick Hiarker/ENRON@enronXgate, Jane Hilburn/ENRON@enronXgate, Jill Hopson/ENRON@enronXgate, Hasan Iqbal/ENRON@enronXgate, Aaron Jang/ENRON@enronXgate, George Ji/ENRON@enronXgate, Michael Kaspereit/ENRON@enronXgate, Jessica Kovacs/ENRON@enronXgate, Terris Kyle-Watson/ENRON@enronXgate, Demetrios Lambrou/ENRON@enronXgate, Shawn MacPhail/ENRON@enronXgate, Dave Magee/ENRON@enronXgate, Mutaz Mallak/ENRON@enronXgate, Todd McKinney/ENRON@enronXgate, Michael McNeill/ENRON@enronXgate, Anwar Melethil/ENRON@enronXgate, Michael Nabors/ENRON@enronXgate, Steve Neal/ENRON@enronXgate, Ben Nguyen/ENRON@enronXgate, Diane E Niestrath/ENRON@enronXgate, Jim Ogg/ENRON@enronXgate, John Opalko/ENRON@enronXgate, Hina Patel/ENRON@enronXgate, Milind Patil/ENRON@enronXgate, Matt Pena/ENRON@enronXgate, Christine Pham/ENRON@enronXgate, Richard J Phillips/ENRON@enronXgate, Dale Potter/ENRON@enronXgate, Alfredo Ramirez/ENRON@enronXgate, Ramesh Rao/ENRON@enronXgate, Shawn Rebtoy/ENRON@enronXgate, Ramakrishna Reminisetti/ENRON@enronXgate, Dorothy Ricketts/ENRON@enronXgate, Brian Ripley/ENRON@enronXgate, Steve Roberts/Houston/Eott@Eott, Chris Schomer/ENRON@enronXgate, Jayanta Sengupta/ENRON@enronXgate, Tommy Simpson/ENRON@enronXgate, Regan Smith/ENRON@enronXgate, Dhruva Sreenivasan/ENRON@enronXgate, Jill Stephens/ENRON@enronXgate, Darren Stokes/ENRON@enronXgate, Christian Thilmany/ENRON@enronXgate, Croft Thomas/ENRON@enronXgate, Benedicta Tung/ENRON@enronXgate, Charles Villafranca/ENRON@enronXgate, Darryl Vinson/ENRON@enronXgate, Robert Virnau/NA/Enron@ENRON, Bill Voss/ENRON@enronXgate, Bob Ward/ENRON@enronXgate, Georgia Ward/ENRON@enronXgate, Donald Warden/ENRON@enronXgate, Shawn Wharton/ENRON@enronXgate, Russ Whitton/ENRON@enronXgate, Jeff Zwiers/ENRON@enronXgate
+cc:	Bob M Hall/ENRON@enronXgate, Leslie Reeves/HOU/ECT@ECT, Robert Superty/ENRON@enronXgate, Rita Wynne/HOU/ECT@ECT, Thresa A Allen/HOU/ECT@ECT, Bryce Baxter/HOU/ECT@ECT, Donna Greif/HOU/ECT@ECT 
+Subject:	Unify Gas Production Migration Schedule Changes
+
+I wanted to send this letter to update everyone on the latest schedule for the Unify Gas migration to MS SQL Server.
+
+As most of you are already aware, the migration date has been moved to June 8, with the new Unify Gas system being available for June 11 business. In light of this change, the following dates have been identified for key tasks:
+
+May 10 - 11: Power Stage Server will undergo maintenance and configuration verification.
+May 12 - 13: Power Production Server will undergo maintenance and configuration verification
+
+May 13: Testing of newly configured Unify Power Production Server
+
+May 18 - 19: Gas Dry Run#3 of the cut-over activities
+
+May 24 - 31: Bid Week simulation on MS SQL Gas Production Server with Sybase
+
+June 1 - 2: Gas Final Dry Run of cut-over activities
+
+June 8 - 10: Gas Production cut-over to MS SQL Server
+
+June 11: Unify Gas Go Live on MS SQL Server
+
+There will be additional user performance tests scheduled as the need arises and with user management approval. Everyone will be informed of the dates and times as these tests are approved and scheduled. 
+
+If you have any questions or concerns, please contact me.
+
+Thanks,
+
+
+
+Brian Ripley
+713-345-4709 (work)
+281-541-2927 (cell)
+

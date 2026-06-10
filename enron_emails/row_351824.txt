@@ -1,0 +1,20 @@
+
+
+ -----Original Message-----
+From: 	Li, Jiewen  
+Sent:	Tuesday, July 17, 2001 4:19 PM
+To:	Imai, Rika; Dutta, Tom; Thomas, Paul D.; Misra, Narsimha; Kumar, Madhup; Allen, Diana; Tamma, Ramanarao; Symms, Mark; Stewart, Kirk; Zipperer, Mike; Pan, Suixiong; Ballinger, Ted; Chen, Alan; Cline, Kevin; Miller, Jeffrey; Emesih, Gerald
+Subject:	NYISO RT Web Application
+
+Hi Everyone
+
+I have completes MID-NYISO Real Time web application by adding Kevin's load forecast and other error handling features.
+Please check it out and let me know if there are more enhancements needed.
+
+Thanks!
+
+Jason Li
+3-9941
+
+Navigate via portal's daily information or direct access by the following link:
+<http://eastpower.dev.corp.enron.com/Cooper/MID_NYISO.ASP>

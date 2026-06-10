@@ -1,0 +1,18 @@
+Dear Errol,
+
+	To change the executable :
+
+	1) From the PortCalc window, select menu   Tools | Set PortCalc Exe   .
+
+	2) Choose the 'Use Test PortCalc Exec in path below'  and copy and paste the executable name from the previous email.
+
+
+	 
+
+
+	Regards,
+
+
+Norman.
+
+<Embedded Picture (Device Independent Bitmap)>

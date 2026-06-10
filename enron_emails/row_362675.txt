@@ -1,0 +1,26 @@
+Stacey,
+
+The power accrual books are now housed under the AGG-ACCRUALS portfolio.  Please contact me if you have any questions.
+
+Thanks,
+Susan
+x3-1462
+
+
+ -----Original Message-----
+From: 	White, Stacey W.  
+Sent:	Monday, September 10, 2001 11:16 AM
+To:	Trevino, Susan
+Subject:	more accrual books
+
+
+The following books should be Trade Grp. US Power West , the Admin should be SLAW.  In addition, can you ensure they are all set up as accrual books.
+Book ID	Status	Trade Grp.	Admin.	Position	
+
+PGE-NG-HEDGE-BAS	INACTIVE	UNKNOWN	UNKNOWN	N	
+PGE-NG-HEDGE-PRC	INACTIVE	UNKNOWN	UNKNOWN	N	
+PGE-PWR-PRICE-PWRC	INACTIVE	UNKNOWN	UNKNOWN	N	
+PGE-PWR-PRICE-PWRP	INACTIVE	UNKNOWN	UNKNOWN	N	
+					
+					
+Stacey

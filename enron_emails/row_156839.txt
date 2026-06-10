@@ -1,0 +1,64 @@
+A new project 'Shipper Schedule Quantities Report' has been added to the deffect tracker.  As we are testing the old shipper scheduled quantity report, please use this project for logging defects.
+
+thanks
+
+-----Original Message-----
+From: Nguyen, Cuong 
+Sent: Thursday, October 18, 2001 11:04 AM
+To: Gilchrist, Lisa; Kedwaii, Hasan; Medeles, Gerry
+Subject: RE: RE: Defect Tracker
+
+
+OK Gang,
+The new project has been added to the TMS database.  The look and feel is the same.  Good Luck.
+
+Thanks,
+Cuong Nguyen
+
+-----Original Message-----
+From: Gilchrist, Lisa 
+Sent: Thursday, October 18, 2001 9:26 AM
+To: Nguyen, Cuong
+Subject: FW: RE: Defect Tracker
+
+
+Email #2
+
+-----Original Message-----
+From: Kedwaii, Hasan 
+Sent: Wednesday, October 17, 2001 7:46 PM
+To: Gilchrist, Lisa
+Subject: Fw: RE: Defect Tracker
+
+
+Lisa,
+If there are no issues, would u pls set me up with the ability to create  new projects.
+
+Thanks
+--------------------------
+Sent from my BlackBerry Wireless Handheld (www.BlackBerry.net)
+
+
+-----Original Message-----
+From: Medeles, Gerry <Gerry.Medeles@ENRON.com>
+To: Kedwaii, Hasan <Hasan.Kedwaii@ENRON.com>
+Sent: Wed Oct 17 19:40:47 2001
+Subject: RE: Defect Tracker
+
+We would have to ask the Cuong if he any issues with us having the ability.  I do not see any.
+
+	-----Original Message----- 
+	From: Kedwaii, Hasan 
+	Sent: Wed 10/17/2001 7:35 PM 
+	To: Medeles, Gerry 
+	Cc: 
+	Subject: RE: Defect Tracker
+	
+	
+
+	Okay.  When I said we, I meant as in you and me.
+	
+	Thanks
+	--------------------------
+	Sent from my BlackBerry Wireless Handheld (www.BlackBerry.net)
+	

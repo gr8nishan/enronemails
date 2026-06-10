@@ -1,0 +1,33 @@
+Ben,
+
+Would you please send me your PC's name? You can find it by doing the following:
+
+	Start -> Settings -> Control Panel -> System -> Network Identification -> Fulle computer name
+
+Thanks.
+
+Alan Chen
+x37027
+
+ -----Original Message-----
+From: 	Gupta, Gautam  
+Sent:	Tuesday, August 28, 2001 8:38 AM
+To:	Chen, Alan
+Subject:	RE: NYISO TTCF pdf file update notification
+
+Alan, can you set up Ben Rogers for that. Also set him up for day ahead alarm. Call me if you have any questions.
+
+Gautam
+
+ -----Original Message-----
+From: 	Chen, Alan  
+Sent:	Friday, August 24, 2001 2:01 PM
+To:	Gupta, Gautam
+Subject:	NYISO TTCF pdf file update notification
+
+Gautam,
+
+Would you please give me a list of traders' names who would be interested in receiving the notification? Thanks.
+
+Alan Chen
+x37027

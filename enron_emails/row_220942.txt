@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Gary P. Smith
+Status last changed by:  Automated Administrator
+Expense Report Name: gsmith2
+Report Total: $649.93
+Amount Due Employee: $649.93
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

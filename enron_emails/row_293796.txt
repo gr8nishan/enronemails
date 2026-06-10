@@ -1,0 +1,10 @@
+East Power 	(2000)  
+West Power	50
+Canada		(500)
+Central		(1200)
+East		(1600)
+West		(500)
+Texas		(740), 
+Fin		2500 Dec. - Mar.
+		2000 Cal 2 & Cal 3
+total		(1,999)

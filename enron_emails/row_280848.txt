@@ -1,0 +1,23 @@
+Kenneth Cabrera <krcabrer@epm.net.co> writes:
+
+> Hello, R users:
+>
+> When I use help.start() function and the browser (Netscape) opens, and
+> I use the Search Engenie & Keywords, it doesn't work.
+> And some times show me this message:
+>
+> Search Results
+> No matches for "resgression" have been found!
+
+Try spelling it correctly?
+
+--
+   O__  ---- Peter Dalgaard             Blegdamsvej 3
+  c/ /'_ --- Dept. of Biostatistics     2200 Cph. N
+ (*) \(*) -- University of Copenhagen   Denmark      Ph: (+45) 35327918
+~~~~~~~~~~ - (p.dalgaard@biostat.ku.dk)             FAX: (+45) 35327907
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+r-help mailing list -- Read http://www.ci.tuwien.ac.at/~hornik/R/R-FAQ.html
+Send "info", "help", or "[un]subscribe"
+(in the "body", not the subject !)  To: r-help-request@stat.math.ethz.ch
+_._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._._

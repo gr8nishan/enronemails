@@ -1,0 +1,54 @@
+Alright guys, here is the final version, try it in your P&L today.  Thanks.
+PL
+
+---------------------- Forwarded by Phillip M Love/HOU/ECT on 02/26/2001 
+10:23 AM ---------------------------
+
+	Gregory A Mausser
+	02/26/2001 09:32 AM
+	
+To: Phillip M Love/HOU/ECT@ECT
+cc:  
+Subject: FINAL PHYSICAL TEMPLATE FOR FEBRUARY 2001
+
+Phillip,  Not sure why you did not receive last Thursday.  Can your group 
+bring the template into the P&L by end of day?  
+
+GM
+---------------------- Forwarded by Gregory A Mausser/HOU/ECT on 02/26/2001 
+09:29 AM ---------------------------
+
+	Gregory A Mausser
+	02/22/2001 10:54 AM
+	
+To: Darron C Giron/HOU/ECT@ECT, Phillip M Love/HOU/ECT@ECT, Kam 
+Keiser/HOU/ECT@ECT, David Baumbach/HOU/ECT@ECT, Patrick Ryder/NA/Enron@Enron, 
+Kevin P Radous/Corp/Enron@Enron
+cc: John Valdes/HOU/ECT@ECT, James Hungerford/NA/Enron@ENRON 
+Subject: FINAL PHYSICAL TEMPLATE FOR FEBRUARY 2001
+
+
+
+
+Here is the final version of the template to be used in February 2001 
++Regions, P&L.  Please re-link cells pulling information from other tabs 
+within your file (i.e. Third Party Sales, Third Party Purchases, CPR Fuels, 
+CPR Imbalance, CPR Cash Out, CPR Pipeline Exchange, and CPR Storage).
+
+Keep in mind that if you have multiple physical tabs in your P&L each must be 
+replaced with the template.  Also, if your region has multiple physical tabs 
+under a single P&L, they should be rolled into one total physical tab named 
+"physical".   
+
+In future months, I will send each of you a revised template inclusive of all 
+CPR desk names and CPR couterparty names by the end of each month.  Please 
+copy future templates to your file to ensure consistency across all regions.
+
+Thank you all for your patience and cooperation while we implement this 
+process improvement.  Please let me know how I can help.
+
+Regards,
+Greg (37299)
+
+
+

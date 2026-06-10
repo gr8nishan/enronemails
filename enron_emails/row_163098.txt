@@ -1,0 +1,5 @@
+Under the heading "Flowgate ATC", select "Non-Firm ATC" to check the atc for flowgates "COOPER_S", "FTCAL_S", and "PRI-BYN".  These are the flowgates that usually cause our MAPP-F requests to be declined.
+
+You can also check the specific path (POR to POD) under the heading "Contract Path ATC".
+
+http://toinfo.oasis.mapp.org/oac/oac2/script/atcs.html

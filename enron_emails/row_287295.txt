@@ -1,0 +1,27 @@
+THANKS VISH.  I will let you know if any more bugz show up.
+
+
+
+ -----Original Message-----
+From: 	Venkataswami, Vishwanatha  
+Sent:	Friday, November 09, 2001 9:05 AM
+To:	Semperger, Cara; Bentley, Corry
+Cc:	Luu, Duong; Smith, Will
+Subject:	New Version of Pre Schedule Work Space is released
+
+
+
+Cara/Corry,
+
+Released new  Version of PreSchedWS.Exe (Ver 1.0.142) into Stage and production,
+Fixes : 
+Overwriting Next Export on top is fixed
+Repeating Warning Errors on  is Fixed
+
+If you have any questions/fixes/suggestions/comments , Please let me know. I am happy to help you all.
+
+ 
+Thanks,
+Vish
+x 53209
+

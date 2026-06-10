@@ -1,0 +1,8 @@
+Houston Ship Channel:
+
+MS buys from Enron, Enron buys from Sempra, Sempra buys from MS the
+following:
+
+Jan03 - Mar 03, LD-.04, 10,000/day
+Apr03 - Oct03, LD+.03, 25,000/day
+Nov03 - Dec03, LD-.04, 5,000/day

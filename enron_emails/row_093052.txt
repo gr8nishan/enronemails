@@ -1,0 +1,22 @@
+My memory needs refreshing as I'm noticing curve type codes and risk type codes that I don't know.
+
+Curve Type Code:
+AP
+AV
+BP
+BV
+PR
+SP
+VO
+
+Book type code:
+D
+I
+M
+P
+X
+
+I should probably be shot for forgetting this stuff, but your help will be appreciated.
+Thanks
+Frank
+ 

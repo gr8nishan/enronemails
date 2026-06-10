@@ -1,0 +1,23 @@
+
+I couldn't find what I was being asked to approve
+-----Original Message-----
+From: ARSystem [mailto:ARSystem@mailman.enron.com]
+Sent: Wednesday, August 29, 2001 4:04 PM
+To: Kean, Steven J.
+Subject: Request Submitted: Access Request for
+maureen.mcvicker@enron.com
+
+
+You have received this email because the requester specified you as their Manager. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000056914&Page=Approval to review and act upon this request.
+
+
+
+
+Request ID          : 000000000056914
+Request Create Date : 8/29/01 4:03:42 PM
+Requested For       : maureen.mcvicker@enron.com
+Resource Name       : Org Plus
+Resource Type       : Applications
+
+
+

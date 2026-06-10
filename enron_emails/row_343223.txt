@@ -1,0 +1,4 @@
+Creat position reports that can be sent to Lavo and Shankman both fixed 
+positons and  and net basis. 
+Assigned to: CN=Jonathan McKay/OU=CAL/O=ECT
+Updated by: CN=Jonathan McKay/OU=CAL/O=ECT

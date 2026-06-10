@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Janet H. Moore
+Status last changed by:  Automated Administrator
+Expense Report Name: Janet Moore 11/14/2001
+Report Total: $169.42
+Amount Due Employee: $169.42
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

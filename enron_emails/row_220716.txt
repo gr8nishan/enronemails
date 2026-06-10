@@ -1,0 +1,20 @@
+
+--------- Inline attachment follows ---------
+
+From: 
+To: JARCHIVE </o=ENRON/ou=NA/cn=Recipients/cn=JARCHIVEAD01BA54470E7A5CE37C7DAE80EF256AE05630>
+Date: Wednesday, May 30, 2001 10:13:00 GMT
+Subject: 
+
+
+05/30/2001 05:01:35 PM 	GetJournalList starting
+05/30/2001 05:01:35 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\amoore.nsf
+05/30/2001 05:01:36 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\bripley.nsf
+05/30/2001 05:01:36 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\cbooth.nsf
+05/30/2001 05:01:37 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\gmuhl.nsf
+05/30/2001 05:01:38 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\jgrace2.nsf
+05/30/2001 05:01:38 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\jzoch2.nsf
+05/30/2001 05:01:38 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\mfowle2.nsf
+05/30/2001 05:01:39 PM 	Unable to Open Db CN=NAHOU-LN9/O=Enron : Journals\snguyen2.nsf
+05/30/2001 05:01:41 PM 	Replica Found, USE THIS ONE: Local Server : h:\notes4\data\journal.nsf
+05/30/2001 05:01:42 PM 	Completed Script Successfully

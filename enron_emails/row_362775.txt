@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Dentist Appt Dr. McClellan (229-8100)
+
+Date:		12/29/2000
+Time:		9:15 AM - 10:15 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

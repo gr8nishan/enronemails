@@ -1,0 +1,6 @@
+
+
+
+All testing was completed, but we encountered problems with accessing mailman.enron.com.  We opened a problem ticket with the Resolution Center, and they are looking into it.  They will update us as they have more information.   We have confirmed with the ENW Resolution Center that the Exchange servers are up. 
+
+

@@ -1,0 +1,38 @@
+
+
+ -----Original Message-----
+From: 	CustomerNotices, WGPHOU [mailto:WGPHOU.CustomerNotices@Williams.com] 
+Sent:	Friday, February 01, 2002 10:20 AM
+Subject:	Second Notice Transit on the Web Up Grade
+
+February 1, 2002
+
+To:  All Transcontinental Gas Pipe Line Customers, Shippers,
+Producer-Suppliers and Other Interested Parties
+
+SECOND NOTICE:  Please review the following notice that was
+posted on January 9, 2002.
+
+
+Transit on the Web is upgrading its mainframe operating system.
+Customers, who have not done so already, will need to upgrade 
+their version of QWS3270 from 16-bit to 32-bit.  QWS3270 is the 
+tool used for Confirmation Ranking, ONE Contracting and Capacity 
+Release.
+
+We are asking that all of our Transit customers upgrade to 
+the 32-bit version by February 7, 2002.  The Transit Home Page 
+contains a link with directions to determine your version (16-bit 
+or 32-bit). It also contains necessary information to upgrade if 
+needed.
+
+If the upgrade is not completed by February 7, 2002, customers may 
+not be able to access Confirmation Ranking, ONE Contracting and 
+Capacity Release.
+
+If you have any questions or if you are a customer using Windows 
+NT, please call the Transit Help line.
+
+Margaret E. Kleiner
+Manager
+Transportation Scheduling

@@ -1,0 +1,18 @@
+Hi Everyone,
+
+The following shortname changes were completed in GCP today at 11:16a.
+
+CP ID		FROM				TO
+101219		FULMERCARGRO		CARROLLFULGRO
+ 36518		HSRESOURCESINC		KERRMCGEROCMOU
+ 51940		XPLORCOR			VENUSEXP
+138884		BASICHYDAND			INDUSTRIHEATRE
+
+Please respond via reply to this message when your end is complete.  Have a great weekend.
+
+Also Sanjeev, records with inactivations highlighted in red are waiting for EOL approval in the current month.  Green indicates approval to inactivate has been received from a prior month.
+ 
+Cheryl Johnson
+Enron Net Works
+Global Data Management
+713.853.3103

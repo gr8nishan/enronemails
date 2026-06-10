@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Ava L. Garcia
+Status last changed by:  Automated Administrator
+Expense Report Name: Invitations
+Report Total: $27.01
+Amount Due Employee: $27.01
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

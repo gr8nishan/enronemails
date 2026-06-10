@@ -1,0 +1,11 @@
+help!!!
+
+ -----Original Message-----
+From: 	Port, David  
+Sent:	Wednesday, September 19, 2001 5:52 PM
+To:	Buy, Rick
+Subject:	Reuters Screens
+
+Let me know if you want any help installing
+
+DP << File: WorldIndices1.kof >>  << File: NGWTI.kof >> 

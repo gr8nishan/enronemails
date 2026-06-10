@@ -1,0 +1,11 @@
+Due to delivery issue from the DART U.K. office there will be a delay in the
+DART data for 10/19/01.  We hope to receive the data first thing Monday morning.
+The data will be banked as soon as possible.  We apologize for any
+inconvenience.  The following instruments are provided by DART:
+
+Cross Currency Basis Spreads
+Interest Rate FRA's
+Interest Rate Option Volatilies
+Interest Rate Swaps
+Interest Rate Swaption Volatilities
+Zero Coupon Rates

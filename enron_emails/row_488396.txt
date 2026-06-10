@@ -1,0 +1,18 @@
+We are having a conference call tomorrow with PGE.  They did not decide anything on the last conference call after I told them why Enron retail in the East likes the Duquense type imbalance (no bandwidth, thus no penalties-- imbalances settle at verifiable system lambda).  John Malowney of EPMI west desk likes the bandwidth, but we are discussing it further since it has created problems for the East EES desk (due to the penalties associated with being outside the bandwidth).  John likes the PGE proposal to settle at an index price, but PGE is reconsidering that aspect.  
+
+Unfortunately, I don't know of any TPs that allow a bandwidth without penalties. 
+
+Let me know if you want to participate in the call.
+
+ -----Original Message-----
+From: 	Steffes, James D.  
+Sent:	Monday, October 29, 2001 10:50 AM
+To:	Nicolay, Christi L.
+Cc:	Kaufman, Paul
+Subject:	PGE Imbalance Charge
+
+Christi --
+
+What's the latest on the PGE imbalance method??
+
+Jim

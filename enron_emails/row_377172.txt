@@ -1,0 +1,32 @@
+Status report of integration testing from Tuesday, Jan. 22nd 
+    (completion of subset of Gas/ Power scenarios to test that all platform components are setup)
+ 
+We've completed the remainder of test scripts, including transmitting invoices to SAP successfully!     
+And all reported testing issues are resolved (need confirmation by a few users).  Thanks to all involved!
+ 
+It was very productive as 16 issues (8 from Unify) were identified and resolved (attached).
+A spreadsheet is attached of the outstanding/ resolved issues   If any testing issues are missing and not reflected, please email Terry Sanvido or myself to assist with tracking and resolution.
+ 
+The importance of Wednesday's test below is:  
+     (1) to test after all estate data removal is done; as if testing a Netco 'go-live'
+     (2) to test all (15+) transaction scenarios 'end to end' test.
+ 
+A reminder of Aftab's email requesting your assistance is attached.
+ 
+Schedule for Wednesday 01/23 (complete set of scenarios to be tested)
+(1) By 11:00am - all IT systems to have deleted any estate data & backups completed
+(2) 11:00am - Global to repush any setup data if needed
+(3) 12:00pm - any global data setup by users (we may 
+(4) 1:00pm - 5:00pm User integration test of all test scenarios.  The goal is to test 'end to end' to ensure the all issues are resolved, and data removal and resetup is valid.
+- Bridgeline open to discuss issues (800-711-8000; code #3454709)
+ 
+ 
+We appreciate your support as we work towards setting up the NETCO!
+ 
+
+Regan Smith 
+Energy Operations Systems 
+Enron Net Works 
+713-853-9291 (wk); 281-850-7551 (cell) 
+
+ 

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	meet w/ Sanjay - demo curve manager 2519
+
+Date:		1/22/2001
+Time:		3:00 PM - 6:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

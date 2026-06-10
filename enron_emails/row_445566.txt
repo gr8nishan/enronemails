@@ -1,0 +1,33 @@
+POSREP HOEGH GALLEON, DATE:	27-May	6:00	4:00	(UTC)
+A) Position at noon:	N	36 05	W	5   18.4
+B) Dist. From last noon:	278	nm
+C) Dist. To go to next port:	4885	nm
+D) ETA next port:	LAKE CH.	08 06:00	LT
+E) 1: Average sea/wind	Sea:	S 5	Wind:	S 5
+    2: Average speed	15.44	kn	RPM:	78.23
+    3: BOG 	137	m3
+    5: F.O Consumed	16	m3
+    6: G.O. Consumed	0	m3
+    7: Average vapor press		Average liq. Temp:
+Tk1:	0.140	bar	-158.12	?C
+Tk2:	0.139	bar	-158.2	?C
+Tk3:	0.138	bar	-158.33	?C
+Tk4:	0.137	bar	-158.27	?C
+Tk5:	0.143	bar	-158.22	?C
+
+At present at anchor Algeciras, Spain
+
+ROB at seavoyage interrupted 0600:
+
+FO: 2977 mt
+DO: 127  mt
+FW: 168  mt
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no.+873 330853910
+Fax   : Inmarsat fax no.+873 330853913
+Telex : Inmarsat B telex no.+583 330853915
+Telex : Inmarsat C telex no.+583 430853910 (24hrs.watch)

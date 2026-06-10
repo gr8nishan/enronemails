@@ -1,0 +1,45 @@
+Facility Planning confirms a verbal approval Burlington contract # 25025, as follows:
+
+  SHIPPER:                                Burlington ResourcesTrading Inc
+  TERM:                                       03/01/01  thru 03/31/2001
+   CONTRACT:                          25025
+   REC. PT/VOLUME               POI   56498          Bloomfield Compressor           80,000 Dth/d  
+   DEL.PT/VOLUME                 POI   60668          NNG Gray                                     35,000 Dth/d              
+   DEL.PT/VOLUME                 POI   12353         Westar Carson                             30,000 Dth/d
+   DEL.PT/VOLUME	        POI   8516           Oasis Block 16 -Del                    15,000 Dth/d
+
+  SHIPPER:                             Burlington ResourcesTrading Inc
+  TERM:                                       04/01/01  thru 11/30/2006
+   CONTRACT:                          25025
+   REC. PT/VOLUME               POI   56498          Bloomfield Compressor           80,000 Dth/d  
+   DEL.PT/VOLUME                 POI   500154        Lone Star Pecos                        25,000 Dth/d              
+   DEL.PT/VOLUME                 POI   500515        Valero Pecos Del                      21,000 Dth/d              
+   DEL.PT/VOLUME                 POI   57245          Lone Star                                      15,000 Dth/d
+   DEL.PT/VOLUME	        POI   8516           Oasis Block 16 -Del                   19,000 Dth/d
+
+
+
+
+
+
+
+Martha Cormier
+02/26/2001 09:53 AM
+To:	Perry Frazier/ET&S/Enron@ENRON, Dennis Lee/ET&S/Enron@ENRON, Michelle Lokay/ET&S/Enron, Kevin Hyatt/ET&S/Enron, TK Lohman/ET&S/Enron, Dale Eldridge/ET&S/Enron@ENRON, Martha Cormier/ET&S/Enron@ENRON
+cc:	 
+
+Subject:	Amendment #54
+
+CAPACITY REQUESTED
+
+  SHIPPER:                                Burlington ResourcesTrading Inc
+  TERM:                                       03/01/01  thru 11/30/2006
+   CONTRACT:                          25025
+   REC. PT/VOLUME               POI   56498          Bloomfield Compressor           80,000 Dth/d  
+   DEL.PT/VOLUME                 POI   60668          NNG Gray                                     35,000 Dth/d              
+   DEL.PT/VOLUME                 POI   12353         Westar Carson                             30,000 Dth/d
+   DEL.PT/VOLUME	        POI   8516           Oasis Block 16 -Del                    15,000 Dth/d
+
+Thanks,
+Michelle
+

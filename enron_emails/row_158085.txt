@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Knowledge Center (Jan, Tammie J, Leagle, Gerry, Sheila, Mike B. Bob Marinez, Rick D.)  Conference room 4102.
+
+Date:		9/8/2000
+Time:		1:00 PM - 3:00 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

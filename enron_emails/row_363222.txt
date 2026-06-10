@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Flight to Oslo
+
+Date:		5/13/2001
+Time:		12:35 PM - 2:55 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

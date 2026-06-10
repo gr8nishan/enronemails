@@ -1,0 +1,25 @@
+FYI..if you have any shortcuts for Enpower applications on your desktop, you will need to change the path of the database from pwrprodn_ded to estpwrpn
+
+ -----Original Message-----
+From: 	White, Stacey W.  
+Sent:	Wednesday, January  9, 2002 10:43 AM
+To:	Carter, Tim; Chapman, Tom; Dahlke, Andrea; Estrada, Israel; Evans, Casey; Lewis,  Jon Paul; Vinson, Donald Wayne; Chang, Fran; Dunton, Heather; Law, Samantha; Postlethwaite, John
+Subject:	FW: Enpower Outage Notice ***THIS WEEKEND***
+
+
+
+ -----Original Message-----
+From: 	Poston, David  
+Sent:	Wednesday, January 09, 2002 8:47 AM
+To:	Will, Lloyd; White, Stacey W.; Allen, Thresa A.; Bentley, Corry; Reeves, Leslie; Theriot, Kim S.; Richter, Jeff; Gilbert, Scotty; O'Neil, Murray P.; Imai, Rika; Heizenrader, Tim; McKeel, Richard
+Subject:	Enpower Outage Notice ***THIS WEEKEND***
+
+Good Morning,
+
+To support the Enron Estate / NETCO split, Enpower will be going down this weekend.  Starting at 6:00pm Friday, January 11th, we begin the process of moving databases & renaming them for the two companies.  The application is scheduled to be back online at 6:00pm on Saturday, January 12th.  The application team & any users volunteering for weekend testing will then begin performing some basic test scripts to ensure the applications still work.
+
+Please note that after the change, you will need to change any Excel Spreadsheets or Access Databases that connect to the "PWRPRODN" or "PWRPRODN_DED" database aliases to "ESTPWRPN".
+
+Thanks,  David Poston
+
+

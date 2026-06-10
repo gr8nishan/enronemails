@@ -1,0 +1,16 @@
+In an effort to standardize our printer names, on Wednesday, March 21, from 11:30 to 12:30 (during lunch time) we will be renaming a few of Marketing printers.  If you currently print to any of these printers being renamed, you will need to delete the old printer icon and add the new printer icon (after the name has been changed).
+
+Current name / New name
+ETSContractsa / ETSMarketingf
+ETSContractsb / ETSMarketingg
+ETSContractsc / ETSMarketingh
+ETSMarketServicesf / ETSMarketingi
+
+To delete the old icon -- select start, settings, printers -- and click on the printer you want to delete -- and hit the delete key on your keyboard.  
+
+To add the new printer -- select start, search, for printers -- and type ETSMarketing -- you will get a list of all of the Houston Marketing printers, to re-add the printer -- just doubleclick on the newly named printer!   This will add the printer back into your "Printers" window.  There should also be a label on the actual printer itself, showing the number. 
+
+Please call me if you have any questions or problems.   I will be at my desk on Wednesday during these changes.   I will also send out an email message when these changes are complete.
+
+Thanks.  Jean 87-7173  /pager  1-877-506-6529
+

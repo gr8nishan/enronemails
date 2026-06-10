@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Jeffrey  . McMahon
+Status last changed by: Jeffrey  . McMahon
+Expense Report Name: Jeff McMahon 1/14/02
+Report Total: $6,149.85
+Amount Due Employee: $6,149.85
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

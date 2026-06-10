@@ -1,0 +1,19 @@
+
+TTotten@nyiso.com writes to the NYISO_TECH_EXCHANGE Discussion List:
+
+The NYISO is reserving HB16 in the 25 December 2001 Real-Time Market to
+verify prices.
+
+The NYISO is reserving the following hours at the following external proxy
+buses per ECA20010908B:
+
+HQ: 7:00, 16:00, 23:00
+NE: 7:00, 16:00, 23:00
+OH: 7:00, 16:00, 23:00
+PJM: 1:00, 7:00, 16:00, 23:00
+
+Prices in the 26 December 2001 Day-Ahead Market are correct.
+
+This e-mail information is a copy of the official posting which can be
+found at the following address of our website:
+http://mis.nyiso.com/public/htm/OperMessages/CurrentOperMessages.htm#mm

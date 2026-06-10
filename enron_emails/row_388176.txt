@@ -1,0 +1,8 @@
+Greg,
+
+I created that swap example in excel but I do not quite understand how it works. Would you have some time to explain that to me?
+
+the file is located in O://Industrial Markets/Fundamentals/Paper/Pulp/swapsample
+
+thanks,
+Monika

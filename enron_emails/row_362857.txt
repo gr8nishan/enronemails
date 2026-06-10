@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	REMINDER
+
+Description:
+	Arthur Andersen audit starts
+
+Date:		9/11/2000
+Time:		8:00 AM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

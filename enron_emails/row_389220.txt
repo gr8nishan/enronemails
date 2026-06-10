@@ -1,0 +1,11 @@
+Wei Tai from EGM has provided us with an updated version of sitetrack available at http://egmfundy.corp.enron.com/sitetrack
+
+It has the following new features
+Drill down on a specific user from the Active User report
+Ability to set Top # of rows to be returned on all reports
+EM added to reports
+New Calendar which populates date boxes upon selection
+
+
+
+David

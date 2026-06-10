@@ -1,0 +1,26 @@
+The information we require is 2000 dynamic load profiles for individual rate classes by hour (or 1/2 hour).  The attached link is where SDG&E has this type of information but 2000 DLPs are not posted.
+
+
+http://www.sdge.com/cust_choice/pxinfo/load_profiles.html
+
+ -----Original Message-----
+From: 	Stokley, Chris  
+Sent:	Wednesday, July 18, 2001 11:03 AM
+To:	Lewchuk, Ken
+Subject:	RE: Load Profiles - San Diego Gas & Electric
+
+Is this the Class Average Profile?
+
+ -----Original Message-----
+From: 	Lewchuk, Ken  
+Sent:	Wednesday, July 18, 2001 8:56 AM
+To:	Stokley, Chris
+Subject:	Load Profiles - San Diego Gas & Electric
+
+Chris,
+
+We require 2000 load profiles for SDG&E.  Unlike the other utilities, SDG&E does not have 2000 LPs loaded on their web-site.  Do you know of a contact at who may be able to help us?
+
+Thanks,
+
+Ken

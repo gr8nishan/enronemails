@@ -1,0 +1,22 @@
+FYI
+
+ -----Original Message-----
+From: 	enron_update@concureworkplace.com@ENRON  
+Sent:	Tuesday, October 16, 2001 2:18 PM
+To:	James Derrick Jr.
+Subject:	<<Concur Expense Document>> - AGC Conference
+
+The Approval status has changed on the following report:
+
+Status last changed by:  Automated Administrator
+Expense Report Name: AGC Conference
+Report Total: $1,464.37
+Amount Due Employee: $1,464.37
+Amount Approved: $1,464.37
+Amount Paid: $0.00
+Approval Status: Pending
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

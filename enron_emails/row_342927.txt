@@ -1,0 +1,4 @@
+
+Hi Chris.  We are developing a new report that will run within the EOL Reports application.  You will be able to run it and then save it to an XML format that can then be mailed to NGX.  We'll be able to get this out for Monday morning.
+
+--jay

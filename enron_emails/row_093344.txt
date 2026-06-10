@@ -1,0 +1,13 @@
+do you have anything with some current information to see what should be entered into each column?!
+
+ -----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Thursday, January  10, 2002 4:36 PM
+To:	Evans, Casey
+Subject:	risktrac download
+
+Casey,
+
+Here is the file we need to fill out for Ramesh to download into RisktRAC.  
+
+ << File: bookentrytemplate_blank.xls >> 

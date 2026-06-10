@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Electric Trading Training - Shelly Corman Double Tree (HAVE TO ATTEND)
+
+Date:		8/25/2000
+Time:		9:00 AM - 4:35 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

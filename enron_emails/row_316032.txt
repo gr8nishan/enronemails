@@ -1,0 +1,30 @@
+FERC issued an order today approving, with conditions, the merger between AEP 
+and CSW.  EPMI was active in this proceeding, arguing that the merging 
+companies have transmission market power and that FERC should require the 
+companies to mitigate that market power before approving the merger.  EPMI 
+proposed that the companies be required to form a TransCo before the merger 
+could be approved.
+
+Although the Commission did not require the companies to form a TransCo 
+before approving the merger, the Commission did agree with many issues raised 
+by EPMI and other intervenors, and the Commission adopted the testimony 
+submitted by Enron and two other intervenors on this issue of market power 
+(rather than adopting the rebuttal testimony submitted by AEP where AEP 
+attempts to prove that it will not have market power after the merger).  
+Specifically, the Commission found that the merged entity will have market 
+power, so it ordered the companies to join a FERC-approved RTO by the Order 
+No. 2000 deadline (i.e., December 15, 2001).  Under Order No. 2000, an RTO 
+can be a TransCo, an ISO, or some hybrid of the two.  
+
+Furthermore, the Commission found that because the companies, market power 
+will not be eliminated until the RTO is up and running, interim mitigation 
+measures are also needed during the period prior to RTO membership.  
+Specifically, FERC requires the companies to turn over the duties of 
+calculating and posting ATC to an independent third party (a suggestion made 
+by EPMI), and also directs AEP to provide generation dispatch information to 
+an independent market monitor in order to monitor AEP,s generation activity.  
+The Commission orders AEP to respond to FERC within 15 days of whether AEP is 
+prepared to accept these conditions.  
+
+We will continue to monitor this proceeding and we will notify you of any 
+significant developments.  Please call me if you have any questions.

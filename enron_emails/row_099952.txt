@@ -1,0 +1,11 @@
+All,
+
+There is a new generation customer, Bay Environmental Management.  They are starting tomorrow, July 3rd.  I have changed the tbleLookupCustomer1 and the SettleGeneration.xls tool adding this customer.
+
+Resouce_id = NOVINV_1_RICHMN
+
+Customer name = BAY
+
+Zone = NP15
+
+Jim

@@ -1,0 +1,21 @@
+
+
+
+
+Dear SAMANTHA,
+
+
+Your enrollment status has been changed from 'Enrolled' to
+'Removed from course' for the following course:
+
+
+Course Title    : Understanding Options
+Course Code     : UOPTNS-121801
+Course Type     : Instructor Led Course
+
+
+Starting Date   : Dec 18, 2001 8:00 AM
+Ending Date     : Dec 19, 2001 5:00 PM
+
+
+Thank you.

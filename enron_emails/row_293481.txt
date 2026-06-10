@@ -1,0 +1,8 @@
+John,
+
+Attached is the outline for Mariner to manage the ECR assets.  It assumes
+that the VPP assets are not included.  If the VPP assets are included, then
+Joan Quick needs to be a part of the team.
+ <<Mariner Management.doc>>
+
+ - Mariner Management.doc 

@@ -1,0 +1,9 @@
+What is the new log in information for the peco/ce checkout website.  That below did not work for the website.
+
+USER:  Enron@enron.com
+pswd:  realtime
+
+Chris Watts
+Analyst Enron
+WK:  713-853-4292
+christopher.watts@enron.com

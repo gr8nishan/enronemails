@@ -1,0 +1,8 @@
+The following volume adjustment was entered today retroactive to 4/1/01:
+
+Deal #		Meter #		Tr. Zn.	From	To	Price
+
+737854		9885		05	0	1,100	Gas Daily - 0.14
+
+
+Bob

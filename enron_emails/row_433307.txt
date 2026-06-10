@@ -1,0 +1,22 @@
+FYI
+
+ -----Original Message-----
+From: 	enron_update@concureworkplace.com@ENRON  
+Sent:	Friday, September 28, 2001 4:08 AM
+To:	James Derrick Jr.
+Subject:	<<Concur Expense Document>> - Lunches
+
+The Payment status has changed on the following report:
+
+Status last changed by:  System
+Expense Report Name: Lunches
+Report Total: $132.36
+Amount Due Employee: $132.36
+Amount Approved: $132.36
+Amount Paid: $132.36
+Approval Status: Approved
+Payment Status: Paid
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

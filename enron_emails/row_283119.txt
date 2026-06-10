@@ -1,0 +1,13 @@
+A time sheet for JEANETTE Y . DOLL has been submitted for your approval.
+
+Candidate Name: JEANETTE Y . DOLL 
+Client Name: Enron-eHouston 
+Time Sheet Status: Submitted 
+Time Entry Start Date: 12/3/2001 
+Time Entry End Date: 12/9/2001 
+Submitted By: JEANETTE Y . DOLL 
+Approved/Rejected By: 
+
+Click link to access timesheet:  https://gri.itiliti.com/TimeApproval/ViewAprvTSAmdt.asp?ResUsrId=27631&ClntOrgId=661&auth=apvl&PrsnId=31136&PrsnTpCd=2&Strt_Dt=12/3/2001 
+
+Message T100 (NQ:460816 ) :   1585 

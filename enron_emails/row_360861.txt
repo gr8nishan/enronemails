@@ -1,0 +1,19 @@
+The gas curve problems have been solved; therefore, there will be no problems with the following counterparties.
+
+Stacey
+
+ -----Original Message-----
+From: 	White, Stacey W.  
+Sent:	Thursday, December 13, 2001 3:45 PM
+To:	Brackett, Debbie R.
+Cc:	Wilson, Shona
+Subject:	FW: Excluded Deals
+
+Due to problems with the gas curves there will be incorrect credit information for TXU, Calpine and Indeck Pepperel Power Assoc. out of EnPower (these counterparties have spread options and/or heat rate swaps that utilize the gas curves.)  If you need these transaction re-calced in the morning please contact Andrea Dahlke and X 5-4080.
+
+Thanks,
+
+Stacey
+
+ 
+

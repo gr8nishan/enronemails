@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Barbara N. Gray
+Status last changed by:  Automated Administrator
+Expense Report Name: BNG ISDA NY; Master Net Mtg; Cingular
+Report Total: $1,962.86
+Amount Due Employee: $1,962.86
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

@@ -1,0 +1,25 @@
+
+
+ -----Original Message-----
+From: 	Keiser, Kam  
+Sent:	Monday, December 17, 2001 8:15 AM
+To:	Love, Phillip M.; Palmer, B. Scott; Winfree, O'Neal D.
+Cc:	Gossett, Jeffrey C.
+Subject:	remaining books
+
+The only books that should still have deals in them, other than NG-Price, will be 
+
+Intra-Ont-Cad		all canadian gas daily deals
+NGPR-Can
+Oil-NG-Spec
+Ft-Ont-Central		all consolidated price/basis deals
+
+these books will still have to be calculated after today.
+
+All counterparty deals were moved over the weekend but any remaining desk to desk deals were not touched.  We need to move those ourselves today.
+All others need to be calculated and officialized one more time today then inactivated on the Rac website for tomorrow.
+
+KK
+
+
+

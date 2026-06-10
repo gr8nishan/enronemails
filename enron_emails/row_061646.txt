@@ -1,0 +1,14 @@
+The Payment status has changed on the following report:
+
+Status last changed by: Barry L. Tycholiz
+Expense Report Name: MW112801
+Report Total: $127.42
+Amount Due Employee: $127.42
+Amount Approved: $127.42
+Amount Paid: $0.00
+Approval Status: Approved
+Payment Status: In Progress
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

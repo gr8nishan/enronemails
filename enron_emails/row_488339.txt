@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Charles H. Yeung
+Status last changed by:  Automated Administrator
+Expense Report Name: Charles Yeung October 2001
+Report Total: $6,506.43
+Amount Due Employee: $6,506.43
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

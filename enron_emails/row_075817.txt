@@ -1,0 +1,9 @@
+
+
+Start Date: 10/28/01; HourAhead hour: 3;  No ancillary schedules awarded.  No variances detected. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001102803.txt
+
+Error retrieving HourAhead price data - process continuing...

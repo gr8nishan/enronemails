@@ -1,0 +1,54 @@
+Company: 002909     Arng: 39229-13012     Eff Date: 2001-10-30
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                         0                15,448
+Working                           0                15,448
+Capacity Allocation               0                15,448
+Confirmed                         0                10,891  CBL
+
+
+Company: 002909     Arng: 39229-15097     Eff Date: 2001-10-30
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                    10,000                     0
+Working                      10,000                     0
+Capacity Allocation          10,000                     0
+Confirmed                     5,297  CBL                0
+
+
+Company: 002909     Arng: 39229-15098     Eff Date: 2001-10-30
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                    10,000                     0
+Working                      10,000                     0
+Capacity Allocation          10,000                     0
+Confirmed                     5,297  CBL                0
+
+
+Company: 002909     Arng: 39229-15099     Eff Date: 2001-10-30
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     1,371                     0
+Working                       1,371                     0
+Capacity Allocation           1,371                     0
+Confirmed                       726  CBL                0
+
+
+Company: 002909     Arng: 39229-15100     Eff Date: 2001-10-30
+
+                        ----- Receipt -----   ----- Delivery -----
+                           Quantity  Cut CD      Quantity  Cut CD
+
+Nominated                     4,533                     0
+Working                       4,533                     0
+Capacity Allocation           4,533                     0
+Confirmed                     2,402  CBL                0
+

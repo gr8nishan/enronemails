@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Holiday
+
+Date:		1/1/2001
+Time:		6:11 PM - 7:11 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

@@ -1,0 +1,36 @@
+NNG		Normal Temp		Actual Temp		North Load
+Friday		16			16			3.148 Bcf
+Saturday	16			23			2.944 Bcf
+Sunday		17			13			3.246 Bcf
+Monday		17   Forecast		16			3.367 Bcf
+ 
+	January was 23% warmer than normal.
+	SOL days called on Friday and Monday.
+ -----Original Message-----
+From: 	Schoolcraft, Darrell  
+Sent:	Monday, February 04, 2002 7:00 AM
+To:	January, Steve; Harris, Steven; Watson, Kimberly; Lohman, TK; Lokay, Michelle
+Subject:	Feb. scheduled volumes
+
+February 2002		Scheduled	
+
+Friday 01		
+West			 (988)
+San Juan	              870 
+East			 (375)
+
+Saturday 02		
+West			 (997)
+San Juan		  881
+East			 (405)
+
+Sunday 03
+West			  (995)
+San Juan		   884
+East			  (374)
+
+Monday 04
+West			  (995)
+San Juan		   881
+East			  (373)
+

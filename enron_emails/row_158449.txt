@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Mobil Audit Mtg. to meet in Lynn's office attendees:  Harry Woodson & Larry Berger
+
+Date:		10/31/2000
+Time:		1:30 PM - 2:30 PM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

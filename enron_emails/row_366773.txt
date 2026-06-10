@@ -1,0 +1,5 @@
+Changed cell formula to correctly sum column of Spot sales.
+
+(See attached file: hpl0906.xls)
+
+ - hpl0906.xls

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Robert L. Bradley Jr
+Status last changed by:  Automated Administrator
+Expense Report Name: Robert L. Bradley
+Report Total: $82.09
+Amount Due Employee: $82.09
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

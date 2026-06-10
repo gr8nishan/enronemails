@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Heather M. Dunton
+Status last changed by:  Automated Administrator
+Expense Report Name: Dunton, Heather  10/25/01
+Report Total: $900.00
+Amount Due Employee: $900.00
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

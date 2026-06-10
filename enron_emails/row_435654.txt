@@ -1,0 +1,26 @@
+TO:	NERC ROSTER
+	STANDARDS LISTSERVER GROUP
+	OPERATING MANUAL OWNERS
+	SYSTEM OPERATOR TRAINERS
+
+The following documents are posted on the NERC Training Resources web
+site:
+
+1.	"New E-Tag Feature: Potential Adjust List (PAL)" -- May 29, 2001
+memo REVISED
+
+2.	"Revision in Handling Interchange Transaction Curtailments
+during TLR Level 3b"
+	The NERC OC approved a change in the TLR Procedure at the
+request of the Market Interface Committee.
+	This change will affect the handling of Firm Point-to-Point
+Transmission Service and will become effective
+	June 18, 2001.
+
+http://www.nerc.com/~oc/sos/resources.html
+
+Thank you.
+
+Barbara S. Bogenrief
+Secretary-Operations
+NERC

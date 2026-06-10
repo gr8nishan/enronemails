@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Karen K. Heathman
+Status last changed by: Karen K. Heathman
+Expense Report Name: Brad Larson
+Report Total: $181.41
+Amount Due Employee: $181.41
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

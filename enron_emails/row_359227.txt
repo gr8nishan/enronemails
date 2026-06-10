@@ -1,0 +1,10 @@
+Your message
+
+
+was delivered to the following recipient(s):
+
+Edmiston, John on Tue, 20 Nov 2001 14:55:20 -0500
+    MSEXCH:MSExchangeMTA:Dallas:DALMXSMB01
+
+
+ - C.DTF 

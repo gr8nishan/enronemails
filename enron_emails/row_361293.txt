@@ -1,0 +1,5 @@
+If these tests involve book-ids that are already in risktrac, then we should be fine - since the positions will flow into the existing portfolios. If not, then new bookids and portfolios will have to be created to capture these positions.
+
+Regards,
+Ramesh 
+From:gramesh@skytel.com

@@ -1,0 +1,42 @@
+Corry, Cara,
+
+There is a new version of Table Edit in Stage, ver. 1.0.0.33, which Counterparty Extensions and Aliases have been added to it.  Bill informed me that you two were the best candidates to look at this for user testing.  Please let me know how it looks, and if you have any questions.  Be sure to verify the version number.
+
+Thanks,
+
+Brett Pate
+Enpower QA
+
+ -----Original Message-----
+From: 	Crooks, William  
+Sent:	Monday, July 09, 2001 12:35 PM
+To:	Martin, Karen Y; Pate, Brett
+Subject:	FW: New Version of Table Edit
+
+QA:
+
+	Let's move this to Stage and then contact Melissa regarding the Legal Entity Rule tab (she's best to test that.)  Corry and Cara can test the Couterparty Extensions & Aliases - just let them know that this is critical to Preschedule Workspace.
+
+Regards,
+Bill x53492
+
+ -----Original Message-----
+From: 	Venkataswami, Vishwanatha  
+Sent:	Monday, July 09, 2001 12:24 PM
+To:	Pate, Brett; Martin, Karen Y
+Cc:	Smith, Will; Luu, Duong; Crooks, William
+Subject:	New Version of Table Edit
+
+
+
+QA Team,
+
+New Version of Tabledit.Exe 1.0.0.33 is moved to P:\PowerSys\Stage. Following tabs are added to this
+?	Counterparty Extensions & Aliases
+?	Legal Entity Rule 
+
+If you have any questions please do let me know,
+
+Thanks,
+Vish 
+X 53209

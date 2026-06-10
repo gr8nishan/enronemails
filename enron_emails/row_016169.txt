@@ -1,0 +1,16 @@
+Please note that as of January 17th, 2002 Reuters has stopped reporting
+the following benchmark bonds:
+
+Austria		15 & 30-year
+Finland		3-year
+Norway		8-year
+
+
+Please not that as of January 17th, 2002 Reuters has started reporting
+the following benchmark bonds:
+
+Austria		1 & 25-year
+Norway		7-year
+
+ <<tmyunb.txt>> 
+ - tmyunb.txt 

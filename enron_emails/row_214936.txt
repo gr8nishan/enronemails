@@ -1,0 +1,30 @@
+This was sent on Behalf of PROJECT SUNRISE:
+
+ 
+
+Dear Financial Data Warehouse User,
+
+Did you know that you have access to the Financial Data Warehouse?  Your name was submitted as a person that could benefit from using the Financial Data Warehouse.  The system logs indicate that you have never accessed the warehouse.  Below is a brief explanation of the warehouse and how you can learn more about it.  
+
+Financial Data Warehouse
+The warehouse contains data from SAP that can be easily accessed for business reporting.  It currently has Cost Center and Project Systems information.  AP, AR, & Earnings information will be added in a few weeks.  Cash data will be available at the end of this year.  Additional information is available at http://isc.enron.com/site/datawarehouses.htm
+
+Training
+You can enroll in Business Objects by clicking  http://lms.enron.com/docentlm/login.htm.
+
+Access
+You can access the system by clicking Start | Programs | Business Applications | Financial Data Warehouse | Business Objects or through the web page at http://sunrise.corp.enron.com
+
+Problems
+If you have any questions, please call the SAP Help Desk at 5-4727.
+
+If you do not need access to the warehouse, please reply to this e-mail, and we'll remove your access.  If you have any additional questions, please call Susan Huston at 713-345-5021
+
+Jennifer Reed
+Admin Asst. II
+713-853-9406
+EB 3508a
+jennifer.reed@enron.com
+
+
+<Embedded Picture (Metafile)>

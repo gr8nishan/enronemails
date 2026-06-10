@@ -1,0 +1,18 @@
+Yes we should disconnect connectivity.  I will confirm with Andy concerning the physical hardware.
+
+ -----Original Message-----
+From: 	Lim, Kenneth  
+Sent:	Tuesday, May 22, 2001 6:04 PM
+To:	Shults, Bob
+Cc:	Hillier, Bob; Bowling, Chris; Harrell, Dan
+Subject:	HoustonStreet
+Importance:	High
+
+Bob,
+
+I just want to confirm if we should pull full connectivity for HoustonStreet.  Meaning, any cabling which were done to connect to our network and shutting down any servers which provided information to them.  Let me know if you have any questions.
+
+Kenneth Lim 
+Specialist - Enron Net Works 
+Tel.  713.853.3361 
+E-mail: kenneth.lim@enron.com 

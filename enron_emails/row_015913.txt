@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Praveen Mellacheruvu
+Status last changed by:  Automated Administrator
+Expense Report Name: PMellacheruvu 6-05-01
+Report Total: $125.83
+Amount Due Employee: $125.83
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

@@ -1,0 +1,7 @@
+Here's our internal long range outlook of WSCC loads and resources, by 
+subregion, prepared at the end of last summer. Note that "high" and "low" 
+load and hydro sensitivities here are based on 50% probability of exceedence 
+levels (0.67 standard deviations), which is much less severe than the 
+one-in-fifty drought that we're actually experiencing.
+
+;

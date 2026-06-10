@@ -1,0 +1,9 @@
+FYI - YE0702.1 Failed to bridge second leg of straddle (put option) into TAGG.
+
+Leg 1 was duplicated and changed to a put.
+
+Dan Thibaut
+Risk Management
+(713) 345-3193
+EB 3256c
+ 

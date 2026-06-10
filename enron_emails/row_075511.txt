@@ -1,0 +1,23 @@
+Thanks all for the feedback.
+     Here is the notes of the presentation. The following items were requested. Please let me know if I have overlooked any item.
+
+P&L
+Custom views (selection of hours)
+Transaction type (RT, DA, ISO, etc.) specification
+$ sign for the price
+Interval type transactions functionality
+
+Contact
+Counterparty specific
+Description field for each contact (settlement, trading, operations etc.)
+
+Report
+Custom P&L summary report (for a range of dates)
+
+Administration Functionality
+Only one dropdown box for the service counterparty
+DA and RT different P&L rules functionality
+Extranet user administration (administer what a user can view)
+Password protected or will be visible to the person who has admin status.
+
+-Rao

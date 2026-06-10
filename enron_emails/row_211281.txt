@@ -1,0 +1,16 @@
+FYI
+
+ -----Original Message-----
+From: 	Dattani, Nayan  
+Sent:	Thursday, May 24, 2001 3:48 PM
+To:	Nommensen, Dave; Wei, Zhiyong; Fortney, Bill; Swaim, Michael; Farooqi, Ahmad; Kasaru, Narasim
+Cc:	Severson, Russ; Ames, Chuck; Grant, George
+Subject:	New position manager in Test & parallel
+
+  New Position manager ie out in test & parallel
+
+  1) Expandable totals for Cash position's
+
+
+Nayan
+x - 57163

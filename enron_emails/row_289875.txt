@@ -1,0 +1,17 @@
+The web site is http://www.fist.oatiinc.com/
+
+ -----Original Message-----
+From: 	Rust, Bill  
+Sent:	Wednesday, June 13, 2001 7:40 AM
+To:	Will, Lloyd; Hernandez, Juan; Yeung, Charles; Rodriquez, Andy; Baughman Jr., Don
+Subject:	FIST logins
+
+Here are the two FIST logins.
+
+   ID		PASSWORD
+EPMI01		SW98kTHR
+EPMI02		gCHZJRqg
+
+The IDs and passwords are case sensitive. Be aware that the FIST tool still has a few bugs that are being worked on by NERC.
+
+Bill Rust

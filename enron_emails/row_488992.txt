@@ -1,0 +1,12 @@
+FYI- This is an email from ERCOT with all of our ESI IDs that are pending meter reads or have been cancelled already.  I just wanted to make sure that we have sent out a letter to our customers letting them now they are being switched to the POLR.
+
+ -----Original Message-----
+From: 	"Richter, Tracy" <trichter@ercot.com>@ENRON  
+Sent:	Wednesday, December 05, 2001 3:44 PM
+To:	Parsons, Mark; Hafner, Allyson; dharris1@txu.com; Wagner, Joseph
+Cc:	Bergman, Karen; Mingo, Sonja; Brinegar, Craig; Kassel, John; Adams, Jack; McCarty, Mike; Richter, Tracy
+Subject:	Enron Energy Services drop to POLR (TXU TDSP)
+
+
+Attached is a spreadsheet showing the 12 Enron Energy Services ESI-ID's.  Two of them have been cancelled.  There are 10 which we have received  the 814_10 and are In Review status.  
+ - Enron status 12-5-01.xls 

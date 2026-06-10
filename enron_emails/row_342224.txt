@@ -1,0 +1,7 @@
+The graphs are now located in the same section as the WSCC outages graphs in the main fundamentals page:
+
+http://fundamentals.corp.enron.com/main.asp
+(under "Gas", "Testing", "Load and Temperature Charts")
+
+
+Jason

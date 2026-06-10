@@ -1,0 +1,4 @@
+Mike,
+I'm catching rumor that NGI-Malin doesn't have vol curve associated with it, hence Lenhart's VAR is wrong.  This could be a bad, especially since we are short 37bcf.
+Can you help?
+Frank

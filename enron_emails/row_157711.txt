@@ -1,0 +1,9 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Omaha Trip
+
+Date:		8/30/2000
+Time:		8:00 AM - 5:00 PM (Central Standard Time)
+
+Detailed Description:

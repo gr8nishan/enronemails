@@ -1,0 +1,35 @@
+I apologize!  After I sent the e-mail it came to light that the link below between Outlook and Lotus Notes is not compatible.  Please follow the directions below to access the database:
+
+Open Lotus Notes.
+Click on "File, Database, Open".
+Click on the down arrow in the "Server" box and select "ECTHOU_LN1/ECT".
+In the "Database" box, scroll down to the yellow folders and double click on "Legal".
+Double click on "ECT Legal Foreign & Domestic".  
+
+This will open the database and automatically put an icon on your workspace in Lotus Notes.  You can use this icon as a shortcut to access the database from this point forward.  Please remember that access to this database is only available from Lotus Notes.
+
+Thank you to all of you who tried the link below and brought this problem to my attention.
+-Becky
+
+
+ -----Original Message-----
+From: 	Spencer, Becky  
+Sent:	Monday, July 02, 2001 4:04 PM
+To:	Aronowitz, Alan; Blaine, Michelle; Brownfeld, Gail; Bruce, Robert; Bushman, Teresa G.; Carolan, Dominic; Cash, Michelle; Clark, Barton; Collins Jr., Harry M.; Cook, Mary; Corbet, Nancy; Crady, Ned E.; Daniels, Eddy; Davis, Angela; Del vecchio, Peter; Dickson, Stacy E.; Dieball, Scott; Edison, Andrew; Engeldorf, Roseann; George, Robert H.; Gray, Barbara N.; Greenberg, Mark; Gresham, Wayne; Haedicke, Mark E.; Hansen, Leslie; Hendry, Brent; Henry, Joe; Hodge, Jeffrey T.; Keneally, Walter; Koehler, Anne C.; Leite, Francisco Pinto; Lindeman, Cheryl; Lyons, Dan; Mann, Kay; McCullough, Travis; Mellencamp, Lisa; Moore, Janet H.; Murphy, Harlan; Murray, Julia; Nelson, Cheryl; Nemec, Gerald; Nettelton, Marcus; Pais, Randy; Portz, David; Rivera, Coralina; Robison, Michael A.; Rogers, Daniel R.; Sager, Elizabeth; Sanders, Richard B.; Sayre, Frank; Schuler, Lance; Schwartzenburg, John; Shackleton, Sara; Sole III, Carlos; St. Clair, Carol; Stoler, Lou; Taylor, Mark E (Legal); Tweed, Sheila; Van Hooser, Steve; Viverito, John; Young, Randy; Bailey, Susan; Boyd, Samantha; Braddy, Martha; Bruck, Sarah; Carnahan, Kathleen; Fitzgerald, Genia; Flores, Nony; Goode, Diane; Guinn, Linda R.; Heard, Marie; Hearn III, Ed B.; Heinitz, Mary J.; Jones, Tana; Korkmas, Deb; Maxwell, Matt; Mayer, Laurie; McNamara, Wyndel; Ogden, Mary; Panus, Stephanie; Perlingiere, Debra; Santos, Claudia; Young, Kay; Alfaro, Renee; Bishop, Larry; Costa, Cheryl; Desrochers, Jim; Ferguson, Samantha; Haas, Merrill W.; Rigby, John; Sevitz, Bob
+Cc:	Adams, Suzanne; Castillo, Connie; Chappell, Angie; Dobbs, Kristi; Doucette, Margaret; Elbertson, Janette; Farrell, Keegan; Garcia, Nita; George, Carolyn; Gonzalez, Esmeralda; Griffin, Vanessa; Haldeman, Sandra; Keesler, Martha; Keiser, Holly; Martinez, MaryHelen; Meadows, Rae; Oliver, Shirley; Simmons, Linda J.; Spencer, Becky; Sweet, Twanda; Truss, Stephanie; Wright, Alice; Zarsky, Lisa; Zucha, Theresa
+Subject:	Database Updates
+
+As you know, we are continuously updating the Foreign & Domestic Counsel database so that it can be maintained in the most accurate form; therefore, any new information you may have regarding outside counsel firms that have been interviewed and/or retained in the past 12 months would be greatly appreciated.  Also, if you have any updates to the existing database entries we would also like to hear from you. 
+
+Please take the time to help us update this database so it can be a valuable tool for all of us!  Each one of us has full access to the database via your Lotus Notes application; however, if your icon has disappeared from your desktop, click on the link below to add it back on to your desktop.
+
+We are also looking for any firms that have been either interviewed or have signed an Engagement Letter with us.
+
+Please provide any new information and/or updates either to Nony Flores or Becky Spencer. 
+
+Thank you for your attention to this matter.
+
+ 
+
+
+<Embedded StdOleLink>

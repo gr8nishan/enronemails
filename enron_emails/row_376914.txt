@@ -1,0 +1,1 @@
+We added the Index calc on 12/17/2001, and it erroneously included the exchange. It was fixed on 01/03/2002.

@@ -1,0 +1,14 @@
+A visual for index pricing. The weekend model does not show the correct relationship because of the difference between hourly PX for 99 and 2000 and off peak reported in Dow Jones. 
+
+NFB 
+---------------------- Forwarded by Neil Bresnan/HOU/EES on 06/25/2001 03:29 PM ---------------------------
+   
+	Enron Energy Services  From:  Timothy Coffing                           06/22/2001 02:59 PM	
+		
+
+
+To:	Neil Bresnan/HOU/EES@EES
+cc:	 
+Subject:	Updated Scalers
+
+  

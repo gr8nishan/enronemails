@@ -1,0 +1,19 @@
+
+
+Start Date: 10/14/01; HourAhead hour: 17;  No ancillary schedules awarded.  Variances detected.
+Variances detected in Generation schedule. 
+
+    LOG MESSAGES:
+
+PARSING FILE -->> O:\Portland\WestDesk\California Scheduling\ISO Final Schedules\2001101417.txt
+
+Error retrieving HourAhead price data - process continuing...
+---- Generation Schedule ----
+$$$ Variance found in table tblGEN_SCHEDULE.
+     Details: (Hour: 17 / Preferred:   0.01 / Final:   0.00)
+  TRANS_TYPE: FINAL
+  SC_ID: SierraPowe
+  MKT_TYPE: 2
+  TRANS_DATE: 10/14/01
+  UNIT_ID: VESTAL_6_WDFIRE
+

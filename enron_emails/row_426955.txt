@@ -1,0 +1,25 @@
+Georgi,
+There is an executed Master Energy Price Swap Agreement.  However, we are currently negotiating an ISDA Master Agreement to replace the old agreement.  That is why you see the status as "draft sent" - it is a draft of the new agreement that has been sent.
+-----Original Message-----
+From: Landau, Georgi 
+Sent: Wednesday, October 03, 2001 11:02 AM
+To: Bailey, Susan; Boyd, Samantha; Heard, Marie; Jones, Tana; Panus, Stephanie
+Cc: Richardson, Stacey; Campos, Anthony
+Subject: MORGAN STANLEY CAPITAL GROUP INC.
+
+
+I am still working on this audit and I have found in Legal's Financial Lotus Notes tracking system that Morgan Stanley Capital Group Inc., created by Lisa Wheeler on 2/23/97, the status says "Draft Sent".  
+ 
+It should be changed to "Executed" since there is an executed copy of their Master Energy Price Swap Agreement in Livelink.  This particular Morgan Stanley's Contract number is 95000191, CP #9409.
+ 
+Let me know if you have any questions.
+-g
+ 
+ 
+ 
+ 
+Georgi Landau
+Enron Net Works
+(Ph) 713/345-4435
+(Fx)  713/646-2495
+ 

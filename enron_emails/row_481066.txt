@@ -1,0 +1,29 @@
+The following OBAs were set up in CBS today with an effective date of 11/01/01 (except as noted).  
+The new OBAs are dollar valued and the old OBAs were volumetric.  
+Let me know if you have any questions.
+
+			Old
+Party			Contract #	Termination Date	Effective Date 		New OBA
+								of new (tariff) OBA
+
+NGPL			23193		4-30-01			5-1-01	*		TBA
+Dynegy (Warren)	23263		10-31-01		11-01-01		27725
+Dynegy (Warren)	23265		10-31-01		11-01-01		27726	
+Oasis Pipeline		25105		10-31-01		11-01-01		27727
+Red Cedar		24844		10-31-01		11-01-01		27728
+Amoco Prod		24828		12-31-01		01-01-02		27729
+Lone Star		21631		10-31-01		11-01-01		27730
+Panhandle Eastern	21711		10-31-01		11-01-01		27731
+Mojave Pipeline		21667		12-01-01		12-02-01*		TBA
+CIG			21837		10-31-01		11-01-01		27741
+Meridian 		22055		10-31-01		11-01-01		27732
+Northwest Pipeline	21694		10-31-01		11-01-01		27733
+Williams Field Svcs.	21823		11-02-01		11-03-01*		TBA
+
+*  Will set these up next week
+
+Dennis P. Lee
+ETS
+Gas Logistics
+(713) 853-1715
+dennis.lee@enron.com

@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: John L. Garrison
+Status last changed by:  Automated Administrator
+Expense Report Name: DECEMBER 2001
+Report Total: $13,691.06
+Amount Due Employee: $13,691.06
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

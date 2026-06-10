@@ -1,0 +1,3 @@
+Geoff, here is the March 31 ODE table (the newest one from April I am still trying to figure out!).  The contract expiries for Oct 01 are 350000 GJ in the file, but 20000 of those are likely delivery point shifts (which show up in the file as contract expiries).
+
+ 

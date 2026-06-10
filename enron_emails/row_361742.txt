@@ -1,0 +1,38 @@
+Dear Casey,
+
+	Reports have been backup except for the following Post IDs:
+
+	15563, 15586, 15591, 15667, 15669.
+
+	We are trying to restore those as of right now.
+
+	Regards,
+
+
+Norman.
+
+ -----Original Message-----
+From: 	Evans, Casey  
+Sent:	Thursday, January 10, 2002 6:56 PM
+To:	Lee, Norman; Yang, Zhiyun
+Cc:	White, Stacey W.
+Subject:	Port Calc Backup
+
+Norman/Doc,
+
+Please backup the following post ids as we will be using the reports from those calcs for a few more weeks:
+
+14826 thru 14833
+15489
+15503 thru 15510
+15563
+15591 thru 15599
+15586
+15667
+15669
+15678
+15679
+15785 thru 15789
+
+Thanks!
+Casey

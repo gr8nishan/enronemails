@@ -1,0 +1,8 @@
+Tenaska requests 10000/d capacity from W TX Pool to NNG Halley for 1/1/02-1/31/02 per the following terms:
+
+Demand:  $.04/mmbtu
+Commodity:  0 to W TX lateral; $.01 Panhandle lateral
+Secondary Receipts:  All EOT
+Secondary Deliveries:  All EOT
+
+If you have any questions, please let me know.

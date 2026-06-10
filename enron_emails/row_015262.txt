@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Anita L. Dupont
+Status last changed by:  Automated Administrator
+Expense Report Name: Oct. Admin Asst's Meeting
+Report Total: $47.59
+Amount Due Employee: $47.59
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

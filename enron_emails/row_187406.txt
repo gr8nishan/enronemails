@@ -1,0 +1,16 @@
+Not material so don't do anything.
+
+ -----Original Message-----
+From: 	Dupuy, Mark  
+Sent:	Friday, September 28, 2001 11:57 AM
+To:	Zufferli, John
+Subject:	Change in MCR used by ESBI
+
+ESBI have reduced the MCR on SD3 & 4 for use in the RGUCC charge.  Accordingly, the charge reduces from $274060 to $272,670 in total.  Do you want us to change this in EnPower for 
+the rest of the year ?
+the remainder of the PPA term
+or not at all ?
+
+Let me know what you think
+
+Mark

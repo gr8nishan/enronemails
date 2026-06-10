@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Doug Sewall, Terry Clines
+
+Date:		10/2/2000
+Time:		8:30 AM - 9:30 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

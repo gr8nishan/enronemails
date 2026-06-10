@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Naveen C. Andrews
+Status last changed by:  Automated Administrator
+Expense Report Name: Post-Petition - Dec. 2001
+Report Total: $115.86
+Amount Due Employee: $115.86
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

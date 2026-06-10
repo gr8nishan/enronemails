@@ -1,0 +1,15 @@
+Real Time volumes traded with MPC for 2000-01:
+
+2000 (Complete Year)
+Purchases - 170,198 mwh
+Sales - 6,739
+Transmission - 2,725
+
+	Total - 179,662 mwh
+
+2001 (Year-to-Date)
+Purchases - 127,112 mwh
+Sales - 856
+Transmission - 1,741 
+
+	Total - 129,709

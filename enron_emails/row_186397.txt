@@ -1,0 +1,57 @@
+
+
+
+
+
+	Outlook Migration Team@ENRON 07/24/01 09:19 AM 	   To: Kerry Stroup/NA/Enron@Enron, Evan Fort/NA/Enron@Enron, Karen Easley/HOU/ECT@ECT, Bill Curra/NA/Enron@ENRON, Kramer Vakil/ET&S/Enron@ENRON, Kayla Crenshaw/Enron Communications@Enron Communications, Kevin Moss/Enron Communications@Enron Communications, Al Nahas/Enron Communications@Enron Communications, Robert Delp/Enron Communications@Enron Communications, Edward Hlopak Jr/Enron Communications@Enron Communications, Barry LaValla/Enron Communications@Enron Communications, Alli Parent/Enron Communications@Enron Communications, Alok Garg/Enron Communications@Enron Communications, Brett Schulick/Enron Communications@Enron Communications, Brian Kinsey/Enron Communications@Enron Communications, Brian Wood/Enron Communications@Enron Communications, Charles Harris/Enron Communications@Enron Communications, Ed Smida/Enron Communications@Enron Communications, Frank Vela/Enron Communications@Enron Communications, Jennifer McClain/Enron Communications@Enron Communications, Katherine Harper/Enron Communications@Enron Communications, Marc Hensel/Enron Communications@Enron Communications, Mark McConnell/Enron Communications@Enron Communications, Martin Sacchi/Enron Communications@Enron Communications, Melanie King/Enron Communications@Enron Communications, Micha Makowsky/Enron Communications@Enron Communications, Michael Harris/Enron Communications@Enron Communications, Rebecca Watkins/Enron Communications@Enron Communications, Rockey Storie/Enron Communications@Enron Communications, Samuel Pak/Enron Communications@Enron Communications, Sheila Kahanek/Enron Communications@Enron Communications, Shelly Friesenhahn/Enron Communications@Enron Communications, Zachary McCarroll/Enron Communications@Enron Communications, Marianne Z Salinas/HOU/ECT@ECT, Steve Pearlman/Enron Communications@Enron Communications, Isaac Price/HOU/ECT@ECT, Pamela Chism/NA/Enron@ENRON, Donnie Willmann/ENRON_DEVELOPMENT@ENRON_DEVELOPMENT, Henry Van/ENRON_DEVELOPMENT@ENRON_DEVELOPMENt, Rick Fehl/Enron Communications@Enron Communications, Jose Aparicio/EPSC/HOU/ECT@ECT  cc:   Subject: 2- SURVEY/INFORMATION EMAIL - 7/26/01	
+
+
+Current Notes User: 
+
+To ensure that you experience a successful migration from Notes to Outlook, it is necessary to gather individual user information prior to your date of migration.  Please take a few minutes to completely fill out the following survey. Double Click on document to put it in "Edit" mode. When you finish click "Close" select "Save Changes Only" click "O.K" then re-open the e-mail and click on the 'Reply With History' button then hit 'Send'  Your survey will automatically be sent to the Outlook 2000 Migration Mailbox.
+
+Thank you.
+
+Outlook 2000 Migration Team
+
+--------------------------------------------------------------------------------------------------------------------------------------------
+
+Full Name:        Kayla Crenshaw	
+
+Login ID:  kayla_crenshaw
+
+Extension:  X37347
+
+Office Location:  EB4326B
+
+What type of computer do you have?  (Desktop,  Laptop,  Both)  laptop				
+
+Do you have a PDA?  If yes, what type do you have:   (None, IPAQ, Palm Pilot, Jornada)  Palm	
+
+Do you have permission to access anyone's Email/Calendar?  
+    If yes, who?  no
+
+Does anyone have permission to access your Email/Calendar?  
+    If yes, who?  no
+
+Are you responsible for updating anyone else's address book?  
+    If yes, who?  No
+
+Is anyone else responsible for updating your address book?  
+    If yes, who?  no
+
+Do you have access to a shared calendar?  
+    If yes, which shared calendar?  no
+
+Do you have any Distribution Groups that Messaging maintains for you (for mass mailings)?  
+    If yes, please list here:  No
+
+Please list all Notes databases applications that you currently use:  Power Point, Excel, Lotus Notes e:mail, calendars, addresses
+
+In our efforts to plan the exact date/time of your migration, we also will need to know:
+
+What are your normal work hours?  From:  8:00am	  To:7:00pm      
+
+Will you be out of the office in the near future for vacation, leave, etc?
+       If so, when?        From (MM/DD/YY):      To (MM/DD/YY):      
+NO

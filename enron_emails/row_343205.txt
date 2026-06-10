@@ -1,0 +1,15 @@
+Here is the spreadsheet with Flow data versus ELA to Henry Hub Spreads, or Mkt-3 vs. Henry Hub Spreads.
+
+Points:
+Venice -->  ELA to Henry Hub Spreads
+St. Francesville --> ELA to Henry Hub Spreads
+Bechtelsville --> Mkt-3 vs. Henry Hub Spreads
+Lambertville --> Mkt-3 vs. Henry Hub Spreads
+Linden --> Mkt-3 vs. Henry Hub Spreads
+
+Range = 10/10/2000 to 9/5/2001
+
+
+ 
+
+Adam

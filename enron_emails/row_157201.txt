@@ -1,0 +1,15 @@
+In talking to Terry Kolwalke and Jodie Floyd apparently there is a timing issue between the two systems and this caused the problem.  There were some other measurement issues related to Bushton and they reran the numbers and cleared up these problems.
+
+Randy
+
+ -----Original Message-----
+From: 	Janzen, Randy  
+Sent:	Sunday, October 28, 2001 8:25 AM
+To:	Kowalke, Terry; Nacey, Sheila; Zadow, Raetta; Blair, Lynn; Berger, Larry; Buchanan, John; Hottap HelpDesk; Schoolcraft, Darrell; Spraggins, Gary; TMS OnCall; Sommer, Carol; Holmes, Bradley; Callans, Nancy; Clapper, Karen; James Carr (E-mail); Jean Blair (E-mail); Jerry Wilkens (E-mail); Kathy Washington (E-mail); Pat Berry; Perry, Renee; Porter, Diana; Randy Bryan (E-mail); Shirley Walden (E-mail); Cara Vaughan; Chris Greaney; Debra Scurlock; Harry Woodson; Janet McDaniel; Jean Adama; Joe Linhart; Kathy Sturr; Randy Janzen; Robert Benningfield; Scott Hibbard (E-mail); Sherry Forbish
+Subject:	Actual Volumes in TMS for October 26th
+
+There is a problem between PGAS and TMS.  The actual volumes for the 26th are not correct in TMS.  In doing the Bushton PVR report I found that the actual volume in TMS did not match the actual volume in PGAS for the PVR measured.  I then began to look at other points, Spearman, Beaver Co's, etc; and found the same problem existed.  
+
+
+Randy Janzen
+3-5962

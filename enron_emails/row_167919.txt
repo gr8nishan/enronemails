@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Mark E. Koenig
+Status last changed by:  Automated Administrator
+Expense Report Name: Mark Koenig
+Report Total: $1,718.02
+Amount Due Employee: $1,718.02
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

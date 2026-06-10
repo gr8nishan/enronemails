@@ -1,0 +1,12 @@
+
+
+ -----Original Message-----
+From: 	Huang, Alex  
+Sent:	Wednesday, May 23, 2001 8:17 AM
+To:	Lu, Zimin; Dhar, Amitava; Bharati, Rakesh; Deng, Kenneth
+Cc:	Kaminski, Vince J
+Subject:	(Stable) Fat tail distribution option pricing
+
+See the attached very interesting paper. 
+
+ 

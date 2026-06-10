@@ -1,0 +1,14 @@
+The Approval status has changed on the following report:
+
+Status last changed by:  Automated Administrator
+Expense Report Name: Trip to Chicago
+Report Total: $671.56
+Amount Due Employee: $671.56
+Amount Approved: $671.56
+Amount Paid: $0.00
+Approval Status: Pending
+Payment Status: Pending
+
+
+To review this expense report, click on the following link for Concur Expense.
+http://xms.enron.com

@@ -1,0 +1,21 @@
+*************************************************************************
+
+Le destinataire:
+peter.keavey@socgen.com
+pete.keavey@socgen.com
+p.keavey@socgen.com
+de votre message:
+(Testing)
+n'est pas habilit? ? recevoir des Emails
+ou n'existe pas. Merci de bien vouloir verifier l'adresse e-mail.
+
+				********
+
+The addressee (person you are trying to reach):
+peter.keavey@socgen.com
+pete.keavey@socgen.com
+p.keavey@socgen.com
+is not authorized to receive e-mails, or the address does not exist.
+Please verify the e-mail address.
+
+*************************************************************************

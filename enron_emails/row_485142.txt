@@ -1,0 +1,1 @@
+Discuss if there is value in having a GPG Pre-Implementation Review . 

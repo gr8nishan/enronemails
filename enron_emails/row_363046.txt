@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Meet w/ Vanessa Schulte
+
+Date:		1/24/2001
+Time:		4:00 PM - 5:00 PM (Central Standard Time)
+
+Chairperson:	Stacey W White
+
+Detailed Description:

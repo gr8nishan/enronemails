@@ -1,0 +1,25 @@
+Dear Sir;
+
+Still at anchor in Algeciras, Spain - awaiting spares.
+ETD 28 1900LT
+
+    3: BOG 	198	m3
+
+    5: F.O Consumed	14	m3
+    6: G.O. Consumed	0	m3
+    7: Average vapor press		Average liq. Temp:
+Tk1:	0.136	bar	-158.19	?C
+Tk2:	0.135	bar	-158.2	?C
+Tk3:	0.135	bar	-158.3	?C
+Tk4:	0.132	bar	-158.23	?C
+Tk5:	0.138	bar	-158.24	?C
+
+
+Brgds Knut Bentzr?d
+Master LNG/C "Hoegh Galleon"
+
+E-mail: master.gall@hoegh.no
+Teleph: Inmarsat tel.no.+873 330853910
+Fax   : Inmarsat fax no.+873 330853913
+Telex : Inmarsat B telex no.+583 330853915
+Telex : Inmarsat C telex no.+583 430853910 (24hrs.watch)

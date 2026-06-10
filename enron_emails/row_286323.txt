@@ -1,0 +1,9 @@
+Mike the exact path and name of the Financial Curve File is:
+
+O:\ERMS\1ntra\CURVES\GDI - West II.xls
+
+It would be better for us if you would set the financial index curves in this file, just like you do the Physical index curves in the other file.  Let me know what you decide.
+
+Thanks
+
+Anne 

@@ -1,0 +1,9 @@
+	Please add the following discrete points to the Station 6 poll and add to the gas control screen.
+
+	Thanks
+	Todd	
+
+	
+
+	1006  -  AC Power Failure
+	1007  -  Oily Waste Water Tank Level High

@@ -1,0 +1,9 @@
+
+Ground to cover:
+
+- Review of scraping process
+- Data flow
+- Identify possible source of data storage inconsistencies into Volume Mgmt database (PETE)
+
+Cheers,
+Sebastien

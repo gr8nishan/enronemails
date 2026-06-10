@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Jeffrey B. Sherrick
+Status last changed by:  Automated Administrator
+Expense Report Name: JBS China Trip 06/2001
+Report Total: $6,209.05
+Amount Due Employee: $6,209.05
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

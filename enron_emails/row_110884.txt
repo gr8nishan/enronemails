@@ -1,0 +1,10 @@
+I put together a graph from the California ISO website.  This displays the 
+severity of the supply issues
+
+
+
+
+
+
+
+  

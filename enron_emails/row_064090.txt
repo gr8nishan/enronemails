@@ -1,0 +1,8 @@
+October CSU transfer from LT-SW to ST-WROCK 9/27
+
+I zeroed out Oct '01 strip in LTSW # 573463 and added Sept '01 strips in STWR # 576470
+
+Annuity LTSW to STWR for the position transferred:
+Deal # 794561
+Amount: $30,904
+

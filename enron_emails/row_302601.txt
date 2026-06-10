@@ -1,0 +1,22 @@
+?
+
+-----Original Message-----
+From: ARSystem [mailto:ARSystem@mailman.enron.com]
+Sent: Wednesday, August 22, 2001 9:28 AM
+To: Kean, Steven J.
+Subject: Request Submitted: Access Request for stacey.bolton@enron.com
+
+
+You have received this email because the requester specified you as their VP. Please click http://itcapps.corp.enron.com/srrs/auth/emailLink.asp?ID=000000000055077&Page=Approval to review and act upon this request.
+
+
+
+
+Request ID          : 000000000055077
+Request Create Date : 8/22/01 9:28:24 AM
+Requested For       : stacey.bolton@enron.com
+Resource Name       : Global Messaging North America Additional Mailbox Space (25 Meg Increase)
+Resource Type       : Applications
+
+
+

@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	meet w/ Nick EB3127
+
+Date:		10/27/2000
+Time:		10:00 AM - 11:50 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

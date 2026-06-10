@@ -1,0 +1,11 @@
+The following expense report is ready for approval:
+
+Employee Name: Tracy L. Geaccone
+Status last changed by:  Automated Administrator
+Expense Report Name: Tracy Geaccone
+Report Total: $337.55
+Amount Due Employee: $337.55
+
+
+To approve this expense report, click on the following link for Concur Expense.
+http://expensexms.enron.com

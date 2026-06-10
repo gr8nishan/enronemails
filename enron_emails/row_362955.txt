@@ -1,0 +1,11 @@
+CALENDAR ENTRY:	APPOINTMENT
+
+Description:
+	Dickens on the Strand
+
+Date:		12/3/2000
+Time:		8:00 AM - 8:05 AM (Central Standard Time)
+
+Chairperson:	Outlook Migration Team
+
+Detailed Description:

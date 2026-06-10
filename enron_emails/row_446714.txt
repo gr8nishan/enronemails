@@ -1,0 +1,15 @@
+All:
+
+Just to let you know that I am making some changes to stream line the report names
+in the report settings table. When entering settings for new reports, please use  the 
+following naming standard:
+
+Daily report:	  	xxxxx_d.xls, xxxxx_d.htm or xxxxx_d.pdf
+Historical report:		xxxxx_h.xls, xxxxx_h.htm or xxxxx_h.pdf
+Merged final report will use the name:	xxxxx.pdf
+
+Thanks
+
+
+Yan X33228
+	

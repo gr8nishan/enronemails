@@ -1,0 +1,3 @@
+TECO TAP            115.000 / HPL GAS DAILY ;
+
+LS HPL LSK IC       27.500 / ENRON ;  2.500 / HPL GAS DAILY
